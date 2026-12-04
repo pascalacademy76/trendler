@@ -1,362 +1,23 @@
 {
-  "fetchedAt": "2026-12-03T18:57:43.082Z",
+  "fetchedAt": "2026-12-04T09:52:08.492Z",
   "trends": [
     {
-      "keyword": "bitcoin koers",
-      "trafficLabel": "20K+",
+      "keyword": "ajax - den bosch",
+      "trafficLabel": "100K+",
       "articles": [
         {
-          "title": "Bitcoin bezig met duikvlucht na waarschuwing voor AI",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6418648/bitcoin-bezig-met-duikvlucht-na-waarschuwing-voor-ai.html",
-          "publishedDate": "Thu, 03 Dec 2026 05:47:00 GMT",
-          "description": "De waarde van de cryptomunt bitcoin is donderdag naar het laagste niveau in meer dan twee jaar gezakt, nadat de Amerikaanse veiligheidsdienst NSA alarm had geslagen over de gevolgen van AI voor de cyb ..."
-        },
-        {
-          "title": "Bitcoin daalt fors terwijl goud- en zilverfondsen stijgen",
-          "source": "Crypto Insiders",
-          "url": "https://www.crypto-insiders.nl/nieuws/bitcoin/bitcoin-daalt-fors-terwijl-goud-en-zilverfondsen-stijgen/",
-          "publishedDate": "Thu, 03 Dec 2026 10:03:00 GMT",
-          "description": "Terwijl bitcoin donderdag fors inlevert, staan Amerikaanse beursfondsen voor goud en zilver juist hoger. De koers van bitcoin is donderdag flink gedaald, terwijl twee grote Amerikaanse beursfondsen ..."
-        },
-        {
-          "title": "Stokoude Bitcoin-wallets ontwaken massaal: weten deze bezitters iets wat wij niet weten?",
-          "source": "BLOX",
-          "url": "https://nieuws.btcdirect.eu/stokoude-bitcoin-wallets-ontwaken-massaal-weten-deze-bezitters-iets-wat-wij-niet-weten/",
-          "publishedDate": "Thu, 03 Dec 2026 08:30:00 GMT",
-          "description": "Minstens 650 Bitcoin uit 2009 komen na 17 jaar in beweging. Analisten vermoeden dat eigenaren zich beschermen tegen quantumcomputers."
-        },
-        {
-          "title": "Bitcoin crasht genadeloos: 130 miljard dollar verdampt in &#233;&#233;n dag",
-          "source": "Newsbit",
-          "url": "https://newsbit.nl/bitcoin-crasht-genadeloos-130-miljard-dollar-verdampt-in-een-dag/",
-          "publishedDate": "Thu, 03 Dec 2026 08:26:00 GMT",
-          "description": "De Bitcoin koers crasht met 10 procent na een AI-waarschuwing van de NSA. In slechts &#233;&#233;n dag verdampt 130 miljard dollar."
-        },
-        {
-          "title": "Bitcoin duikt naar laagste punt sinds 2024: waarom een NSA-waarschuwing over AI en encryptie de cryptomarkt laat schrikken",
-          "source": "DutchCowboys",
-          "url": "https://www.dutchcowboys.nl/online/bitcoin-koers-daalt-nsa-waarschuwing-encryptie",
-          "publishedDate": "Thu, 03 Dec 2026 06:45:00 GMT",
-          "description": "Bitcoin verliest ruim 12% en zakt naar het laagste punt sinds 2024. Oorzaak: een NSA-waarschuwing over AI en encryptie. Hoe groot is het risico?"
-        },
-        {
-          "title": "Bitcoin raakt voor het eerst sinds 2023 zijn gerealiseerde prijs",
-          "source": "Crypto Insiders",
-          "url": "https://www.crypto-insiders.nl/nieuws/bitcoin/bitcoin-raakt-voor-het-eerst-sinds-2023-zijn-gerealiseerde-prijs/",
-          "publishedDate": "Thu, 03 Dec 2026 05:55:00 GMT",
-          "description": "De koers van bitcoin is gezakt tot een niveau dat de gemiddelde waarde van munten op het netwerk weergeeft."
-        },
-        {
-          "title": "Bitcoin zakt naar laagste niveau sinds 2024 door zorgen over AI",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/economie/bitcoin-zakt-naar-laagste-niveau-sinds-2024-door-zorgen-over-ai",
-          "publishedDate": "Thu, 03 Dec 2026 04:20:00 GMT",
-          "description": "Bitcoin daalde 12 procent naar het laagste niveau sinds de zomer van 2024. Zorgen over AI en de veiligheid van cryptografie zetten de koers onder druk."
-        },
-        {
-          "title": "Bitcoin crasht naar laagste koers in ruim twee jaar: angst op cryptomarkt slaat toe",
-          "source": "Bitcoin Koers",
-          "url": "https://www.bitcoinkoers.org/nieuws/28-bitcoin-nieuws/4984-bitcoin-crasht-naar-laagste-koers-in-ruim-twee-jaar-angst-op-cryptomarkt-slaat-toe",
-          "publishedDate": "Thu, 03 Dec 2026 04:13:00 GMT",
-          "description": "Bitcoin is in korte tijd van ruim 60.000 dollar naar ongeveer 53.100 dollar gezakt. Daarmee is ook de eerdere bodem van 55.251 dollar overtuigend doorbroken."
-        },
-        {
-          "title": "Extreme angst rond Bitcoin koers: wat zeggen analisten op X?",
-          "source": "Bitcoin Koers",
-          "url": "https://www.bitcoinkoers.org/crypto-blog/4981-extreme-angst-rond-bitcoin-koers-wat-zeggen-analisten-op-x",
-          "publishedDate": "Thu, 03 Dec 2026 01:34:00 GMT",
-          "description": "De Bitcoin koers is opnieuw onder de grens van $60.000 gezakt, en het sentiment op de cryptomarkt is daarmee verder verslechterd. Volgens marktgegevens van donderdagochtend stond Bitcoin rond de $53.4 ..."
-        },
-        {
-          "title": "Bitcoin koers crasht 7% na waarschuwing Amerikaanse inlichtingendienst",
-          "source": "Newsbit",
-          "url": "https://newsbit.nl/bitcoin-koers-crasht-7-na-waarschuwing-amerikaanse-inlichtingendienst/",
-          "publishedDate": "Thu, 03 Dec 2026 01:13:00 GMT",
-          "description": "De Bitcoin koers crasht richting 56.000 dollar na een waarschuwing van de NSA. Beleggers vrezen voor de veiligheid van Bitcoin."
-        }
-      ]
-    },
-    {
-      "keyword": "geert boesjes",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "‘Intens verdriet’ bij Waddenfonds: directeur en bonuszoon onder slachtoffers van dodelijk ongeval met taxi",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/intens-verdriet-bij-waddenfonds-directeur-en-bonuszoon-onder-slachtoffers-van-dodelijk-ongeval-met-taxi~a0c09849/",
-          "publishedDate": "Thu, 03 Dec 2026 08:04:00 GMT",
-          "description": "Twee van de slachtoffers van het verkeersongeval in het Drentse Eursinge van afgelopen zondag zijn Waddenfonds-directeur Geert Boesjes en zijn ‘bonuszoon’ Sjoerd. Dat schrijven het bestuur en collega’ ..."
-        },
-        {
-          "title": "Directeur Waddenfonds onder slachtoffers verkeersongeluk Drenthe waarbij drie doden vielen",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5668578/directeur-waddenfonds-omgekomen-bij-verkeersongeluk-drenthe",
-          "publishedDate": "Thu, 03 Dec 2026 04:32:00 GMT",
-          "description": "Bij het fatale verkeersongeluk in het Drentse Eursinge waarbij zondag drie doden vielen, is directeur Geert Boesjes van het Waddenfonds om het leven gekomen. &quot;Onze wereld stond stil toen we maandagoch ..."
-        },
-        {
-          "title": "Fatale botsing in Drenthe: slachtoffers zijn mannen van 24, 41 en 65",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5667932/dodelijk-ongeluk-drenthe-eursinge",
-          "publishedDate": "Mon, 30 Nov 2026 02:56:00 GMT",
-          "description": "De mensen die gisteren omkwamen bij een ernstig ongeval bij het Drentse Eursinge zijn een 65-jarige man uit Wergea (Friesland), een 41-jarige man uit Ooststellingwerf (Friesland) en een 24-jarige man ..."
-        },
-        {
-          "title": "Directeur Waddenfonds overleden bij ongeluk in Drenthe",
-          "source": "RTV Noord",
-          "url": "https://www.rtvnoord.nl/cultuur/1457258/directeur-waddenfonds-overleden-bij-ongeluk-in-drenthe",
-          "publishedDate": "Thu, 03 Dec 2026 02:45:00 GMT",
-          "description": "Geert Boesjes (65), de directeur van het Waddenfonds, is overleden. Hij kwam zondag om het leven bij een ongeluk in het Drentse Eursinge."
-        },
-        {
-          "title": "Directeur Waddenfonds Geert Boesjes omgekomen bij verkeersongeluk",
-          "source": "W&#226;ldNet",
-          "url": "https://www.waldnet.nl/wn/nieuws/85921/Directeur_Waddenfonds_Geert_Boesjes_omgekomen_bij_verkeersongeluk.html",
-          "publishedDate": "Thu, 03 Dec 2026 01:51:00 GMT",
-          "description": "De 65-jarige Geert Boesjes (65) uit Wergea, secretaris-directeur van het Waddenfonds, kwam zondagmiddag om het leven bij het fatale ongeluk op de ..."
-        },
-        {
-          "title": "Directeur Waddenfonds Geert Boesjes (65) overleden bij ongeluk",
-          "source": "omroepzilt",
-          "url": "https://omroepzilt.nl/nieuws/algemeen/directeur-waddenfonds-geert-boesjes-65-overleden-bij-ongeluk/",
-          "publishedDate": "Thu, 03 Dec 2026 01:27:00 GMT",
-          "description": "Geert Boesjes (65) is zondagmiddag overleden na een botsing met een taxi. Het ongeluk gebeurde op de N381 in Drenthe. Boesjes was directeur van het ..."
-        },
-        {
-          "title": "Waadf&#251;ns djip rekke troch ferstjerren direkteur Geert Boesjes: &quot;Onze wereld stond stil&quot;",
-          "source": "Omrop Frysl&#226;n",
-          "url": "https://www.omropfryslan.nl/fy/nijs/19001922/waadfuns-djip-rekke-troch-ferstjerren-direkteur-geert-boesjes-onze-wereld-stond-stil",
-          "publishedDate": "Thu, 03 Dec 2026 00:36:00 GMT",
-          "description": "Direkteur Geert Boesjes fan it Waadf&#251;ns is &#244;fr&#251;ne snein om it libben kaam nei in botsing mei in taksy. Boesjes waard mar 65 jier &#226;ld."
-        },
-        {
-          "title": "Wordt Waddenfonds een Waddenfaciliteit of houdt het straks op? ’We moeten tempo maken’",
-          "source": "noordhollandsdagblad.nl",
-          "url": "https://www.noordhollandsdagblad.nl/regio/noordkop/noordkop-denhelder/wordt-waddenfonds-een-waddenfaciliteit-of-houdt-het-straks-op-we-moeten-tempo-maken/144376122.html",
-          "publishedDate": "Wed, 25 Mar 2026 03:32:00 GMT",
-          "description": "Den HelderHet voortbestaan van het Waddenfonds is met twee jaar verlengd. De tijd moet benut worden om een Waddenfaciliteit op te zetten, vindt directeur Geert Boesjes. „Dat moet echt dit jaar worden ..."
-        }
-      ]
-    },
-    {
-      "keyword": "ruud nijstad",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "TERUGLEZEN: Dubbele domper FC Twente: uit de beker en zorgen om knieblessure Ruud Nijstad",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/enschede/teruglezen-dubbele-domper-fc-twente-uit-de-beker-en-zorgen-om-knieblessure-ruud-nijstad~a8209ccc/?slug_rd=1",
-          "publishedDate": "Mon, 30 Nov 2026 18:54:00 GMT",
-          "description": "FC Twente heeft de eerste kans op Europees voetbal dit seizoen op een ontluisterende wijze weggegooid. De ploeg stelde tegen een gehavend Fortuna Sittard zwaar teleur en moest dat bekopen met een uits ..."
-        },
-        {
-          "title": "Grote zorgen bij FC Twente om Ruud Nijstad (18)",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/grote-zorgen-bij-fc-twente-om-ruud-nijstad-18/blt4af1f618225d82db",
-          "publishedDate": "Thu, 03 Dec 2026 02:24:00 GMT",
-          "description": "Een dramatische avond voor FC Twente woensdag. Fortuna Sittard knikkerde de Enschede&#235;rs uit het KNVB Bekertoernooi (1-0), en tot overmaat van ramp viel Ruud Nijstad geblesseerd uit."
-        },
-        {
-          "title": "Einde seizoen Nijstad? &quot;FC Twente vreest voor serieuze blessure&quot;",
-          "source": "Twentefans.nl",
-          "url": "https://www.twentefans.nl/einde-seizoen-nijstad-fc-twente-vreest-voor-serieuze-blessure/",
-          "publishedDate": "Thu, 03 Dec 2026 02:22:00 GMT",
-          "description": "Lees nu | FC Twente houdt rekening met een lange afwezigheid van Ruud Nijstad. De club uit Enschede zag de achttienjarige verdediger woensdag ..."
-        },
-        {
-          "title": "Aanvullende onderzoeken knie Nijstad: FC Twente en Europese topclubs houden adem in",
-          "source": "Twente Insite",
-          "url": "https://www.twenteinsite.nl/fc-twente-nieuws/aanvullende-onderzoeken-knie-nijstad-fc-twente-en-europese-topclubs-houden-adem-in",
-          "publishedDate": "Thu, 03 Dec 2026 01:57:00 GMT",
-          "description": "Aanvullende onderzoeken knie Nijstad: FC Twente en Europese topclubs houden adem in ..."
-        },
-        {
-          "title": "FC Twente vreest voor ernstige knieblessure bij Ruud Nijstad",
-          "source": "Twentefans.nl",
-          "url": "https://www.twentefans.nl/fc-twente-vreest-voor-ernstige-knieblessure-ruud-nijstad/",
-          "publishedDate": "Wed, 02 Dec 2026 22:07:00 GMT",
-          "description": "Lees nu | FC Twente heeft de eerste grote domper van het seizoen beleefd gisteravond. Het verloor met 1-0 van Fortuna Sittard en is daarmee ..."
-        },
-        {
-          "title": "FC Twente vreest voor ernstige knieblessure Nijstad",
-          "source": "Twente Insite",
-          "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-vreest-voor-ernstige-knieblessure-nijstad",
-          "publishedDate": "Wed, 02 Dec 2026 14:58:00 GMT",
-          "description": "Het is echter zeer de vraag of Nijstad zondag in actie kan komen in Deventer. Volgens Tubantia maakt men zich bij FC Twente zorgen over de knieblessure van de verdediger, al is het nog te vroeg om een ..."
-        },
-        {
-          "title": "Ruud Nijstad bereikt bij FC Twente volgend record met transferwaarde",
-          "source": "FootballTransfers",
-          "url": "https://www.footballtransfers.com/nl/transfernieuws/nl-eredivisie/2026/12/ruud-nijstad-bereikt-volgend-waarderecord-bij-fc-twente",
-          "publishedDate": "Wed, 02 Dec 2026 03:40:00 GMT",
-          "description": "Ruud Nijstad is dit seizoen niet meer weg te denken uit de basisopstelling van FC Twente. Zijn sportieve opmars zorgt ervoor dat zijn ETV nu naar een nieuwe recordhoogte gestegen is."
-        },
-        {
-          "title": "Dubbele domper FC Twente: uit de beker en zorgen om knieblessure Ruud Nijstad",
-          "source": "Tubantia",
-          "url": "https://www.tubantia.nl/fc-twente/dubbele-domper-fc-twente-uit-de-beker-en-zorgen-om-knieblessure-ruud-nijstad~a8209ccc/",
-          "publishedDate": "Tue, 01 Dec 2026 15:34:00 GMT",
-          "description": "FC Twente heeft de eerste kans op Europees voetbal dit seizoen op een ontluisterende wijze weggegooid. De ploeg stelde tegen een gehavend Fortuna Sittard zwaar teleur en moest dat bekopen met een uits ..."
-        },
-        {
-          "title": "‘Transferstrijd om Nijstad levert Twente 30 miljoen op’",
-          "source": "Soccernews.nl",
-          "url": "https://www.soccernews.nl/news/transferstrijd-om-nijstad-levert-twente-30-miljoen-op/",
-          "publishedDate": "Tue, 01 Dec 2026 05:02:00 GMT",
-          "description": "Ruud Nijstad staat er al tijden goed op bij FC Barcelona. Nu lijkt ook de rest van Europa wakker. Een strijd om zijn handtekening is aanstaande en gaat FC ..."
-        },
-        {
-          "title": "‘Bar&#231;a wil Nijstad, niet man van 65 miljoen’",
-          "source": "Soccernews.nl",
-          "url": "https://www.soccernews.nl/news/barca-wil-nijstad-niet-man-van-65-miljoen/",
-          "publishedDate": "Fri, 27 Nov 2026 11:51:00 GMT",
-          "description": "Erik ten Hag mag binnenkort om tafel met FC Barcelona. De technisch directeur van FC Twente weet dat Ruud Nijstad bovenaan de wensenlijst staat in ..."
-        }
-      ]
-    },
-    {
-      "keyword": "emmen - utrecht",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "LIVE KNVB-beker | Mark Otten voert in Emmen &#233;&#233;n wijziging door bij FC Utrecht, bekijk hier de opstelling",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/live-knvb-beker-mark-otten-voert-in-emmen-een-wijziging-door-bij-fc-utrecht-bekijk-hier-de-opstelling~aa5c5097/",
-          "publishedDate": "Thu, 03 Dec 2026 09:58:00 GMT",
-          "description": "FC Utrecht vervolgt om 18.45 uur zijn jacht op de Europjackpot KNVB Beker in Emmen. Bij de club uit de Keuken Kampioen Divisie wil de ploeg van Mark Otten niet alleen het goede vertrouwen na de zege o ..."
-        },
-        {
-          "title": "KNVB-beker | FC Utrecht verdubbelt score in Emmen, straks Ajax in actie",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6418684/knvb-beker-fc-utrecht-verdubbelt-score-in-emmen-straks-ajax-in-actie.html",
-          "publishedDate": "Thu, 03 Dec 2026 09:41:00 GMT",
-          "description": "Welkom in het liveblog van de KNVB-beker! Hier houden we je op de hoogte van de duels in de zestiende finales. Onder meer Ajax komt vanavond in actie. Veel plezier!"
-        },
-        {
-          "title": "Carus zorgt voor aansluitingstreffer Emmen tegen Utrecht • Ajax straks thuis tegen Den Bosch",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2642133-carus-zorgt-voor-aansluitingstreffer-emmen-tegen-utrecht-ajax-straks-thuis-tegen-den-bosch",
-          "publishedDate": "Thu, 03 Dec 2026 09:22:00 GMT",
-          "description": "FC Utrecht begint met bijna dezelfde opstelling aan de wedstrijd tegen FC Emmen als afgelopen weekend in de competitie tegen ADO Den Haag. Alleen Niklas Vesterlund is nieuw in de basiself. Hij ..."
-        },
-        {
-          "title": "LIVE KNVB-beker | FC Utrecht ontsnapt aan vroege achterstand na knal op de lat van Rhein",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/voetbal/live-knvb-beker-fc-utrecht-ontsnapt-aan-vroege-achterstand-na-knal-op-de-lat-van-rhein~aa5c5097/",
-          "publishedDate": "Thu, 03 Dec 2026 10:53:00 GMT",
-          "description": "FC Utrecht is in Emmen begonnen aan de tweede ronde uur van de Europjackpot KNVB Beker. Doel voor de bezoekers: de achtste finales halen! Volg het in ons liveblog."
-        },
-        {
-          "title": "Livestream: Luister nu naar de 2e helft van FC Emmen - FC Utrecht | Stand: 1-2",
-          "source": "RTV Utrecht",
-          "url": "https://www.rtvutrecht.nl/sport/4128763/livestream-luister-nu-naar-de-2e-helft-van-fc-emmen-fc-utrecht-stand-1-2",
-          "publishedDate": "Thu, 03 Dec 2026 10:47:00 GMT",
-          "description": "In de tweede ronde van de KNVB Beker speelt FC Utrecht tegen FC Emmen voor een plaats bij de laatste 16. Luister live via de stream van RTV Utrecht Sport. De uitzending kun je hier horen en begint om ..."
-        },
-        {
-          "title": "Live Eurojackpot KNVB Beker 18.45 uur | FC Emmen - FC Utrecht (1-2)",
-          "source": "Ajax Showtime on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/live-eurojackpot-knvb-beker-18-45-uur-fc-emmen-fc-utrecht-1-2/ar-AA2iL9Fs",
-          "publishedDate": "Thu, 03 Dec 2026 10:25:00 GMT",
-          "description": "Dit is het livetopic voor het programma dat donderdagavond wordt afgewerkt in de Eurojackpot KNVB Beker. Ajax neemt het in eigen huis op tegen Keuken Kampioen Divisie-club FC Den Bosch, maar er staan ..."
-        },
-        {
-          "title": "FC Utrecht slaat toe in beginfase, Emmen raakt twee keer de lat (0-2)",
-          "source": "RTV Drenthe",
-          "url": "https://www.rtvdrenthe.nl/sport/19003467/fc-utrecht-slaat-toe-in-beginfase-emmen-raakt-twee-keer-de-lat-0-2",
-          "publishedDate": "Thu, 03 Dec 2026 10:15:00 GMT",
-          "description": "FC Emmen start met Kelle Roos onder de lat FC Utrecht is na de zege van zondag de nummer dertien in de eredivisie Stan van Manen speelt voor de geblesseerde Jack Cooper-Love ..."
-        },
-        {
-          "title": "FC Emmen begint sterk, maar FC Utrecht leidt vroeg (0-1)",
-          "source": "RTV Drenthe",
-          "url": "https://www.rtvdrenthe.nl/sport/19003467/fc-emmen-begint-sterk-maar-fc-utrecht-leidt-vroeg-0-1",
-          "publishedDate": "Thu, 03 Dec 2026 09:58:00 GMT",
-          "description": "FC Emmen start met Kelle Roos onder de lat FC Utrecht is na de zege van zondag de nummer dertien in de eredivisie Stan van Manen speelt voor de geblesseerde Jack Cooper-Love ..."
-        },
-        {
-          "title": "Praat mee op VP: FC Emmen – FC Utrecht",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/praat-mee-op-vp-fc-emmen-fc-utrecht/ar-AA2iNJS2",
-          "publishedDate": "Thu, 03 Dec 2026 09:45:01 GMT",
-          "description": "FC Emmen en FC Utrecht trappen donderdag de bekeravond af. De wedstrijd begint om 18.45 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
-        },
-        {
-          "title": "LIVE KNVB-beker | Tik voor FC Utrecht vlak voor rust: Emmen brengt spanning terug",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/voetbal/live-knvb-beker-tik-voor-fc-utrecht-vlak-voor-rust-emmen-brengt-spanning-terug~aa5c5097/",
-          "publishedDate": "Wed, 02 Dec 2026 21:32:00 GMT",
-          "description": "FC Utrecht is in Emmen begonnen aan de tweede ronde uur van de Europjackpot KNVB Beker. Doel voor de bezoekers: de achtste finales halen! Volg het in ons liveblog."
-        }
-      ]
-    },
-    {
-      "keyword": "chedric seedorf",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Chedric Seedorf op eigen benen: ’Ik was altijd het broertje van’",
-          "source": "De Telegraaf",
-          "url": "https://www.telegraaf.nl/sport/voetbal/chedric-seedorf-op-eigen-benen-ik-was-altijd-het-broertje-van/64693924.html",
-          "publishedDate": "Wed, 15 Jul 2020 08:00:00 GMT",
-          "description": "„Ik ben blij dat ik als oefenmeester zelf het heft in handen heb en dat ik word beoordeeld op mijn kwaliteiten als trainer, en niet als het ’broertje van’”, vertelt Chedric opgetogen. Als voetballer ..."
-        },
-        {
-          "title": "Bekerdebacle blijkt breekpunt: AFC en Seedorf per direct uit elkaar",
-          "source": "Het Amsterdamsche Voetbal",
-          "url": "https://www.hetamsterdamschevoetbal.nl/bekerdebacle-blijkt-breekpunt-afc-en-seedorf-per-direct-uit-elkaar/",
-          "publishedDate": "Wed, 02 Dec 2026 22:25:00 GMT",
-          "description": "Bekerdebacle blijkt breekpunt: AFC en Seedorf per direct uit elkaar. Nog geen 24 uur na de pijnlijke bekeruitschakeling tegen Purmersteijn ..."
-        },
-        {
-          "title": "AFC en trainer Chedric Seedorf per direct uit elkaar",
-          "source": "Amsterdamsdagblad",
-          "url": "https://www.amsterdamsdagblad.nl/amsterdamsche-football-club/afc-en-trainer-chedric-seedorf-per-direct-uit-elkaar",
-          "publishedDate": "Wed, 02 Dec 2026 21:29:00 GMT",
-          "description": "AFC maakt bekend dat de samenwerking met hoofdtrainer Chedric Seedorf per direct wordt be&#235;indigd. Chedric heeft besloten terug te treden als hoofdtrainer van het eerste elftal. In het belang van het ..."
-        },
-        {
-          "title": "Trainer stapt onmiddellijk op na blamage in KNVB Beker",
+          "title": "M&#237;chel S&#225;nchez stapt plotseling op speler van FC Den Bosch af: 'Hij zei...'",
           "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/chedric-seedorf-stapt-op-afc",
-          "publishedDate": "Wed, 02 Dec 2026 14:37:00 GMT",
-          "description": "Nog geen 24 uur na het pijnlijke bekerdeb&#226;cle tegen Purmersteijn stapt Chedric Seedorf per direct op bij AFC. Het initiatief lag bij de trainer zelf."
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/sheddy-barglan-complimenten-michel-sanchez-ajax",
+          "publishedDate": "Fri, 04 Dec 2026 00:49:00 GMT",
+          "description": "Hij maakte de Ajax-defensie tureluurs en kreeg na zijn wissel plots een hand van M&#237;chel S&#225;nchez. Sheddy Barglan blikt terug op een bijzondere avond."
         },
         {
-          "title": "Na bekerblamage stapt Chedric Seedorf op bij AFC",
-          "source": "NH Nieuws",
-          "url": "https://www.nhnieuws.nl/nieuws/366098/na-bekerblamage-stapt-chedric-seedorf-op-bij-afc",
-          "publishedDate": "Wed, 02 Dec 2026 14:15:00 GMT",
-          "description": "Chedric Seedorf stopt per direct als hoofdtrainer van AFC na bekeruitschakeling tegen Purmersteijn. Club staat elfde en zoekt nu een nieuwe coach. Lees verder."
-        },
-        {
-          "title": "AFC en Chedric Seedorf be&#235;indigen samenwerking",
-          "source": "afc",
-          "url": "https://www.afc.nl/afc-en-chedric-seedorf-beeindigen-samenwerking/",
-          "publishedDate": "Wed, 02 Dec 2026 09:41:00 GMT",
-          "description": "Amsterdam, 2 december 2026 AFC maakt bekend dat de samenwerking met hoofdtrainer Chedric Seedorf per direct wordt be&#235;indigd. Chedric heeft besloten terug te ..."
-        },
-        {
-          "title": "AFC zet zichzelf te kijk bij RKAV Volendam",
-          "source": "Het Amsterdamsche Voetbal",
-          "url": "https://www.hetamsterdamschevoetbal.nl/afc-zet-zichzelf-te-kijk-bij-rkav-volendam/",
-          "publishedDate": "Sat, 21 Nov 2026 12:34:00 GMT",
-          "description": "AFC zet zichzelf te kijk bij RKAV Volendam. Net nu er sprake was van een voorzichtig opgaande lijn bij AFC, zakte de ploeg door het ijs ..."
-        },
-        {
-          "title": "AC Milan verhuurt Chedric Seedorf aan Haarlem",
-          "source": "Vi",
-          "url": "https://www.vi.nl/nieuws/ac-milan-verhuurt-chedric-seedorf-aan-haarlem",
-          "publishedDate": "Mon, 02 Feb 2009 12:08:00 GMT",
-          "description": "Haarlem biedt Chedric Seedorf tot het einde van het seizoen onderdak. De 25-jarige middenvelder was actief voor de reserves van AC Milan. 'Chedric traint vanaf woensdag met de selectie mee', zegt ..."
-        },
-        {
-          "title": "Broer van Hercules",
-          "source": "Knack",
-          "url": "https://www.knack.be/sport/broer-van-hercules/",
-          "publishedDate": "Wed, 15 Aug 2007 15:00:00 GMT",
-          "description": "Bij KV Oostende timmert Chedric Seedorf, de broer van viervoudig Champions Leaguewinnaar Clarence, ijverig aan zijn carri&#232;re. Hoe het gaat ? Rustig”, antwoordt Chedric Seedorf, speler van KV Oostende ..."
+          "title": "Ajax haalt laatste zestien na ruime overwinning met smetje door Wijndal-blessure",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/ajax-haalt-laatste-zestien-na-ruime-overwinning-met-smetje-90442825",
+          "publishedDate": "Thu, 03 Dec 2026 12:46:00 GMT",
+          "description": "Ajax bereikte donderdagavond de laatste zestien van het KNVB-beker met een overwinning van 5-2 op FC Den Bosch."
         }
       ]
     },
@@ -364,13 +25,6 @@
       "keyword": "andré hazes",
       "trafficLabel": "10K+",
       "articles": [
-        {
-          "title": "Andr&#233; Hazes legt in tranen uit dat hij bijna weer naar de fles greep",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5668565/andre-hazes-legt-tranen-uit-dat-hij-vanwege-stemproblemen-bijna-naar-de",
-          "publishedDate": "Thu, 03 Dec 2026 03:48:00 GMT",
-          "description": "Het was niet de bedoeling om de beelden te delen, maar nu Andr&#233; Hazes (32) gewend is aan het idee dat hij voorlopig niet kan zingen, besluit hij open kaart te spelen met de luisteraars van 'ADHAZES'."
-        },
         {
           "title": "Gordon doet schokkende onthulling over Andr&#233; Hazes sr.: 'Hij sloeg haar waar wij bij waren'",
           "source": "RTL Nieuws &amp; Entertainment",
@@ -386,6 +40,20 @@
           "description": "Rachel Hazes heeft de muziekrechten van Andr&#233; Hazes verkocht aan investeringsfonds Pythagoras Music Fund (PMF). Dat meldt het bedrijf in een verklaring na berichtgeving(opent in nieuw venster) van De ..."
         },
         {
+          "title": "Rachel Hazes verkoopt muziekrechten van Hazes sr.: ‘En Andr&#233; junior zich mag weer noemen zoals hij wil’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/show/rachel-hazes-verkoopt-muziekrechten-van-hazes-sr-en-andre-junior-mag-zich-weer-noemen-zoals-hij-wil~abae8d20/",
+          "publishedDate": "Mon, 09 Nov 2026 04:43:00 GMT",
+          "description": "Ze knokte er jaren voor, tegen haar eigen kinderen nota bene, maar Rachel Hazes heeft de rechten van het nalatenschap van Andr&#233; Hazes sr. verkocht. Aan investeringsfonds PMF. Andr&#233;’s kinderen verdiene ..."
+        },
+        {
+          "title": "Foto's: dit is de knappe vriendin van Andr&#233; Hazes (&#233;n de dochter van een andere BN'er)",
+          "source": "MAN MAN on MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/foto-s-dit-is-de-knappe-vriendin-van-andr%C3%A9-hazes-%C3%A9n-de-dochter-van-een-andere-bn-er/ar-AA1JzxGe",
+          "publishedDate": "Thu, 03 Dec 2026 23:31:43 GMT",
+          "description": "Als je een beetje oplet in de Nederlandse showbizz, weet je dat een relatie van Andr&#233; Hazes Jr. nooit zomaar een relatie ..."
+        },
+        {
           "title": "Andr&#233; Hazes neemt het op voor ex Sarah van Soelen",
           "source": "Ditjes en Datjes",
           "url": "https://www.ditjesendatjes.nl/andre-hazes-neemt-het-op-voor-ex-sarah-van-soelen",
@@ -398,13 +66,6 @@
           "url": "https://www.shownieuws.nl/entertainment/bners/hazes/artikelen/andre-hazes-tranen-pauze-optreden-verleiding-alcohol",
           "publishedDate": "Thu, 03 Dec 2026 05:35:00 GMT",
           "description": "Andr&#233; Hazes deelt emotioneel zijn worsteling met alcohol en neemt een pauze van optredens. Zijn zus Roxeanne steunt hem in deze dappere beslissing."
-        },
-        {
-          "title": "Greet Rouffaer is oma geworden, Andr&#233; Hazes in tranen tijdens podcast",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/bv/greet-rouffaer-is-oma-geworden-andre-hazes-in-tranen-tijdens-podcast~a8f6e5ac/",
-          "publishedDate": "Wed, 02 Dec 2026 21:00:00 GMT",
-          "description": "The show must go on, want de showbizzwereld staat nooit stil. Wat jouw favoriete BV’s de laatste 24 uur hebben uitgespookt, ontdek je hier in onze nieuwsstream."
         },
         {
           "title": "Andr&#233; Hazes twijfelt aan liefdesavontuur Emma Heesters",
@@ -437,250 +98,505 @@
       ]
     },
     {
-      "keyword": "chi mcbride",
+      "keyword": "oorlog",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Amerikaanse acteur Chi McBride, bekend van Hawaii-Five-0, op 65-jarige leeftijd overleden",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/amerikaanse-acteur-chi-mcbride-bekend-van-hawaii-five-0-op-65-jarige-leeftijd-overleden~a98af398/",
-          "publishedDate": "Wed, 02 Dec 2026 23:43:00 GMT",
-          "description": "De Amerikaanse acteur Chi McBride is op 65-jarige leeftijd onverwacht overleden, melden Amerikaanse media. McBride speelde vooral in Amerikaanse televisieseries als Boston Public, Hawaii Five-0 en Pus ..."
-        },
-        {
-          "title": "‘Hawaii Five-0’ actor Chi McBride dies suddenly at 65 years old",
-          "source": "New York Daily News",
-          "url": "https://www.nydailynews.com/2026/12/03/chi-mcbride-dead-65/",
-          "publishedDate": "Thu, 03 Dec 2026 09:01:00 GMT",
-          "description": "Chi McBride, an actor known for appearing on hit shows like “Boston Public” and “Hawaii Five-0,” has died at the age of 65."
-        },
-        {
-          "title": "Chi McBride’s Wife: Meet Julissa Marquez &amp; Learn About Their Family",
-          "source": "Hollywood Life on MSN",
-          "url": "https://www.msn.com/en-us/news/other/chi-mcbride-s-wife-meet-julissa-marquez-learn-about-their-family/ar-AA2iN6ye",
-          "publishedDate": "Thu, 03 Dec 2026 05:36:20 GMT",
-          "description": "Chi McBride shared a largely private life with his wife, Julissa Marquez. Learn more about the actress and their years together after his unexpected death."
-        },
-        {
-          "title": "Chi McBride’s Cause of Death: Updates on How the ‘Hawaii Five-0’ Actor Died",
-          "source": "Hollywood Life on MSN",
-          "url": "https://www.msn.com/en-us/news/other/chi-mcbride-s-cause-of-death-updates-on-how-the-hawaii-five-0-actor-died/ar-AA2iMwNf",
-          "publishedDate": "Thu, 03 Dec 2026 03:55:00 GMT",
-          "description": "Chi McBride’s son confirmed the ‘Hawaii Five-0’ actor died unexpectedly at 65. Learn what’s been shared about his passing."
-        },
-        {
-          "title": "Chi McBride has passed away: biography, cause of death, and net worth",
-          "source": "Revista Merca2.0",
-          "url": "https://www.merca20.com/chi-mcbride-has-passed-away-biography-cause-of-death-and-net-worth/",
-          "publishedDate": "Thu, 03 Dec 2026 03:16:00 GMT",
-          "description": "Chi McBride has passed away at 65. Learn about his cause of death, biography, estimated $10 million net worth, movies and TV shows ..."
-        },
-        {
-          "title": "'The Terminal'-acteur Chi McBride overleden op 65-jarige leeftijd",
-          "source": "FilmVandaag.nl on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/the-terminal-acteur-chi-mcbride-overleden-op-65-jarige-leeftijd/ar-AA2iLHn2",
-          "publishedDate": "Thu, 03 Dec 2026 01:42:38 GMT",
-          "description": "Verdrietig nieuws: acteur Chi McBride is op 65-jarige leeftijd overleden. Hij was vooral bekend van zijn rollen in series als Hawaii ..."
-        },
-        {
-          "title": "Amerikaanse acteur Chi McBride op 65-jarige leeftijd overleden",
-          "source": ".ANP on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/nieuws/amerikaanse-acteur-chi-mcbride-op-65-jarige-leeftijd-overleden/ar-AA2iLCNf",
-          "publishedDate": "Wed, 02 Dec 2026 22:38:03 GMT",
-          "description": "De Amerikaanse acteur Chi McBride is op 65-jarige leeftijd onverwacht overleden, melden Amerikaanse media. McBride speelde vooral in Amerikaanse televisieseries als Boston Public, Hawaii Five-0 en Pus ..."
-        },
-        {
-          "title": "Chi McBride, bekend van Hawaii Five-0 en Pushing Daisies, overleden op 65-jarige leeftijd",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/chi-mcbride-overleden-hawaii-five-0-pushing-daisies",
-          "publishedDate": "Wed, 02 Dec 2026 22:27:00 GMT",
-          "description": "Chi McBride, bekend van Boston Public, Pushing Daisies en Hawaii Five-0, is op 65-jarige leeftijd overleden. De Amerikaanse acteur bleef tot in 2026 op het ..."
-        },
-        {
-          "title": "Chi McBride, actorul din „Hawaii 5.0” și „Boston Public”, a murit la 65 de ani. Fiul său, &#238;n stare de șoc: „Nimeni nu se aștepta”",
-          "source": "Adevărul",
-          "url": "https://adevarul.ro/showbiz/vedete/chi-mcbride-actorul-din-hawaii-50-si-boston-2576348.html",
-          "publishedDate": "Wed, 02 Dec 2026 22:05:00 GMT",
-          "description": "Kenneth „Chi” McBride, care l-a interpretat pe căpitanul Lou Grover &#238;n versiunea relansată a serialului „Hawaii 5.0” și pe directorul de liceu Steven Harper &#238;n „Boston Public”, dar și-a făcut apariția ..."
-        },
-        {
-          "title": "Chi McBride",
-          "source": "Nijmegen",
-          "url": "https://www.biosagenda.nl/p23038_chi-mcbride.html",
-          "publishedDate": "Wed, 17 Apr 2024 17:00:00 GMT",
-          "description": "Biosagenda.nl - De meest complete filmwebsite van Nederland biedt alle bioscoopagenda's, &#243;&#243;k THUIS VOD, Streaming en TV en alle films die in Nederland en Vlaanderen te zien zijn. Daarnaast besteden we ..."
-        }
-      ]
-    },
-    {
-      "keyword": "kelly piquet",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Baby on board! Kelly Piquet is zwanger van haar tweede kindje met Max Verstappen",
-          "source": "Vogue Nederland",
-          "url": "https://www.vogue.nl/cultuur/celebrity-cultuur/kelly-piquet-max-verstappen-zwanger-tweede-kind/",
-          "publishedDate": "Thu, 03 Dec 2026 06:00:00 GMT",
-          "description": "Baby on board! Kelly Piquet is zwanger en verwacht samen met Max Verstappen hun tweede kindje. Bekijk de aankondiging hier."
-        },
-        {
-          "title": "Max Verstappen en Kelly Piquet verwachten tweede kindje",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/show/max-verstappen-en-kelly-piquet-verwachten-tweede-kindje~ac34e77f/",
-          "publishedDate": "Thu, 03 Dec 2026 03:42:00 GMT",
-          "description": "Babynieuws voor Max Verstappen (29) en Kelly Piquet (37): het koppel verwacht een tweede kindje. Dat maken ze donderdag bekend op Instagram."
-        },
-        {
-          "title": "Babynieuws! Max Verstappen en Kelly Piquet verwachten tweede kindje samen",
-          "source": "Grazia on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/other/babynieuws-max-verstappen-en-kelly-piquet-verwachten-tweede-kindje-samen/ar-AA2iMvpy",
-          "publishedDate": "Thu, 03 Dec 2026 03:30:00 GMT",
-          "description": "Heel leuk babynieuws voor Max Verstappen en Kelly Piquet! De Formule 1-coureur en zijn vriendin maken zojuist via Instagram bekend dat ze samen een tweede kindje verwachten."
-        },
-        {
-          "title": "Max Verstappen en Kelly Piquet verwachten tweede kindje: ‘Dezelfde plek, twee jaar later’",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/mini/zwanger/max-verstappen-kelly-piquet-tweede-kindje~8417159",
-          "publishedDate": "Thu, 03 Dec 2026 03:29:00 GMT",
-          "description": "Max Verstappen en zijn vriendin Kelly Piquet verwachten een tweede kindje. Dat laat de Formule 1-coureur weten op Instagram. Bekijk het hier."
-        },
-        {
-          "title": "Max Verstappen en Kelly Piquet bevestigen geruchten: 'Nog een kleintje onderweg'",
-          "source": "Mee Met Oranje",
-          "url": "https://www.meemetoranje.nl/formule-1/nieuws/max-verstappen-kelly-piquet-zwanger-tweede-kind/",
-          "publishedDate": "Thu, 03 Dec 2026 03:06:00 GMT",
-          "description": "Max Verstappen en Kelly Piquet delen twee jaar na de aankondiging van hun eerste zwangerschap opnieuw bijzonder gezinsnieuws."
-        },
-        {
-          "title": "Prachtig nieuws: Max Verstappen en Kelly Piquet in verwachting van tweede kindje",
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/nl/f1-nieuws/1093709/prachtig-nieuws-max-verstappen-en-kelly-piquet-in-verwachting-van-tweede-kindje/",
-          "publishedDate": "Thu, 03 Dec 2026 02:54:00 GMT",
-          "description": "Max Verstappen en Kelly Piquet zijn in verwachting van een tweede kindje, zo maakt het stel donderdagochtend trots bekend op Instagram. Daarmee gaat Lily een broertje of zusje krijgen, terwijl ..."
-        },
-        {
-          "title": "Formule 1-icoon Max Verstappen (29) komt met groot nieuws: vriendin Kelly Piquet (37) opnieuw zwanger",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/formule-1/nieuws/formule-1-icoon-max-verstappen-29-komt-met-groot-nieuws-vriendin-kelly-piquet-37-opnieuw-zwanger-2026120309470239632/",
-          "publishedDate": "Thu, 03 Dec 2026 02:47:00 GMT",
-          "description": "Groot nieuws voor Max Verstappen en Kelly Piquet. Het Formule 1-icoon en geliefde hebben bekendgemaakt dat Piquet opnieuw zwanger is. Via Instagram deelden ze het grote nieuws. Dat betekent dat er een ..."
-        },
-        {
-          "title": "Max Verstappen wordt voor de tweede keer vader",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/entertainment/bners/artikelen/max-verstappen-kelly-piquet-zwanger-tweede-kindje",
-          "publishedDate": "Thu, 03 Dec 2026 02:44:00 GMT",
-          "description": "Max Verstappen en Kelly Piquet hebben bekendgemaakt dat ze opnieuw een kindje verwachten. Het nieuws deelden ze via sociale media."
-        },
-        {
-          "title": "Verstappen en Kelly Piquet verrassen met prachtig babynieuws",
-          "source": "GPblog",
-          "url": "https://www.gpblog.com/nl/breaking-news/max-verstappen-en-kelly-piquet-delen-heuglijk-nieuws-nieuwe-baby-op-komst",
-          "publishedDate": "Thu, 03 Dec 2026 02:35:00 GMT",
-          "description": "Max Verstappen en Kelly Piquet verwachten opnieuw een kindje. Het stel heeft vandaag bekendgemaakt dat Kelly in verwachting is.&#160;Dochter Lily wordt daarmee grote zus en ook Penelope krijgt er nog een b ..."
-        },
-        {
-          "title": "Max Verstappen deelt groot babynieuws met deze lieve foto: ‘Weer een kleintje onderweg’",
-          "source": "ELLE",
-          "url": "https://www.elle.com/nl/lifestyle/lifestyle-nieuws/a74597811/max-verstappen-tweede-kindje/",
-          "publishedDate": "Thu, 03 Dec 2026 02:13:00 GMT",
-          "description": "Het wordt het tweede kindje van Max en Kelly samen. Hun dochter Lily werd in 2025 geboren en is straks dus grote zus. Kelly heeft daarnaast al een dochter, Penelope, uit haar eerdere relatie met voorm ..."
-        }
-      ]
-    },
-    {
-      "keyword": "intersolve",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Grootste deel Nederlandse cadeaukaarten werkt niet door hack",
+          "title": "Prijzige tickets en concerten bij F1 in Abu Dhabi, terwijl Golf-oorlog verder oplaait",
           "source": "NOS",
-          "url": "https://nos.nl/artikel/2642060-grootste-deel-nederlandse-cadeaukaarten-werkt-niet-door-hack",
-          "publishedDate": "Thu, 03 Dec 2026 01:38:00 GMT",
-          "description": "Intersolve is de dienstverlener voor de kaarten van onder meer de VVV, HEMA, Bol, Hunkem&#246;ller en Wehkamp. Het gaat om ruim 800 merken&#160;in totaal."
+          "url": "https://nos.nl/artikel/2642195-prijzige-tickets-en-concerten-bij-f1-in-abu-dhabi-terwijl-golf-oorlog-verder-oplaait",
+          "publishedDate": "Thu, 03 Dec 2026 23:42:00 GMT",
+          "description": "In Qatar bleef het rustig, maar de Formule 1 heeft nog een grand prix in Golfregio voor de boeg: Abu Dhabi. Er zijn nog kaartjes."
         },
         {
-          "title": "Ook Haagse Ooievaarspas getroffen door cyberaanval bij Intersolve",
-          "source": "Voorburgs Dagblad",
-          "url": "https://voorburgsdagblad.nl/Den%20Haag%20&amp;%20Regio/ook-haagse-ooievaarspas-getroffen-door-cyberaanval-bij-intersolve",
-          "publishedDate": "Thu, 03 Dec 2026 09:42:00 GMT",
-          "description": "De cyberaanval bij Intersolve heeft ook gevolgen voor de Ooievaarspas in Den Haag. De pas, waarmee inwoners van Den Haag met een laag inkomen gebruik kunnen maken van verschillende voorzieningen en ac"
+          "title": "Emiraatse Lana Nusseibeh mogelijk de nieuwe VN-chef – wat is de rol van haar land bij de oorlog in Soedan?",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/03/emiraatse-lana-nusseibeh-mogelijk-de-nieuwe-vn-chef-wat-is-de-rol-van-haar-land-bij-de-oorlog-in-soedan-a4942888",
+          "publishedDate": "Thu, 03 Dec 2026 11:23:00 GMT",
+          "description": "Oorlog in Soedan: Lana Nusseibeh uit Verenigde Arabische Emiraten is de voornaamste kandidaat om de volgende secretaris-generaal van de Verenigde Naties te worden. Daardoor staat de rol van haar land ..."
+        },
+        {
+          "title": "Amerikaanse buitenlandminister Rubio waarschuwt: ‘Oorlog in Oekra&#239;ne kan overslaan naar andere landen’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/wereld/amerikaanse-buitenlandminister-rubio-waarschuwt-oorlog-in-oekraine-kan-overslaan-naar-andere-landen~b5c73a0f/",
+          "publishedDate": "Thu, 03 Dec 2026 08:08:00 GMT",
+          "description": "De Amerikaanse minister Marco Rubio probeerde zijn Navo-bondgenoten woensdag richting een snelle vredesdeal met Rusland te dirigeren. Hij waarschuwde dat de strijd in Oekra&#239;ne kan overslaan naar ander ..."
+        },
+        {
+          "title": "Door de oorlog in Oekra&#239;ne rinkelt de kassa bij Nederlandse wapenbedrijven, Amerika niet langer grootste klant",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/economie/door-de-oorlog-in-oekraine-rinkelt-de-kassa-bij-nederlandse-wapenbedrijven-amerika-niet-langer-grootste-klant~a80d37d3/",
+          "publishedDate": "Thu, 03 Dec 2026 02:00:00 GMT",
+          "description": "De oorlog in Oekra&#239;ne laat de kassa’s van de Nederlandse wapenindustrie harder rinkelen dan ooit. Alleen al de eerste acht maanden van dit jaar verkochten ze 30 procent meer spullen aan buitenlandse m ..."
+        },
+        {
+          "title": "Emiraten trekken zich terug uit gesprekken over einde aan oorlog in Sudan",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642021-emiraten-trekken-zich-terug-uit-gesprekken-over-einde-aan-oorlog-in-sudan",
+          "publishedDate": "Wed, 02 Dec 2026 12:52:00 GMT",
+          "description": "De Verenigde Arabische Emiraten worden ervan beschuldigd de paramilitaire RSF te steunen, die gruweldaden gepleegd hebben in Sudan."
+        },
+        {
+          "title": "Rubio waarschuwt voor ‘onvoorstelbare risico’s’ van uitbreiding van Poetins oorlog in Oekra&#239;ne",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/02/rubio-waarschuwt-voor-onvoorstelbare-risicos-van-uitbreiding-van-poetins-oorlog-in-oekraine-a4942784",
+          "publishedDate": "Wed, 02 Dec 2026 11:20:00 GMT",
+          "description": "NAVO-overleg in Brussel: Er zijn „alarmerende” tekenen dat het conflict uitzaait naar andere landen, zei de Amerikaanse minister van Buitenlandse Zaken in Brussel. De Russische agressie werpt de vraag ..."
+        },
+        {
+          "title": "Marco Rubio waarschuwt voor verspreiding oorlog naar andere landen",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/marco-rubio-waarschuwt-voor-verspreiding-oorlog-naar-andere-landen~baff2374/",
+          "publishedDate": "Wed, 02 Dec 2026 11:11:00 GMT",
+          "description": "De oorlog in Oekra&#239;ne dreigt zich ‘op een alarmerende manier’ te verspreiden naar andere landen, waarschuwde de Amerikaanse buitenlandminister Marco Rubio woensdag tijdens een Navo-bijeenkomst in Brus ..."
+        },
+        {
+          "title": "Mexicanen worden geronseld in oorlog tussen Rusland en Oekra&#239;ne",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/buitenland/mexicanen-worden-geronseld-in-oorlog-tussen-rusland-en-oekraine",
+          "publishedDate": "Thu, 03 Dec 2026 09:21:00 GMT",
+          "description": "Nepvacatures zouden Mexicaanse burgers naar de oorlog tussen Rusland en Oekra&#239;ne lokken. Meer dan tachtig mannen dachten werk te vinden als monteur, beveiliger of bouwvakker."
+        },
+        {
+          "title": "Nieuwe directeur voor Nationaal Museum Tachtigjarige Oorlog",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/oost-gelre/nieuwe-directeur-voor-nationaal-museum-tachtigjarige-oorlog~abeca7f8/",
+          "publishedDate": "Thu, 03 Dec 2026 06:21:00 GMT",
+          "description": "Theo Meereboer wordt de nieuwe directeur van het Nationaal Museum Tachtigjarige Oorlog in Groenlo. Hij begint 1 januari en volgt Daphne Maas op, die aan het einde van dit jaar stopt."
+        },
+        {
+          "title": "Iran dreigt met grootste economische crisis van de eeuw bij hervatting oorlog",
+          "source": "BNR Nieuwsradio",
+          "url": "https://www.bnr.nl/nieuws/internationaal/10616330/iran-dreigt-met-grootste-economische-crisis-van-de-eeuw-bij-hervatting-oorlog",
+          "publishedDate": "Mon, 30 Nov 2026 01:52:00 GMT",
+          "description": "Iran zal de grootste economische crisis van de eeuw veroorzaken in de Verenigde Staten als de Amerikanen de oorlog in Iran hervatten. Daarmee dreigt de hoogste veiligheidsfunctionaris van Iran, Mohsen ..."
         }
       ]
     },
     {
-      "keyword": "aravel",
+      "keyword": "owen wijndal",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Air France-KLM wordt Aravel Group: KLM blijft op vliegtuigen staan",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/economie/artikel/5668653/air-france-klm-verder-onder-naam-aravel-group-klm-blijft-op",
-          "publishedDate": "Thu, 03 Dec 2026 10:47:00 GMT",
-          "description": "Air France-KLM gaat zijn naam veranderen in Aravel Group. Dat heeft de Frans-Nederlandse luchtvaartmaatschappij vandaag bekendgemaakt. De nieuwe naam gaat niet gelden voor de afzonderlijke luchtvaartm ..."
-        },
-        {
-          "title": "Adieu Air France-KLM, moederconcern van Franse en Nederlandse maatschappijen heet nu Aravel",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/03/adieu-air-france-klm-moederconcern-van-franse-en-nederlandse-maatschappijen-heet-nu-aravel-a4942978",
-          "publishedDate": "Thu, 03 Dec 2026 09:10:00 GMT",
-          "description": "‘Aravel Group’. Dat is de nieuwe naam van het moederconcern van Air France, KLM, Transavia en vanaf volgend jaar ook de Scandinavische luchtvaartmaatschappij SAS. De Frans-Nederlandse groep heeft de n ..."
-        },
-        {
-          "title": "KLM verdwijnt uit naam moederbedrijf, bekende letters blijven op toestellen staan",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6418682/klm-verdwijnt-uit-naam-moederbedrijf-bekende-letters-blijven-op-toestellen-staan.html",
-          "publishedDate": "Thu, 03 Dec 2026 08:51:00 GMT",
-          "description": "Air France-KLM verandert zijn naam in Aravel Group. Dat heeft de Frans-Nederlandse luchtvaartcombinatie donderdag bekendgemaakt. De nieuwe naam geldt niet voor de afzonderlijke luchtvaartmaatschappije ..."
-        },
-        {
-          "title": "Nieuwe naam voor Air France-KLM: Aravel Group",
+          "title": "Net nu Wijndal weer opkrabbelde, raakt hij zwaar geblesseerd. Welke opties heeft Ajax nog op linksback?",
           "source": "Het Parool",
-          "url": "https://www.parool.nl/amsterdam/nieuwe-naam-voor-air-france-klm-aravel-group~b8480fca/",
-          "publishedDate": "Thu, 03 Dec 2026 08:27:00 GMT",
-          "description": "Tot ziens Air France-KLM, welkom Aravel. Het Franse moederbedrijf van luchtvaartmaatschappij KLM kiest voor een nieuwe naam, een nieuw imago en een andere koers. KLM en Transavia blijven daarbij onder ..."
+          "url": "https://www.parool.nl/sport/net-nu-wijndal-weer-opkrabbelde-raakt-hij-zwaar-geblesseerd-welke-opties-heeft-ajax-nog-op-linksback~beb164cd/",
+          "publishedDate": "Thu, 03 Dec 2026 19:00:00 GMT",
+          "description": "Ajax won donderdagavond probleemloos van FC Den Bosch: 5-2. Groter nieuws was de zware knieblessure van Owen Wijndal, opgelopen in de Klassieker tegen Feyenoord. Hij ligt er de rest van het seizoen ui"
         },
         {
-          "title": "Air France-KLM wordt Aravel Group. ‘Een naam die onze Europese dimensie weerspiegelt’",
+          "title": "Wijndal kent uitstekende vorm in laatste contractjaar: moet Ajax het contract van linksback verlengen?",
+          "source": "Ajax Showtime",
+          "url": "https://www.ajaxshowtime.com/opinie/het-begint-langzamerhand-wel-tijd-te-worden-voor-contractverlenging-wijndal?comment=9601559",
+          "publishedDate": "Thu, 03 Dec 2026 07:29:00 GMT",
+          "description": "Owen Wijndal moet bijzondere tijden beleven. Het is nog maar drie maanden geleden dat hij dacht afscheid te nemen van Ajax, maar inmiddels is alles anders. De linksback lijkt niet meer weg te denken u"
+        }
+      ]
+    },
+    {
+      "keyword": "lynn wilms",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "KNVB schrikt van racistische online-uitingen uit 2017, Oranje-voetbalsters maken excuses",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642162-knvb-schrikt-van-racistische-online-uitingen-uit-2017-oranje-voetbalsters-maken-excuses",
+          "publishedDate": "Thu, 03 Dec 2026 12:30:00 GMT",
+          "description": "De KNVB zegt zeer geschrokken te zijn van online-uitingen die een aantal internationals in 2017 heeft gedaan bij een social media-bericht van Oranje-voetbalster Lynn Wilms."
+        },
+        {
+          "title": "Bij -4 graden maakt Lynn Wilms haar 'mooiste goal ooit': 'Kus was voor oma'",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6418478/bij-4-graden-maakt-lynn-wilms-haar-mooiste-goal-ooit-kus-was-voor-oma.html",
+          "publishedDate": "Tue, 01 Dec 2026 22:00:00 GMT",
+          "description": "Lynn Wilms zorgde dinsdag voor h&#233;t hoogtepunt van de gewonnen thuiswedstrijd van de Oranjevrouwen in Sloveni&#235; (1-4). Haar hlave omhaal vierde ze met een kus voor haar oma, die de halve omhaal vanaf de ..."
+        },
+        {
+          "title": "Oranje profiteert nu van de uren die Wilms en Beerensteyn in Wolfsburg extra trainden",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2641708-oranje-profiteert-nu-van-de-uren-die-wilms-en-beerensteyn-in-wolfsburg-extra-trainden",
+          "publishedDate": "Mon, 30 Nov 2026 09:24:00 GMT",
+          "description": "Wilms en Beerensteyn speelden in 2024/25 samen bij VfL Wolfsburg en oefenden daar na trainingen nog urenlang met elkaar op de voorzetten, vertellen ze."
+        },
+        {
+          "title": "Van de reservebank op weg naar Maracan&#227;: de wederopstanding van Lynn Wilms. ‘Ik ga me echt niet meer onzeker laten maken’",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/sport/van-de-reservebank-op-weg-naar-maracana-de-wederopstanding-van-lynn-wilms-ik-ga-me-echt-niet-meer-onzeker-laten-maken~b4a6390e/",
+          "publishedDate": "Mon, 30 Nov 2026 04:20:00 GMT",
+          "description": "‘Ben ik echt niet goed genoeg?’ vroeg Lynn Wilms zich jarenlang af bij Oranje. Maar onder bondscoach Arjan Veurink is de carri&#232;re van de rechtsback ‘180 graden gedraaid’ en maakt ze zich deze week op ..."
+        },
+        {
+          "title": "KNVB diep geschokt door racistische comments van Oranje-internationals",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/knvb-geschokt-racistische-comments-oranje-leeuwinnen",
+          "publishedDate": "Thu, 03 Dec 2026 15:22:00 GMT",
+          "description": "Diepe schaamte bij Oranje-internationals na opgedoken Instagram-berichten uit 2017: 'We zijn geschrokken van onze eigen onwetendheid.' ..."
+        },
+        {
+          "title": "KNVB geschrokken van racistische opmerkingen Oranjeleeuwinnen op foto uit 2017",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/tech/social-media/artikelen/oranje-speelsters-racistische-reacties-sociale-media-knvb",
+          "publishedDate": "Thu, 03 Dec 2026 13:45:00 GMT",
+          "description": "Voetbalsters Caitlin Dijkstra, Janou Levels en Marisa Olislagers van het Nederlands elftal hebben zich in 2017 racistisch uitgelaten op Instagram onder een vakantiefoto van hun huidige ploeggenote Lyn ..."
+        },
+        {
+          "title": "Meerdere Oranje Leeuwinnen in opspraak na racisme-incident uit 2017: 'We schamen ons diep'",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/boulevard/nieuws/meerdere-oranje-leeuwinnen-in-opspraak-na-racisme-incident-uit-2017-we-schamen-ons-diep-2026120320393258495/",
+          "publishedDate": "Thu, 03 Dec 2026 13:39:00 GMT",
+          "description": "Drie speelsters van de Oranje Leeuwinnen zijn donderdag onder vuur komen te liggen vanwege hun reacties op een Instagram-post van topvoetbalster Lynn Wilms uit 2017. De KNVB is inmiddels om een ..."
+        },
+        {
+          "title": "KNVB geschrokken van racistische reacties Oranjespeelsters op foto uit 2017",
+          "source": "NU",
+          "url": "https://www.nu.nl/voetbal/6418705/knvb-geschrokken-van-racistische-reacties-oranjespeelsters-op-foto-uit-2017.html",
+          "publishedDate": "Thu, 03 Dec 2026 13:17:00 GMT",
+          "description": "Meerdere speelsters van de Oranjevrouwen zijn donderdag in opspraak geraakt vanwege reacties op een Instagram-bericht van Lynn Wilms uit 2017. De KNVB is geschrokken en keurt de reacties nadrukkelijk ..."
+        },
+        {
+          "title": "Wilms draagt wereldgoal op aan dierbare: &quot;Mijn beste vriendin&quot;",
+          "source": "Vrouwenvoetbalnieuws",
+          "url": "https://www.vrouwenvoetbalnieuws.nl/wilms-draagt-wereldgoal-op-aan-dierbare-mijn-beste-vriendin/",
+          "publishedDate": "Thu, 03 Dec 2026 01:57:00 GMT",
+          "description": "Lees nu | Lynn Wilms zorgde dinsdagavond voor een prachtig moment in de WK-kwalificatiewedstrijd van de OranjeLeeuwinnen tegen Sloveni&#235;. De ..."
+        },
+        {
+          "title": "Lynn Wilms verklaart kus na wereldgoal voor Oranje: 'Daarvoor doe ik het'",
+          "source": "Mee Met Oranje",
+          "url": "https://www.meemetoranje.nl/nederlands-elftal-vrouwen/nieuws/lynn-wilms-oranje-leeuwinnen-wereldgoal-oma-arjan-veurink/",
+          "publishedDate": "Wed, 02 Dec 2026 00:07:00 GMT",
+          "description": "Lynn Wilms maakte naar eigen zeggen haar mooiste doelpunt ooit voor Oranje. De rechtsback vertelt voor wie haar kus op de camera bestemd was."
+        }
+      ]
+    },
+    {
+      "keyword": "rkav volendam",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "RKAV stoot Roda JC vanaf de stip uit beker, Ajax en FC Utrecht probleemloos door",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642160-rkav-stoot-roda-jc-vanaf-de-stip-uit-beker-ajax-en-fc-utrecht-probleemloos-door",
+          "publishedDate": "Thu, 03 Dec 2026 11:41:00 GMT",
+          "description": "RKAV Volendam (tweede divisie) houdt Roda JC (eerste divisie) op 2-2 en neemt daarna de penalty's beter. Ajax klopt FC Den Bosch (5-2), FC Utrecht troeft FC Emmen af (2-5)."
+        },
+        {
+          "title": "Penaltykiller RKAV legt provocerend Roda JC het zwijgen op",
+          "source": "groot-waterland.nl",
+          "url": "https://groot-waterland.nl/2026/12/04/penaltykiller-rkav-legt-provocerend-roda-jc-het-zwijgen-op/",
+          "publishedDate": "Fri, 04 Dec 2026 01:43:00 GMT",
+          "description": "Penaltykiller Dominique Witte van RKAV Volendam heeft spelers van Roda JC uitgebreid geprovoceerd na de bekerstunt van zijn ploeg. De doelman ergerde zich aan het gedrag van ..."
+        },
+        {
+          "title": "RKAV Volendam schrijft historie met sensationele bekerstunt in Kerkrade",
+          "source": "groot-waterland.nl",
+          "url": "https://groot-waterland.nl/2026/12/04/rkav-volendam-schrijft-historie-met-sensationele-bekerstunt-in-kerkrade/",
+          "publishedDate": "Fri, 04 Dec 2026 01:36:00 GMT",
+          "description": "RKAV Volendam zorgde donderdagavond voor een historische bekerstunt door Roda JC in Kerkrade uit te schakelen. De Volendammers waren gedurende grote delen van de ..."
+        },
+        {
+          "title": "Stunt van formaat: RKAV Volendam schakelt Roda JC uit na strafschoppen",
+          "source": "Rodi.nl",
+          "url": "https://www.rodi.nl/edam-volendam/sport/514598/stunt-van-formaat-rkav-volendam-schakelt-roda-jc-uit-na-strafschoppen",
+          "publishedDate": "Thu, 03 Dec 2026 15:50:00 GMT",
+          "description": "KERKRADE/ VOLENDAM - RKAV Volendam heeft Roda JC uitgeschakeld in de tweede ronde van de KNVB Beker. Na 120 minuten stond het 2-2 tussen de amateurclub en de Keuken Kampioen Divisie-ploeg."
+        },
+        {
+          "title": "Penaltykiller RKAV haalt zijn gram na bekerstunt: 'Bijzonder triest'",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/penaltykiller-rkav-haalt-zijn-gram-na-bekerstunt-bijzonder-triest",
+          "publishedDate": "Thu, 03 Dec 2026 14:12:00 GMT",
+          "description": "RKAV Volendam zorgde donderdagavond voor een enorme stunt door Roda JC uit de Eurojackpot KNVB Beker te knikkeren . Doelman Dominique Witte werd de man van de wedstrijd door de beslissende strafschop ..."
+        },
+        {
+          "title": "RKAV Volendam zorgt voor daverende stunt; FC Utrecht rekent af met FC Emmen",
+          "source": "Ajax Showtime on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/rkav-volendam-zorgt-voor-daverende-stunt-fc-utrecht-rekent-af-met-fc-emmen/ar-AA2iL9Fs",
+          "publishedDate": "Thu, 03 Dec 2026 14:10:00 GMT",
+          "description": "RKAV Volendam heeft donderdagavond voor een stunt gezorgd in de tweede ronde van de Eurojackpot KNVB Beker. De amateurs uit Volendam waren na strafschoppen te sterk voor Roda JC. FC Utrecht deed op zi ..."
+        },
+        {
+          "title": "Verdonkschot schrijft ook bekerhistorie met RKAV Volendam in Kerkrade",
+          "source": "Het Amsterdamsche Voetbal",
+          "url": "https://www.hetamsterdamschevoetbal.nl/verdonkschot-schrijft-ook-bekerhistorie-met-rkav-volendam-in-kerkrade/",
+          "publishedDate": "Thu, 03 Dec 2026 13:56:00 GMT",
+          "description": "Verdonkschot schrijft ook bekerhistorie met RKAV Volendam in Kerkrade. Bijna vijfhonderd kilometer in de bus, 120 minuten voetbal ..."
+        },
+        {
+          "title": "Volendamse amateurs stunten en knikkeren Roda JC uit de beker",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/volendamse-amateurs-stunten-en-knikkeren-roda-jc-uit-de-beker/ar-AA2iOJYr",
+          "publishedDate": "Thu, 03 Dec 2026 13:45:27 GMT",
+          "description": "Ook RKAV Volendam gaat een serieuze gooi doen naar de Blauwe Dennenappel. De Tweede Divisionist stuntte donderdagavond door Roda JC na strafschoppen uit de Eurojackpot KNVB Beker te knikkeren. De amat ..."
+        },
+        {
+          "title": "Enorme bekerstunt in Kerkrade: RKAV Volendam schakelt Roda JC uit",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/enorme-bekerstunt-in-kerkrade-rkav-volendam-schakelt-roda-jc-uit/ar-AA2iOxsq",
+          "publishedDate": "Thu, 03 Dec 2026 13:45:23 GMT",
+          "description": "RKAV Volendam heeft Roda JC verslagen na penalty's in de tweede ronde van de KNVB Beker. Na 120 minuten voetbal stond de stand tussen de KKD-club en de amateurclub nog op 2-2. Een enorme bekerstunt du ..."
+        },
+        {
+          "title": "Lees terug: superstunt RKAV Volendam in Kerkrade • Ajax verslaat FC Den Bosch ruim",
+          "source": "NH Nieuws",
+          "url": "https://www.nhnieuws.nl/nieuws/366133/lees-terug-superstunt-rkav-volendam-in-kerkrade-ajax-verslaat-fc-den-bosch-ruim",
+          "publishedDate": "Thu, 03 Dec 2026 04:30:00 GMT",
+          "description": "Bekeravond: RKAV Volendam, zesde in de tweede divisie, op bezoek bij Roda JC. Ajax ontvangt FC Den Bosch in de Johan Cruijff Arena. Lees het liveblog."
+        }
+      ]
+    },
+    {
+      "keyword": "gordon",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Gerard Joling lacht om vergoeding Gordon voor reclamespot: 'Ik heb er meer voor gekregen'",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/boulevard/artikel/5668747/gerard-joling-onthult-verschil-inkomsten-met-gordon-ik-heb-er-meer-voor",
+          "publishedDate": "Fri, 04 Dec 2026 00:27:00 GMT",
+          "description": "Gerard Joling (66) heeft donderdagavond in 'Vandaag Inside' een boekje opengedaan over de inkomsten van een reclamespot waarin hij samen met zijn voormalige televisievriend Gordon (58) te zien was. De ..."
+        },
+        {
+          "title": "Gordon doet schokkende onthulling over Andr&#233; Hazes sr.: 'Hij sloeg haar waar wij bij waren'",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/boulevard/artikel/5667477/gordon-herinneringen-heftige-confrontaties-andre-hazes-sr",
+          "publishedDate": "Fri, 27 Nov 2026 00:50:00 GMT",
+          "description": "Gordon (58) doet een boekje open over zijn ervaringen met Andr&#233; Hazes sr. De zanger vertelt dat hij in het verleden door de volkszanger is uitgescholden en bovendien getuige is geweest van fysiek gewe ..."
+        },
+        {
+          "title": "Temperamentvolle tv-kok Gordon Ramsay nieuwe presentator Top Gear",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2641022-temperamentvolle-tv-kok-gordon-ramsay-nieuwe-presentator-top-gear",
+          "publishedDate": "Wed, 25 Nov 2026 13:53:00 GMT",
+          "description": "De temperamentvolle tv-kok Gordon Ramsay wordt een van de nieuwe presentatoren van het Britse autoprogramma Top Gear. De BBC brengt het programma na vier jaar afwezigheid terug op televisie. De opname ..."
+        },
+        {
+          "title": "Gordon Ramsay wordt presentator van nieuw seizoen Top Gear",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/film/6417788/gordon-ramsay-wordt-presentator-van-nieuw-seizoen-top-gear.html",
+          "publishedDate": "Wed, 25 Nov 2026 10:43:00 GMT",
+          "description": "Tv-kok Gordon Ramsay gaat de nieuwe presentatieploeg van het autoprogramma Top Gear aanvoeren, meldt de BBC woensdag. Het programma wordt vier jaar na de laatste uitzending nieuw leven ingeblazen."
+        },
+        {
+          "title": "Gordon doet onthulling over pikante droom met Gerard Joling: 'Badend in het zweet'",
+          "source": "Panorama",
+          "url": "https://panorama.nl/artikel/701585/gordon-pikante-droom-gerard-joling",
+          "publishedDate": "Thu, 26 Nov 2026 05:27:00 GMT",
+          "description": "Gordon doet bij Radio Veronica een pikante onthulling over voormalig collega Gerard Joling. De zanger werd naar eigen zeggen badend in het zweet wakker."
+        },
+        {
+          "title": "Top Gear keert terug met Gordon Ramsay als nieuwe presentator",
+          "source": "FHM",
+          "url": "https://fhm.nl/entertainment/top-gear-keert-terug-met-gordon-ramsay-als-nieuwe-presentator",
+          "publishedDate": "Thu, 26 Nov 2026 01:53:00 GMT",
+          "description": "Na vier jaar radiostilte trekt de BBC het doek van een van de meest iconische autoprogramma's ter wereld. Niemand minder dan sterrenchef Gordon Ramsay neemt vanaf 2028 plaats achter het stuur als de n ..."
+        },
+        {
+          "title": "Gordon zet twijfels bij comeback Marco Borsato: ‘Allemaal met voorbedachten rade gegaan’",
+          "source": "Vriendin",
+          "url": "https://www.vriendin.nl/nieuwtjes/gordon-twijfels-bij-comeback-marco-borsato/",
+          "publishedDate": "Wed, 25 Nov 2026 02:05:00 GMT",
+          "description": "Hoewel Gordon begrijpt dat Marco graag op het podium wil staan, heeft hij moeite met de comeback. Vergeven en vergeten zijn niet hetzelfde."
+        },
+        {
+          "title": "Gordon niet bij Toppers, gelijk weer los op Ren&#233; Froger: ‘Dronken’",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/11/gordon-niet-bij-toppers-gelijk-weer-los-op-rene-froger-dronken/",
+          "publishedDate": "Wed, 25 Nov 2026 01:30:00 GMT",
+          "description": "Gordon heeft zijn comeback bij De Toppers definitief aan zijn neus voorbij zien gaan en haalt nu alweer uit naar Ren&#233; Froger. Opmerkelijk, want de zanger probeerde de afgelopen weken juist toenadering ..."
+        },
+        {
+          "title": "Gordon zet vraagtekens bij nieuwe Toppers: 'Nu vijf ego's'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/gordon-zet-vraagtekens-bij-nieuwe-toppers-nu-vijf-egos",
+          "publishedDate": "Wed, 25 Nov 2026 00:46:00 GMT",
+          "description": "Gordon reageert bij Vandaag Inside op de komst van Mart Hoogkamer en Tino Martin bij De Toppers en heeft zo zijn bedenkingen bij de nieuwe samenstelling."
+        },
+        {
+          "title": "‘Gordon’ op Netflix is het portret van een angstaanjagende crimineel. Een psychopaat die zijn eigen bloed oplikt",
+          "source": "De Morgen",
+          "url": "https://www.demorgen.be/nieuws/gordon-op-netflix-is-het-portret-van-een-angstaanjagende-crimineel-een-psychopaat-die-zijn-eigen-bloed-oplikt~bbaf07ed/",
+          "publishedDate": "Sun, 22 Nov 2026 19:00:00 GMT",
+          "description": "Christophe Verbiest zet de blik op oneindig. Vandaag: Gordon op Netflix. Een visueel fascinerende misdaadreeks, maar op scenariovlak een taaie brok."
+        }
+      ]
+    },
+    {
+      "keyword": "sinterklaas",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642206-kerst-blijft-sint-de-baas-steeds-minder-nederlanders-vieren-sinterklaas",
+          "publishedDate": "Fri, 04 Dec 2026 00:45:00 GMT",
+          "description": "Kerst wordt nog steeds het meest gevierd. Dit jaar viert ongeveer 78 procent van de Nederlanders deze feestdag. In 2022 was dat nog 83 procent en vorig jaar 80 procent."
+        },
+        {
+          "title": "Deze Amsterdamse ouders vertellen hun kinderen direct dat Sinterklaas niet bestaat: ‘Ik wil niet bijdragen aan ongelijkheid’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/ps/deze-amsterdamse-ouders-vertellen-hun-kinderen-direct-dat-sinterklaas-niet-bestaat-ik-wil-niet-bijdragen-aan-ongelijkheid~ba675f5f/",
+          "publishedDate": "Thu, 03 Dec 2026 19:00:00 GMT",
+          "description": "Enge verhalen over de zak van Sinterklaas, ongelijke verdeling van cadeautjes, controversi&#235;le karikaturen, liegen terwijl je je kinderen leert altijd eerlijk te zijn: voor sommige ouders zijn er genoe ..."
+        },
+        {
+          "title": "Throwback: de meest iconische optredens van Sinterklaas bij Vandaag Inside op een rij!",
+          "source": "vandaaginside",
+          "url": "https://www.vandaaginside.nl/media/vandaag-inside-nieuws/artikelen/throwback-de-meest-iconische-optredens-van-sinterklaas-bij-vandaag-inside-o",
+          "publishedDate": "Fri, 04 Dec 2026 01:16:00 GMT",
+          "description": "Het is bijna 5 december, de dag waarop heel Nederland hoopt op een bezoekje van Sinterklaas voor Pakjesavond. De Goedheiligman is rond zijn verjaardag ook regelmatig bij Vandaag Inside langsgekomen en ..."
+        },
+        {
+          "title": "Sinterklaas kan &#233;cht toveren",
+          "source": "De Orkaan",
+          "url": "https://www.deorkaan.nl/sinterklaas-kan-echt-toveren-%f0%9f%90%b4/",
+          "publishedDate": "Fri, 04 Dec 2026 00:38:00 GMT",
+          "description": "Dat Sinterklaas over magische krachten beschikt, bleek vanmorgen maar weer eens in de Burgemeestersbuurt in Zaandam. Daar arriveerde de goedheiligman op vrijwel hetzelfde tijdstip bij twee basisschole ..."
+        },
+        {
+          "title": "Cadeaukaarten Bol.com, HEMA en Rituals werken niet: deze kun je w&#233;l kopen voor Sinterklaas",
+          "source": "RTV Focus Zwolle",
+          "url": "https://www.rtvfocuszwolle.nl/storing-cadeaukaarten-intersolve-wel-kopen-sinterklaas/",
+          "publishedDate": "Fri, 04 Dec 2026 00:27:00 GMT",
+          "description": "De storing bij Intersolve houdt aan. Cadeaukaarten van Bol.com, HEMA en Rituals zijn getroffen. Deze zeven cadeaubonnen kun je nog w&#233;l kopen voor Sinterklaas."
+        },
+        {
+          "title": "Ieder zijn eigen sinterklaas: dr. Rutger Kramer dook in middeleeuwse manuscripten over Nicolaas",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/a/ieder-zijn-eigen-sinterklaas-dr-rutger-kramer-dook-in-middeleeuwse-manuscripten-over-nicolaas",
+          "publishedDate": "Thu, 03 Dec 2026 23:00:00 GMT",
+          "description": "Sint-Nicolaas wist de Reformatie te overleven. Dr. Rutger Kramer dook in de middeleeuwse bronnen over de populaire heilige."
+        },
+        {
+          "title": "Waarom Sinterklaas in Deventer pas welkom is als hij bijna naar Spanje vertrekt",
+          "source": "Oost",
+          "url": "https://www.oost.nl/cultuur/3720896/waarom-sinterklaas-in-deventer-pas-welkom-is-als-hij-bijna-naar-spanje-vertrekt",
+          "publishedDate": "Thu, 03 Dec 2026 22:02:00 GMT",
+          "description": "Terwijl Sinterklaas in de rest van het land alweer bijna zijn koffers pakt, moet hij in Deventer nog aan zijn intocht beginnen. Pas op 5 december zet de goedheiligman voet aan Wal in de Hanzestad. En ..."
+        },
+        {
+          "title": "Lopend Vuur: Liever cadeautjes met Sinterklaas dan met Kerst",
+          "source": "RTV Noord",
+          "url": "https://www.rtvnoord.nl/meningen/1457475/lopend-vuur-liever-cadeautjes-met-sinterklaas-dan-met-kerst",
+          "publishedDate": "Thu, 03 Dec 2026 22:00:00 GMT",
+          "description": "Het heerlijk avondje is bijna gekomen. Morgenavond is het sinterklaasavond en zal het bij velen pakjesavond zijn."
+        },
+        {
+          "title": "Sinterklaas: een gelovige bisschop die in Nicea een collega aan zijn goddeloze sikkebaard trok",
           "source": "Nederlands Dagblad",
-          "url": "https://www.nd.nl/nieuws/economie/1341248/air-france-klm-wordt-aravel-group-een-naam-die-onze-europese-dimensie-weerspiegelt",
-          "publishedDate": "Thu, 03 Dec 2026 10:52:00 GMT",
-          "description": "Het moederbedrijf van Air France en KLM gaat verder onder de naam Aravel Group. De nieuwe naam moet passen bij een concern dat wil uitbreiden met de Scandinavische luchtvaartmaatschappij SAS."
+          "url": "https://www.nd.nl/nieuws/nederland/1341236/sinterklaas-een-gelovige-bisschop-die-in-nicea-een-collega-aan-zijn-goddeloze-sikkebaard-trok",
+          "publishedDate": "Thu, 03 Dec 2026 17:13:00 GMT",
+          "description": "Een baard, mijter, staf en kostuum. Zo transformeren mensen zich op pakjesavond tot hulpsint. Maar weet je als helper van de Sint wel wie de echte Sint-Nicolaas is? Vijf dingen die iedereen moet weten ..."
         },
         {
-          "title": "Air France-KLM wordt &quot;Aravel&quot;",
-          "source": "MarketScreener",
-          "url": "https://nl.marketscreener.com/beursnieuws/air-france-klm-wordt-aravel-ce7851dddf8bf027",
-          "publishedDate": "Thu, 03 Dec 2026 09:55:00 GMT",
-          "description": "Dit is een kleine revolutie in de ingetogen luchtvaartwereld. De Air France-KLM-groep, die in 2004 ontstond na de fusies van Air France en de KLM-groep, krijgt een nieuw gezicht: voortaan moet ..."
+          "title": "Ook Sinterklaas ontkomt niet aan digitalisering: steeds minder post",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/het-beste-van-hart/persoonlijke-verhalen/artikelen/brabant-nuenen-digitalisering-bereikt-sinterklaas-aantal-brieven-daalt",
+          "publishedDate": "Thu, 03 Dec 2026 09:14:00 GMT",
+          "description": "Al 40 jaar is het een traditie om een brief te sturen naar Sinterklaas. Toch ontvangt de Goedheiligman steeds minder brieven. Lees hier hoe dit ..."
+        }
+      ]
+    },
+    {
+      "keyword": "pentagon",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "'Pentagon verzwijgt Amerikaanse verliezen in Straat van Hormuz'",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642093-pentagon-verzwijgt-amerikaanse-verliezen-in-straat-van-hormuz",
+          "publishedDate": "Thu, 03 Dec 2026 04:48:00 GMT",
+          "description": "Volgens The New York Times zijn er sinds afgelopen zomer niet zo veel aanvallen geweest in het oorlogsgebied als nu."
         },
         {
-          "title": "Air France-KLM verdwijnt definitief: dit is de nieuwe naam",
-          "source": "Up in the Sky",
-          "url": "https://www.upinthesky.nl/2026/12/03/air-france-klm-verdwijnt-definitief-dit-is-de-nieuwe-naam/",
-          "publishedDate": "Thu, 03 Dec 2026 09:02:00 GMT",
-          "description": "Air France-KLM gaat voortaan door het leven als Aravel. De luchtvaartgroep kiest voor een nieuwe naam nu ook SAS onderdeel wordt van het concern. De ..."
+          "title": "Pentagon wil executie Nidal Hasan door vuurpeloton live uitzenden",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2634213-pentagon-wil-executie-nidal-hasan-door-vuurpeloton-live-uitzenden",
+          "publishedDate": "Thu, 08 Oct 2026 19:24:00 GMT",
+          "description": "Het Amerikaanse ministerie van Defensie wil de executie van een man die in 2009 dertien mensen doodde livestreamen. Het zou daarmee de eerste openbare executie in de VS in negentig jaar worden. Nidal ..."
         },
         {
-          "title": "KLM blijft KLM: Air France-KLM heet voortaan Aravel Group",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/air-france-klm-nieuwe-naam-aravel-group-nog-niet-bevestigd",
-          "publishedDate": "Thu, 03 Dec 2026 08:41:00 GMT",
-          "description": "Aravel Group duikt op als mogelijke nieuwe naam voor de holding van Air France-KLM, maar offici&#235;le bevestiging ontbreekt nog. De presentatie wordt ..."
-        },
-        {
-          "title": "Air France-KLM wordt Aravel, ‘het is een chique naam’",
+          "title": "Pentagon wil dat Navo meer investeert in beveiliging van Arctisch gebied",
           "source": "BNR Nieuwsradio",
-          "url": "https://www.bnr.nl/nieuws/economie/10616636/air-france-klm-wordt-araval-het-is-een-chique-naam",
-          "publishedDate": "Thu, 03 Dec 2026 08:38:00 GMT",
-          "description": "Air France-KLM verandert zijn naam in Aravel Group. Dat maakt het luchtvaartconcern bekend. Een naamsverandering hing al een tijdje in de lucht, maar is nu officieel. Eerder deed de naam The Blue ..."
+          "url": "https://www.bnr.nl/nieuws/internationaal/10616614/pentagon-wil-dat-navo-meer-investeert-in-beveiliging-van-arctisch-gebied",
+          "publishedDate": "Wed, 02 Dec 2026 13:49:00 GMT",
+          "description": "Het Pentagon is bezig een nieuwe strategie te ontwikkelen voor het Arctisch gebied, die ook Navo onder druk zet om hun veiligheidsuitgaven voor de regio te ..."
         },
         {
-          "title": "Nieuwe naam voor Air France-KLM, topman blijft nog zeker tot 2030",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/economie/nieuwe-naam-voor-air-france-klm-topman-blijft-nog-zeker-tot-2030~a4f5d05b/",
-          "publishedDate": "Thu, 03 Dec 2026 08:26:00 GMT",
-          "description": "Luchtvaartconcern Air France-KLM gaat door het leven als Aravel Group. Dat maakt het bedrijf donderdag bekend. Met de nieuwe naam wil Aravel Group duidelijker onderscheid maken tussen het hoofdconcern ..."
+          "title": "Pentagon overwoog oorlogswet in te zetten om Huang terug te krijgen bij Nvidia",
+          "source": "Bright on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/pentagon-overwoog-oorlogswet-in-te-zetten-om-huang-terug-te-krijgen-bij-nvidia/ar-AA2iiyr8",
+          "publishedDate": "Thu, 26 Nov 2026 07:03:06 GMT",
+          "description": "Het Pentagon zou hebben overwogen om een Amerikaanse oorlogswet uit 1950 in te zetten om Jensen Huang terug te krijgen als CEO van Nvidia. Met die wet kan de Amerikaanse president bedrijven verplichte ..."
+        },
+        {
+          "title": "Pentagon wil Amerikaanse autofabrikanten inschakelen om productie van militaire drones op te voeren",
+          "source": "Business AM on MSN",
+          "url": "https://www.msn.com/nl-nl/technologie/luchtvaart/pentagon-wil-amerikaanse-autofabrikanten-inschakelen-om-productie-van-militaire-drones-op-te-voeren/ar-AA2iaWwU",
+          "publishedDate": "Tue, 24 Nov 2026 22:33:00 GMT",
+          "description": "Key takeaways Volgens een rapport van The Wall Street Journal onderzoekt het Amerikaanse ministerie van Defensie samenwerkingsverbanden met grote Amerikaanse autofabrikanten, zoals Ford en General Mot ..."
+        },
+        {
+          "title": "Europa onderhandelt met Pentagon over levering van Amerikaanse F-16-gevechtsvliegtuigen aan Oekra&#239;ne",
+          "source": "Business AM",
+          "url": "https://businessam.be/europa-onderhandelt-met-pentagon-over-levering-van-amerikaanse-f-16-gevechtsvliegtuigen-aan-oekraine/",
+          "publishedDate": "Tue, 24 Nov 2026 02:31:00 GMT",
+          "description": "Key takeaways Europese functionarissen en het Pentagon onderzoeken de mogelijkheid om F-16’s van de Amerikaanse Nationale Luchtmacht in te zetten in Oekra&#239;ne. Oekra&#239;ne heeft lasergestuurde raketten ge ..."
+        },
+        {
+          "title": "Verenigde Staten blijven massaal inzetten op F-35 ondanks ontwikkeling van nieuwe F-47-gevechtsvliegtuigen",
+          "source": "Business AM",
+          "url": "https://businessam.be/verenigde-staten-blijven-massaal-inzetten-op-f-35-ondanks-ontwikkeling-van-nieuwe-f-47-gevechtsvliegtuigen/",
+          "publishedDate": "Fri, 20 Nov 2026 16:01:00 GMT",
+          "description": "Key takeaways Het Pentagon zal de komende tien jaar 850 extra F-35-stealthjagers aanschaffen. Lockheed Martin investeert 7 miljard dollar uit eigen middelen om het programma te ondersteunen. Toekomsti ..."
+        },
+        {
+          "title": "Pentagon, Lockheed agree to decade-long F-35 framework deal for hundreds of jets",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/10/pentagon-lockheed-agree-to-decade-long-f-35-framework-deal-for-hundreds-of-jets/",
+          "publishedDate": "Thu, 22 Oct 2026 01:57:00 GMT",
+          "description": "Ten F-35 Lightning II aircraft assigned to the 56th Fighter Wing fly in formation to commemorate the Royal Norwegian Air Force achieving 10,000 flying hours Nov. 16, 2022, at Luke Air Force Base, ..."
+        },
+        {
+          "title": "Pentagon van plan om executie met vuurpeloton te livestreamen",
+          "source": "rtl",
+          "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5658006/pentagon-van-plan-om-executie-met-vuurpeloton-ex-majoor-nidal",
+          "publishedDate": "Fri, 09 Oct 2026 03:14:00 GMT",
+          "description": "De executie van de Amerikaanse ex-majoor Nidal Hasan begin december zal 'voor iedereen te bekijken zijn'. Dat heeft de Amerikaanse minister van Defensie Pete Hegseth gisteravond gezegd in een ..."
+        },
+        {
+          "title": "Pentagon officials sent Anthropic best and final offer for military use of its AI amid dispute, sources say",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/pentagon-anthropic-offer-ai-unrestricted-military-use-sources/",
+          "publishedDate": "Thu, 26 Feb 2026 15:16:00 GMT",
+          "description": "Pentagon officials on Wednesday night sent Anthropic their best and final offer in negotiations for use of the company's artificial intelligence technology, just ahead of a government-imposed deadline ..."
+        }
+      ]
+    },
+    {
+      "keyword": "hilde de geus",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Erasmus MC trekt ontslagzaak tegen klokkenluider in",
+          "source": "Skipr",
+          "url": "https://www.skipr.nl/nieuws/erasmus-mc-trekt-ontslagzaak-tegen-klokkenluider-in/",
+          "publishedDate": "Thu, 03 Dec 2026 14:29:00 GMT",
+          "description": "Dat het Erasmus MC van plan was om de klokkenluider te ontslaan, was opmerkelijk. Een klokkenluidersregeling is juist bedoeld om werknemers die misstanden melden te beschermen. Klokkenluiders genieten ..."
+        },
+        {
+          "title": "Erasmus MC ziet toch af van ontslag klokkenluider Hilde de Geus",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-90428790",
+          "publishedDate": "Thu, 03 Dec 2026 14:10:00 GMT",
+          "description": "Het Erasmus MC ziet alsnog af van de juridische procedure om klokkenluider en intensivist Hilde de Geus te ontslaan. Dat blijkt uit een brief van de advocaat van het ziekenhuis aan de rechter."
+        },
+        {
+          "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan",
+          "source": "Rijnmond",
+          "url": "https://www.rijnmond.nl/nieuws/2292501/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
+          "publishedDate": "Thu, 03 Dec 2026 12:44:00 GMT",
+          "description": "Het Erasmus MC in Rotterdam ziet alsnog af van een juridische procedure om klokkenluider en intensivist Hilde de Geus te ontslaan. Dat blijkt uit een brief van de advocaat van het ziekenhuis aan de re ..."
         }
       ]
     }
