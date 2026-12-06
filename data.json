@@ -1,10 +1,44 @@
 {
-  "fetchedAt": "2026-12-05T18:33:34.622Z",
+  "fetchedAt": "2026-12-06T00:42:16.651Z",
   "trends": [
+    {
+      "keyword": "az - psv",
+      "trafficLabel": "100K+",
+      "articles": [
+        {
+          "title": "AZ krijgt tijdens topper tegen PSV bakken kritiek: 'Dit moet verboden worden'",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/az-krijgt-tijdens-topper-tegen-psv-bakken-kritiek-dit-moet-verboden-worden",
+          "publishedDate": "Sat, 05 Dec 2026 12:56:00 GMT",
+          "description": "De nieuwe grasmat van AZ zorgt tijdens de topper tegen PSV voor veel kritiek. Ook ESPN-commentator Vincent Schildkamp constateert problemen met het veld."
+        },
+        {
+          "title": "Abominabele staat van het veld belemmert AZ-PSV: 'Spelers glijden alle kanten op'",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/abominabele-staat-van-het-veld-belemmert-az-psv-spelers-glijden-alle-kanten-op",
+          "publishedDate": "Sat, 05 Dec 2026 12:13:00 GMT",
+          "description": "AZ en PSV hebben zaterdagavond te maken met een extra belemmering: het speelveld. De grasmat in Alkmaar ligt er abominabel bij, wat zorgt voor veel glijpartijen, foute passes en verkeerde aannames."
+        }
+      ]
+    },
     {
       "keyword": "willem ii - feyenoord",
       "trafficLabel": "100K+",
       "articles": [
+        {
+          "title": "Uitgerekend ex-spelers doen Feyenoord pijn: ‘Je wilt je laten zien tegen je oude club’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/voetbal/uitgerekend-ex-spelers-doen-feyenoord-pijn-je-wilt-je-laten-zien-tegen-je-oude-club~a0db03f7/",
+          "publishedDate": "Sat, 05 Dec 2026 14:27:00 GMT",
+          "description": "Na rode kaart en grapjes blijft Sven Mijnans (26) overeind bij PSV: ‘Daar ga ik de rest van mijn carri&#232;re van leren’ Na rode kaart en grapjes blijft Sven Mijnans (26) overeind bij PSV: ‘Daar ga ik de ..."
+        },
+        {
+          "title": "Feyenoord in diepe crisis na nederlaag bij Willem II (1-0)",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/sport/feyenoord-in-diepe-crisis-na-nederlaag-bij-willem-ii-1-0~be853da1/",
+          "publishedDate": "Sat, 05 Dec 2026 11:22:00 GMT",
+          "description": "Feyenoord wist al negen duels achter elkaar niet te winnen en dus is het crisis in Rotterdam-Zuid. Zaterdag verloor de club met 1-0 in Tilburg van Willem II, dat laatste staat en voor het eerst dit se ..."
+        },
         {
           "title": "Feyenoord blameert zich bij Willem II en is nu negen duels op rij zonder zege",
           "source": "NU.nl",
@@ -13,18 +47,32 @@
           "description": "Feyenoord heeft zaterdag geen einde kunnen maken aan zijn slechte reeks. De Rotterdammers verloren met 1-0 bij hekkensluiter Willem II, dat voor het eerst in 32 Eredivisie-duels weer eens won."
         },
         {
-          "title": "Eredivisie | Valente radeloos na verlies Feyenoord bij Willem II: 'Schandalig'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6418892/eredivisie-valente-radeloos-na-verlies-feyenoord-bij-willem-ii-schandalig.html",
-          "publishedDate": "Sat, 05 Dec 2026 06:54:00 GMT",
-          "description": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!"
+          "title": "Haen bezorgt Willem II feestavond en blikt terug op Feyenoord-tijd: 'Bijzonder'",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/algemeen/haen-bezorgt-willem-ii-feestavond-en-blikt-terug-op-feyenoord-tijd-bijzonder/ar-AA2iWbb7",
+          "publishedDate": "Sat, 05 Dec 2026 13:46:58 GMT",
+          "description": "Devin Haen was zaterdag de gevierde man na afloop van Willem II tegen Feyenoord: 1-0. Door zijn doelpunt vierden de Tilburgers op zaterdagavond feest. De aanvaller was dolblij na de overwinning en spr ..."
         },
         {
-          "title": "NEC met spits Sierhuis begonnen tegen Sparta • Dolend Feyenoord verliest bij Willem II",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2642413-nec-met-spits-sierhuis-begonnen-tegen-sparta-dolend-feyenoord-verliest-bij-willem-ii",
-          "publishedDate": "Sat, 05 Dec 2026 06:46:00 GMT",
-          "description": "In dit blog volgen we de wedstrijden van zaterdag 5 december, met in speelronde 15 van de eredivisie onder meer AZ-PSV."
+          "title": "Crisis Feyenoord compleet na afgang tegen Willem II: ‘Schandalig, dit kan gewoon niet’",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/voetbal/crisis-feyenoord-compleet-na-afgang-tegen-willem-ii-schandalig-dit-kan-gewoon-niet~ac737a6c/",
+          "publishedDate": "Sat, 05 Dec 2026 13:45:00 GMT",
+          "description": "Willem II heeft Feyenoord in een diepe sportieve crisis geduwd. De Rotterdammers verloren van de hekkensluiter en zakken steeds verder weg op de ranglijst. Een treffer van Devin Haen was voor de Tilbu ..."
+        },
+        {
+          "title": "Willem II heeft na stunt tegen Feyenoord weer iets om in te geloven",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/pro/willem-ii-heeft-na-stunt-tegen-feyenoord-weer-iets-om-in-te-geloven",
+          "publishedDate": "Sat, 05 Dec 2026 12:00:00 GMT",
+          "description": "In een tijdsbestek van vier dagen bereikte Willem II de achtste finale van de KNVB Beker en kwam er een einde aan het ellenlange wachten op een Eredivisie-zege. De terugkeer van Jurgen Streppel begint ..."
+        },
+        {
+          "title": "Feyenoord verliest van hekkensluiter Willem II",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/voetbal/feyenoord-verliest-van-hekkensluiter-willem-ii",
+          "publishedDate": "Sat, 05 Dec 2026 11:14:00 GMT",
+          "description": "Feyenoord lijdt opnieuw puntenverlies en verliest met 1-0 van hekkensluiter Willem II. Devin Haen maakt het enige doelpunt; de Rotterdammers blijven zonder zege in hun laatste ..."
         },
         {
           "title": "Sensatie in Tilburg: hekkensluiter Willem II boekt tegen Feyenoord (eindelijk) de eerste zege van het seizoen",
@@ -41,39 +89,163 @@
           "description": "Feyenoord gaat met 1-0 onderuit bij hekkensluiter Willem II. Devin Haen en Karst de Leeuw bezorgen Giovanni van Bronckhorst een nieuw dieptepunt."
         },
         {
-          "title": "Willem II wint knap van Feyenoord door een goal van Devin Haen (foto: ANP)",
-          "source": "Omroep Brabant",
-          "url": "https://www.omroepbrabant.nl/nieuws/6037554/willem-ii-wint-eindelijk-in-de-eredivisie-feyenoord-wordt-knap-verslagen",
-          "publishedDate": "Sat, 05 Dec 2026 10:21:00 GMT",
-          "description": "Vijftien wedstrijden waren ervoor nodig, maar het is eindelijk gelukt: Willem II heeft gewonnen in de Eredivisie dit seizoen. Zaterdag werd in Tilburg nota bene Feyenoord met 1-0 verslagen, door een g ..."
-        },
-        {
-          "title": "Feyenoord komt maar niet uit de put en verliest van hekkensluiter Willem II",
-          "source": "Ajax Showtime on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/feyenoord-komt-maar-niet-uit-de-put-en-verliest-van-hekkensluiter-willem-ii/ar-AA2iUnoU",
-          "publishedDate": "Sat, 05 Dec 2026 10:15:00 GMT",
-          "description": "Dit is het livetopic voor de wedstrijden in de Eredivisie op zaterdag 5 december. Feyenoord gaat op bezoek bij Willem II, terwijl er een kraker tussen AZ en PSV op het programma staat. Fortuna Sittard ..."
-        },
-        {
           "title": "Dolend Feyenoord zakt door het ijs in Tilburg: eerste zege voor Willem II",
           "source": "Voetbal International on MSN",
           "url": "https://www.msn.com/nl-nl/sport/voetbal/dolend-feyenoord-zakt-door-het-ijs-in-tilburg-eerste-zege-voor-willem-ii/ar-AA2iVAnj",
           "publishedDate": "Sat, 05 Dec 2026 09:23:00 GMT",
           "description": "Willem II heeft zaterdag de eerste zege van het seizoen in de Eredivisie geboekt. In eigen huis versloeg de hekkensluiter Feyenoord, dat dieper wegzakt in de sportieve crisis van de laatste tijd. In T ..."
+        }
+      ]
+    },
+    {
+      "keyword": "barcelona - celta",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "FC Barcelona wint zonder Frenkie de Jong en Lamine Yamal eenvoudig van Celta",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6418924/fc-barcelona-wint-zonder-frenkie-de-jong-en-lamine-yamal-eenvoudig-van-celta.html",
+          "publishedDate": "Sat, 05 Dec 2026 15:01:00 GMT",
+          "description": "FC Barcelona heeft zaterdag een eenvoudige zege geboekt in La Liga. De ploeg van trainer Hansi Flick was zonder Frenkie de Jong en Lamine Yamal met 4-1 te sterk voor Celta de Vigo."
         },
         {
-          "title": "LEES TERUG: Feyenoord verliest van hekkensluiter Willem II (1-0)",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2292934/lees-terug-feyenoord-verliest-van-hekkensluiter-willem-ii-1-0",
-          "publishedDate": "Sat, 05 Dec 2026 05:07:00 GMT",
-          "description": "Zal het heerlijk avondje voor Feyenoord ook komen vanavond? Het wordt in ieder geval weer tijd voor vrolijkheid, want de Rotterdammers hebben al acht wedstrijden op een rij niet gewonnen. Waar er na d ..."
+          "title": "Barcelona wint ook van Celta de Vigo, Raphinha blijft maar scoren",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642489-barcelona-wint-ook-van-celta-de-vigo-raphinha-blijft-maar-scoren",
+          "publishedDate": "Sat, 05 Dec 2026 14:25:00 GMT",
+          "description": "FC Barcelona dendert vrolijk door in de Spaanse competitie. Tegen Celta de Vigo boekte Bar&#231;a in zijn zestiende wedstrijd zijn vijftiende overwinning: 4-1."
         },
         {
-          "title": "LIVE: Feyenoord begonnen aan duel met Willem II (0-0)",
+          "title": "Barcelona klopt Celta voor achtste zege op rij: Bisiwu blijft op de bank",
+          "source": "voetbalfocus",
+          "url": "https://voetbalfocus.be/barcelona-celta-achtste-zege-bisiwu-selectie/",
+          "publishedDate": "Sat, 05 Dec 2026 15:31:00 GMT",
+          "description": "Raphinha bereikt een persoonlijke mijlpaal in een duel waarin Barcelona tot vlak voor rust op de openingstreffer moest wachten."
+        },
+        {
+          "title": "Voeg toe als voorkeursbron op Google",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/voetbal/koploper-fc-barcelona-eenvoudig-langs-celta-de-vigo",
+          "publishedDate": "Sat, 05 Dec 2026 15:28:00 GMT",
+          "description": "FC Barcelona wint eenvoudig met 4-1 van Celta de Vigo en verstevigt de koppositie in La Liga. Raphinha scoort tweemaal; de voorsprong op Real Madrid is 9 punten."
+        },
+        {
+          "title": "FC Barcelona laat Celta de Vigo volledig kansloos; Raphinha maakt 100ste goal",
+          "source": "Voetbalzone on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/fc-barcelona-laat-celta-de-vigo-volledig-kansloos-raphinha-maakt-100ste-goal/ar-AA2iW8OO",
+          "publishedDate": "Sat, 05 Dec 2026 14:03:36 GMT",
+          "description": "FC Barcelona heeft zaterdag geen fout gemaakt in LaLiga. De koploper was in het eigen Spotify Camp Nou met 4-1 te sterk voor Celta de Vigo via treffers van Gavi, Anthony Gordon en Raphinha (2). Barcel ..."
+        },
+        {
+          "title": "Lamine-loos Bar&#231;a verplettert ook Celta met dank aan centurion Raphinha",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/lamine-loos-bar%C3%A7a-verplettert-ook-celta-met-dank-aan-centurion-raphinha/ar-AA2iVTXR",
+          "publishedDate": "Sat, 05 Dec 2026 14:00:55 GMT",
+          "description": "Barcelona heeft zaterdagavond gewonnen van Celta de Vigo. Ook zonder Lamine Yamal kwamen de Catalanen nauwelijks in de problemen tegen de laagvlieger uit het noordwesten van Spanje. Bar&#231;a voert de dru ..."
+        },
+        {
+          "title": "Helemaal klaar voor kraker tegen Man. City: Barcelona haalt ook zonder Yamal uit tegen Celta de Vigo",
+          "source": "sporza",
+          "url": "https://sporza.be/nl/matches/voetbal/buitenland/spa/laliga-ea-sports/2026-2027/regulier/15/fc-barcelona-celta-de-vigo-helemaal-klaar-voor-kraker-tegen-man-city-barcelona-haalt-ook-zonder-yamal-uit-tegen-celta-de-vigo~1788774909042/",
+          "publishedDate": "Sat, 05 Dec 2026 13:04:00 GMT",
+          "description": "Camp Nou lijkt klaar voor de komst van Manchester City. Zaterdagavond boekte FC Barcelona al zijn achtste zege op een rij, deze keer was Celta de Vigo het slachtoffer. Gavi zette de Catalanen op weg n ..."
+        },
+        {
+          "title": "Praat mee op VP: FC Barcelona – Celta Vigo",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/praat-mee-op-vp-fc-barcelona-celta-vigo/ar-AA2iW0yS",
+          "publishedDate": "Sat, 05 Dec 2026 11:25:00 GMT",
+          "description": "FC Barcelona ontvangt zaterdagavond Celta Vigo in La Liga. De wedstrijd begint om 21.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
+        },
+        {
+          "title": "Op welke zender kijk je Barcelona – Celta de Vigo live?",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/op-welke-zender-kijk-je-barcelona-celta-de-vigo-live/",
+          "publishedDate": "Sat, 05 Dec 2026 02:25:00 GMT",
+          "description": "FC Barcelona neemt het in LaLiga op tegen Celta de Vigo. In de SN TV-gids zie je op welke zender dit duel te zien is."
+        },
+        {
+          "title": "Niemand weet FC Barcelona te stoppen: pak tot 100x je inzet tegen Celta de Vigo",
+          "source": "Voetbalprimeur",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2166567/niemand-weet-fc-barcelona-te-stoppen-pak-tot-100x-je-inzet-tegen-celta-de-vigo.html",
+          "publishedDate": "Sat, 05 Dec 2026 01:59:00 GMT",
+          "description": "ADVERTORIAL - FC Barcelona gaat het zaterdag opnemen tegen Celta de Vigo. De Catalanen lijken niet te stoppen en boeken zege na zege. BetCity staat klaar met een welkomstactie voor nieuwe spelers en S ..."
+        }
+      ]
+    },
+    {
+      "keyword": "sparta rotterdam - nec",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "Sparta dieper in de problemen: NEC kent geen genade met ploeterende Spangenaren",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/voetbal/sparta-dieper-in-de-problemen-nec-kent-geen-genade-met-ploeterende-spangenaren~a8c1c7e6/",
+          "publishedDate": "Sat, 05 Dec 2026 12:53:00 GMT",
+          "description": "Slechts een kwartier had NEC in de eerste helft nodig om Sparta over de knie te leggen. Door doelpunten van Clement Bischoff (2) en Jamiro Monteiro &#233;n defensief gestuntel van de thuisploeg kan NEC wee ..."
+        },
+        {
+          "title": "NEC scoort drie keer binnen zeventien minuten en zorgt voor chagrijn bij Sparta",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6418918/nec-scoort-drie-keer-binnen-zeventien-minuten-en-zorgt-voor-chagrijn-bij-sparta.html",
+          "publishedDate": "Sat, 05 Dec 2026 12:50:00 GMT",
+          "description": "NEC heeft zaterdag aan een sterke eerste helft genoeg genoeg gehad voor een overtuigende zege in de Eredivisie op Sparta Rotterdam. Op Het Kasteel stond de eindstand van 0-3 al voor rust op het scoreb ..."
+        },
+        {
+          "title": "Witte zakdoekjes laten Sparta-trainer Rogier Meijer koud",
+          "source": "waterwegsport",
+          "url": "https://www.waterwegsport.nl/witte-zakdoekjes-laten-sparta-trainer-rogier-meijer-koud/",
+          "publishedDate": "Sat, 05 Dec 2026 15:59:00 GMT",
+          "description": "ROTTERDAM - Trainer Rogier Meijer trekt zich weinig aan van de witte zakdoekjes na de 0-3 thuisnederlaag van Sparta Rotterdam tegen NEC. &quot;Het doet mij niet zove ..."
+        },
+        {
+          "title": "NEC boekt eenvoudige zege bij Sparta: 0-3",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/voetbal/nec-boekt-eenvoudige-zege-bij-sparta-0-3",
+          "publishedDate": "Sat, 05 Dec 2026 14:27:00 GMT",
+          "description": "NEC boekte een overtuigende 3-0-zege op Sparta in Rotterdam. Bischoff scoorde tweemaal en Monteiro maakte het derde doelpunt. Lees hoe de wedstrijd verliep."
+        },
+        {
+          "title": "NEC-uitblinker Monteiro genoot van 'thuisduel' met Sparta: 'Ik kom hier vandaan'",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/nec-uitblinker-monteiro-genoot-van-thuisduel-met-sparta-ik-kom-hier-vandaan",
+          "publishedDate": "Sat, 05 Dec 2026 13:02:00 GMT",
+          "description": "Jamiro Monteiro was zaterdag een van de uitblinkers bij NEC, dat overtuigend won op bezoek bij Sparta Rotterdam. Voor de middenvelder was het een bijzondere wedstrijd: hij groeide op onder de rook van ..."
+        },
+        {
+          "title": "NEC wervelt voor rust tegen Sparta en neemt afstand van degradatiezone",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/nec/nec-wervelt-voor-rust-tegen-sparta-en-neemt-afstand-van-degradatiezone~ad1a81f7/",
+          "publishedDate": "Sat, 05 Dec 2026 12:35:00 GMT",
+          "description": "NEC heeft afstand genomen van de degradatiezone in de eredivisie. De Nijmeegse club verpletterde voor rust Sparta Rotterdam en won overtuigend met 0-3. Het derde doelpunt was van grote schoonheid."
+        },
+        {
+          "title": "NEC is dankzij fraaie goals na &#233;&#233;n helft al klaar met Sparta Rotterdam",
+          "source": "Voetbalzone",
+          "url": "https://www.voetbalzone.nl/nieuws/nec-is-dankzij-fraaie-goals-na-een-helft-al-klaar-met-sparta-rotterdam/blt2c470fd55682b249",
+          "publishedDate": "Sat, 05 Dec 2026 11:42:00 GMT",
+          "description": "NEC heeft zaterdagavond een overtuigende zege geboekt in de VriendenLoterij Eredivisie. De Nijmegenaren waren al snel klaar met Sparta Rotterdam en boekten uiteindelijk een 0-3 zege."
+        },
+        {
+          "title": "N.E.C. versus Sparta Rotterdam: Crucale strijd voor punten en momentum",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/n-e-c-versus-sparta-rotterdam-crucale-strijd-voor-punten-en-momentum-90482142",
+          "publishedDate": "Sat, 05 Dec 2026 11:39:00 GMT",
+          "description": "N.E.C. ontvangt Sparta Rotterdam in een belangrijke Eredivisie-wedstrijd waarbij beide clubs strijden voor meer comfort onderin de stand. Met N.E.C."
+        },
+        {
+          "title": "NEC toont geen genade voor ex-coach Meijer: Sparta zakt weg in moeras",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/nec-toont-geen-genade-voor-ex-coach-meijer-sparta-zakt-weg-in-moeras/ar-AA2iVtOK",
+          "publishedDate": "Sat, 05 Dec 2026 11:36:27 GMT",
+          "description": "Sparta Rotterdam zit in een wak. De club van Rogier Meijer ging zaterdag in speelronde vijftien van de Eredivisie kansloos ten onder tegen NEC en blijft daardoor slechts vijftiende."
+        },
+        {
+          "title": "Sparta dieper in de moeilijkheden na pijnlijke nederlaag tegen NEC",
           "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2292934/live-feyenoord-begonnen-aan-duel-met-willem-ii-0-0",
-          "publishedDate": "Sat, 05 Dec 2026 05:07:00 GMT",
-          "description": "Zal het heerlijk avondje voor Feyenoord ook komen vanavond? Het wordt in ieder geval weer tijd voor vrolijkheid, want de Rotterdammers hebben al acht wedstrijden op een rij niet gewonnen. Waar er na d ..."
+          "url": "https://www.rijnmond.nl/nieuws/2293004/sparta-dieper-in-de-moeilijkheden-na-pijnlijke-nederlaag-tegen-nec",
+          "publishedDate": "Sat, 05 Dec 2026 11:34:00 GMT",
+          "description": "Sparta heeft zichzelf absoluut geen dienst bewezen op Pakjesavond. Al vanaf de eerste minuut lieten de Rotterdammers zich overklassen door NEC, dat een uiterst gemakkelijk avond beleefde op het Kastee ..."
         }
       ]
     },
@@ -81,13 +253,6 @@
       "keyword": "jordan stolz",
       "trafficLabel": "20K+",
       "articles": [
-        {
-          "title": "Joep Wennemars pakt in Thialf knap zilver op 1000 meter, Beune buigt voor Wiklund en verrassende Lancee",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/schaatsen/joep-wennemars-pakt-in-thialf-knap-zilver-op-1000-meter-beune-buigt-voor-wiklund-en-verrassende-lancee~a9b12adf/",
-          "publishedDate": "Sat, 05 Dec 2026 10:18:00 GMT",
-          "description": "Joep Wennemars heeft bij de wereldbeker in Heerenveen zilver gegrepen op de 1000 meter. De 24-jarige schaatser moest met 1.07,46 de zege laten aan de Amerikaan Jordan Stolz. De regerend olympisch kamp ..."
-        },
         {
           "title": "Wiklund ook in Thialf de baas op 1.500 meter, Stolz slaat terug op 1.000 meter",
           "source": "NOS",
@@ -108,6 +273,20 @@
           "url": "https://www.ad.nl/schaatsen/jordan-stolz-slaat-eerste-world-cup-in-peking-over-ik-denk-dat-ik-momenteel-te-zwaar-ben~ad7edf1c/",
           "publishedDate": "Tue, 10 Nov 2026 08:18:00 GMT",
           "description": "Jordan Stolz mist het begin van het World Cup-seizoen. De Amerikaanse schaatser kiest ervoor om niet af te reizen naar Peking, omdat hij niet twee keer in een seizoen naar China wil afreizen. Daarnaas ..."
+        },
+        {
+          "title": "Schaatskampioen Stolz slaat eerste wereldbeker over: 'Ik ben iets te zwaar'",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/schaatsen/6416122/schaatskampioen-stolz-slaat-eerste-wereldbeker-over-ik-ben-iets-te-zwaar.html",
+          "publishedDate": "Tue, 10 Nov 2026 06:19:00 GMT",
+          "description": "Olympisch schaatskampioen Jordan Stolz doet niet mee aan de eerste wereldbekerwedstrijd in Peking later deze week. De Amerikaan wil niet twee keer in een seizoen naar China afreizen. Bovendien is hij ..."
+        },
+        {
+          "title": "Topschaatser Jordan Stolz (22) casht dankzij grote ster op sociale media: 'Zij verdient veel geld voor me'",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/schaatsen/nieuws/topschaatser-jordan-stolz-22-casht-dankzij-grote-ster-op-sociale-media-zij-verdient-veel-geld-voor-me-2026120522321122907/",
+          "publishedDate": "Sat, 05 Dec 2026 16:08:00 GMT",
+          "description": "Stolz won in februari olympisch goud op de 500 en 1000 meter tijdens de Winterspelen in Milaan. Daar pakte hij ook nog het zilver op de 1500 meter. In het nieuwe schaatsseizoen laat hij weer zien wat ..."
         },
         {
           "title": "Wennemars schaatst op 1000 meter naar zilver achter Stolz",
@@ -131,18 +310,11 @@
           "description": "Joep Wennemars maakt opnieuw indruk in Thialf. De regerend wereldkampioen onderscheidt zich met een snellere slotronde dan olympisch kampioen Jordan Stolz."
         },
         {
-          "title": "Nederlandse schaatskampioenen verliezen terrein op Jordan Stolz na 'wereldrecord' in Thialf",
+          "title": "Topschaatser Jordan Stolz (22) is hersteld van kotspartij, Joep Wennemars ijzersterk op 1000 meter in Thialf",
           "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/schaatsen/nieuws/nederlandse-schaatskampioenen-verliezen-terrein-op-jordan-stolz-na-wereldrecord-in-thialf-2026120507532377754/",
-          "publishedDate": "Sat, 05 Dec 2026 01:39:00 GMT",
-          "description": "Jordan Stolz eindigde vrijdag op de 1500 meter in Thialf als vierde, maar maakte de tongen behoorlijk los tijdens de World Cup in Heerenveen. De Amerikaan (22) zorgde voor flink wat verbazing op de ..."
-        },
-        {
-          "title": "Schaatskampioen (22) Jordan Stolz stort helemaal in bij World Cup Thialf: opmerkelijke beelden uit Heerenveen",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/schaatsen/nieuws/schaatskampioen-22-jordan-stolz-stort-helemaal-in-bij-world-cup-thialf-opmerkelijke-beelden-uit-heerenveen-2026120416243767767/",
-          "publishedDate": "Fri, 04 Dec 2026 13:20:00 GMT",
-          "description": "Topschaatser Jordan Stolz domineerde afgelopen seizoen op het ijs. Bij de World Cup in Heerenveen hoopte hij weer een stukje schaatsgeschiedenis te schrijven. Na een razendsnelle opening stortte hij ..."
+          "url": "https://sportnieuws.nl/schaatsen/nieuws/topschaatser-jordan-stolz-22-is-hersteld-van-kotspartij-joep-wennemars-ijzersterk-op-1000-meter-in-thialf-2026120516080395366/",
+          "publishedDate": "Sat, 05 Dec 2026 09:37:00 GMT",
+          "description": "Jordan Stolz (22) zagen we vrijdag kotsen in Thialf na de 1500 meter, maar zaterdag kon hij weer lachen. De Amerikaan won de 1000 meter in 1:07.15. Joep Wennemars zat daar vlak achter (0,31 seconde) e ..."
         },
         {
           "title": "Joep Wennemars troeft Jordan Stolz in Thialf af na diens snelste opening ooit",
@@ -154,174 +326,36 @@
       ]
     },
     {
-      "keyword": "sparta rotterdam - nec",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Eredivisie | NEC via prachtgoal op 0-3 bij Sparta, opstellingen van AZ en PSV bekend",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6418892/eredivisie-nec-via-prachtgoal-op-0-3-bij-sparta-opstellingen-van-az-en-psv-bekend.html",
-          "publishedDate": "Sat, 05 Dec 2026 06:54:00 GMT",
-          "description": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!"
-        },
-        {
-          "title": "Bischoff schiet NEC op 0-2 bij Sparta • PSV straks met Til en Mijnans tegen AZ",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2642413-bischoff-schiet-nec-op-0-2-bij-sparta-psv-straks-met-til-en-mijnans-tegen-az",
-          "publishedDate": "Sat, 05 Dec 2026 06:46:00 GMT",
-          "description": "In dit blog volgen we de wedstrijden van zaterdag 5 december, met in speelronde 15 van de eredivisie onder meer AZ-PSV."
-        },
-        {
-          "title": "LIVE eredivisie | NEC kent geen genade met verdedigend onthutsend zwak Sparta: drie keer raak in halfuur tijd",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/live-eredivisie-nec-kent-geen-genade-met-verdedigend-onthutsend-zwak-sparta-drie-keer-raak-in-halfuur-tijd~a8c1c7e6/",
-          "publishedDate": "Fri, 04 Dec 2026 21:19:00 GMT",
-          "description": "Vorig seizoen was het nog ondenkbaar, maar NEC verkeert in degradatiezorgen. Op bezoek bij nummer 15 Sparta moeten de Nijmegenaren drie punten pakken, maar in Rotterdam-West hebben ze een goed resulta ..."
-        },
-        {
-          "title": "LIVE | Lekkere start voor NEC op Het Kasteel, 1-0 voor tegen Sparta",
-          "source": "Omroep Gelderland",
-          "url": "https://www.gld.nl/sport/8555089/live-lekkere-start-voor-nec-op-het-kasteel-1-0-voor-tegen-sparta",
-          "publishedDate": "Sat, 05 Dec 2026 10:03:00 GMT",
-          "description": "NEC doet het fantastisch in de Europa League, maar de prestaties in de eredivisie blijven daar ver bij achter. De Nijmegenaren wonnen maar &#233;&#233;n van de laatste elf wedstrijden en zijn afgezakt naar de v ..."
-        },
-        {
-          "title": "LIVE | NEC op Het Kasteel begonnen tegen Sparta",
-          "source": "Omroep Gelderland",
-          "url": "https://www.gld.nl/sport/8555089/live-nec-op-het-kasteel-begonnen-tegen-sparta",
-          "publishedDate": "Sat, 05 Dec 2026 09:32:00 GMT",
-          "description": "NEC doet het fantastisch in de Europa League, maar de prestaties in de eredivisie blijven daar ver bij achter. De Nijmegenaren wonnen maar &#233;&#233;n van de laatste elf wedstrijden en zijn afgezakt naar de v ..."
-        },
-        {
-          "title": "Praat mee op VP: Sparta Rotterdam – NEC",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/praat-mee-op-vp-sparta-rotterdam-nec/ar-AA2iVIgZ",
-          "publishedDate": "Sat, 05 Dec 2026 08:45:00 GMT",
-          "description": "Sparta Rotterdam en NEC staan zaterdagavond tegenover elkaar op Het Kasteel. De wedstrijd begint om 18.45 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
-        },
-        {
-          "title": "LIVE: Sparta begonnen aan duel met NEC (0-0)",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2292986/live-sparta-begonnen-aan-duel-met-nec-0-0",
-          "publishedDate": "Sat, 05 Dec 2026 08:36:00 GMT",
-          "description": "Sparta is niet goed in vorm, en heeft al een maand niet meer gewonnen. In de thuiswedstrijd tegen NEC kunnen de Rotterdammers weer wat afstand nemen van de laagvliegers in de eredivisie. Ondertussen s ..."
-        },
-        {
-          "title": "LIVE: Lamlendig Sparta ziet NEC over zich heen walsen (0-3)",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2292986/live-lamlendig-sparta-ziet-nec-over-zich-heen-walsen-0-3",
-          "publishedDate": "Sat, 05 Dec 2026 08:36:00 GMT",
-          "description": "Sparta is niet goed in vorm, en heeft al een maand niet meer gewonnen. In de thuiswedstrijd tegen NEC kunnen de Rotterdammers weer wat afstand nemen van de laagvliegers in de eredivisie. Ondertussen s ..."
-        },
-        {
-          "title": "LIVE | NEC walst over Sparta heen: na half uur al drie doelpunten",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/nec/live-nec-walst-over-sparta-heen-na-half-uur-al-drie-doelpunten~ad1a81f7/",
-          "publishedDate": "Fri, 04 Dec 2026 21:22:00 GMT",
-          "description": "NEC is na twee opeenvolgende nederlagen afgezakt naar de veertiende plaats in de eredivisie. De Nijmeegse club gaat zaterdag op bezoek bij de nummer vijftien Sparta Rotterdam. NEC neemt bij een zege a ..."
-        },
-        {
-          "title": "Sparta Rotterdam - NEC Nijmegen: vorm, opstellingen, voorspellingen, TV en odds",
-          "source": "news.bet365",
-          "url": "https://news.bet365.nl/nl-nl/article/sparta-rotterdam-nec-nijmegen-vorm-opstellingen-voorspellingen-tv-en-odds/2026120315585963436",
-          "publishedDate": "Fri, 04 Dec 2026 00:43:00 GMT",
-          "description": "Sparta Rotterdam heeft Michael Brouwer (enkel) en Teo Quintero (bovenbeen) in de lappenmand liggen. NEC Nijmegen moet het op Het Kasteel doen zonder de geschorste Bryan Linssen en de geblesseerde ..."
-        }
-      ]
-    },
-    {
-      "keyword": "az - psv",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Eredivisie | NEC via prachtgoal op 0-3 bij Sparta, opstellingen van AZ en PSV bekend",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6418892/eredivisie-nec-via-prachtgoal-op-0-3-bij-sparta-opstellingen-van-az-en-psv-bekend.html",
-          "publishedDate": "Sat, 05 Dec 2026 06:54:00 GMT",
-          "description": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!"
-        },
-        {
-          "title": "Monteiro schiet NEC op 0-3 bij Sparta • PSV straks met Til en Mijnans tegen AZ",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2642413-monteiro-schiet-nec-op-0-3-bij-sparta-psv-straks-met-til-en-mijnans-tegen-az",
-          "publishedDate": "Sat, 05 Dec 2026 06:46:00 GMT",
-          "description": "In dit blog volgen we de wedstrijden van zaterdag 5 december, met in speelronde 15 van de eredivisie onder meer AZ-PSV."
-        },
-        {
-          "title": "Praat mee op VP: Bosz voert drie wijzigingen door bij PSV voor uitduel met AZ",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/praat-mee-op-vp-bosz-voert-drie-wijzigingen-door-bij-psv-voor-uitduel-met-az/ar-AA2iVvUU",
-          "publishedDate": "Sat, 05 Dec 2026 10:05:00 GMT",
-          "description": "AZ en PSV treffen elkaar zaterdagavond in een topper in de Eredivisie. De wedstrijd begint om 20.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
-        },
-        {
-          "title": "LIVE Eredivisie | AZ en PSV leven toe naar onderlinge Eredivisie-topper",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/az-psv-liveblog-eredivisie-topper",
-          "publishedDate": "Sat, 05 Dec 2026 10:00:00 GMT",
-          "description": "AZ en PSV treffen elkaar zaterdagavond om 20.00 uur in het AFAS Stadion. PSV verdedigt de koppositie, terwijl AZ wil aanhaken. Volg alles in ons liveblog."
-        },
-        {
-          "title": "Perisic keert terug bij PSV in kraker tegen AZ",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/perisic-keert-terug-bij-psv-in-kraker-tegen-az/ar-AA2iVog1",
-          "publishedDate": "Sat, 05 Dec 2026 09:46:47 GMT",
-          "description": "Peter Bosz heeft zijn opstelling voor het Eredivisie-duel met AZ uit de doeken gedaan. Bij PSV keert Ivan Perisic terug in de basis."
-        },
-        {
-          "title": "Kan AZ koploper PSV op vernieuwde grasmat pijn doen? • Clasie maakt rentree in de basis",
-          "source": "NH Nieuws",
-          "url": "https://www.nhnieuws.nl/nieuws/366207/kan-az-koploper-psv-op-vernieuwde-grasmat-pijn-doen-clasie-maakt-rentree-in-de-basis",
-          "publishedDate": "Sat, 05 Dec 2026 08:59:00 GMT",
-          "description": "Eredivisie-topper AZ - PSV zaterdag om 20.00 uur. Kunnen de Alkmaarders hun achterstand goedmaken of pakken de Eindhovenaren de winst? Volg ons liveblog."
-        },
-        {
-          "title": "AZ en PSV strijden in topduel: voorspel de winnaar voor 50x je inleg!",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2166621/az-en-psv-strijden-in-topduel-voorspel-de-winnaar-voor-50x-je-inleg.html",
-          "publishedDate": "Sat, 05 Dec 2026 05:00:00 GMT",
-          "description": "ADVERTORIAL - AZ en PSV staan zaterdagavond tegenover elkaar in Alkmaar en de thuisploeg zal hopen het lastig te maken voor PSV. De huidige koploper is de laatste jaren haast niet te kloppen, maar too ..."
-        },
-        {
-          "title": "Kies tussen AZ en PSV: maak kans op 50x de inzet!",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/kies-tussen-az-en-psv-maak-kans-op-50x-de-inzet",
-          "publishedDate": "Sat, 05 Dec 2026 04:31:00 GMT",
-          "description": "ADVERTORIAL – In Alkmaar staan zaterdagavond twee teams uit de top van de Eredivisie tegenover elkaar. AZ kan in een rechtstreeks gevecht met PSV de achterstand op de koploper terugbrengen tot twee pu ..."
-        },
-        {
-          "title": "AZ heeft opmerkelijke ingreep gedaan vlak voor topper tegen PSV",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/az-psv-nieuwe-grasmat-afas-stadion-veldverwarming",
-          "publishedDate": "Sat, 05 Dec 2026 04:25:00 GMT",
-          "description": "Vlak voor de beladen kraker tegen PSV heeft AZ een opmerkelijke ingreep verricht in het AFAS Stadion. Leeroy Echteld is lyrisch over het resultaat."
-        },
-        {
-          "title": "Opstelling PSV: Peter Bosz wijzigt basiself op drie plekken voor kraker tegen AZ",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/opstelling-psv-peter-bosz-voert-drie-wijzigingen-door-in-basiself-voor-kraker-tegen-az/blt466aa87780357884",
-          "publishedDate": "Fri, 04 Dec 2026 20:58:00 GMT",
-          "description": "De tegen Go Ahead Eagles uitblinkende Matej Kov&#225;r staat onder de lat bij PSV in Alkmaar. Geen verrassingen in de defensie, waardoor (van rechts naar links) Sergi&#241;o Dest, Lutsharel Geertruida, Armando ..."
-        }
-      ]
-    },
-    {
       "keyword": "jaan tallinn",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Ook investeerder in Anthropic waarschuwt voor AI-ramp: ‘Als we niets doen, sterft mensheid binnen enkele jaren uit’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/tech/ook-investeerder-in-anthropic-waarschuwt-voor-ai-ramp-als-we-niets-doen-sterft-mensheid-binnen-enkele-jaren-uit~a7b508f2/",
-          "publishedDate": "Sat, 05 Dec 2026 04:30:00 GMT",
-          "description": "Als kunstmatige intelligentie niet snel aan banden wordt gelegd, stevent de wereld volgens techmiljardair en Skype-medeoprichter Jaan Tallinn af op een ramp. „Regeringen hebben nog geen flauw benul wa ..."
+          "title": "Anthropic backer Jaan Tallinn urges global AI rules and a training pause",
+          "source": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/jaan-tallinn-global-ai-regulation-moratorium/",
+          "publishedDate": "Sat, 05 Dec 2026 13:49:00 GMT",
+          "description": "Anthropic investor Jaan Tallinn tells the BBC governments are unprepared for AI and calls for global rules and a moratorium on model training."
         },
         {
-          "title": "Skype co-founder Tallinn calls for pausing AI training — Anadolu Agency",
-          "source": "UA.NEWS",
-          "url": "https://ua.news/en/dovkolo-svitu/spivzasnovnik-servisu-skype-tallinn-zaklikav-prizupiniti-navchannia-shi-anadolu-agency",
-          "publishedDate": "Sat, 05 Dec 2026 09:56:00 GMT",
-          "description": "Skype co-founder and Anthropic investor Jaan Tallinn called for a temporary pause in training new AI models until more reliable safety mechanisms are developed."
+          "title": "Jaan Tallinn yapay zeka hakkında BBC'ye neler s&#246;yledi?",
+          "source": "Diriliş Postası",
+          "url": "https://www.dirilispostasi.com/jaan-tallinn-yapay-zeka-hakkinda-bbcye-neler-soyledi",
+          "publishedDate": "Sat, 05 Dec 2026 10:52:00 GMT",
+          "description": "Anthropic yatırımcısı Jaan Tallinn, BBC'ye yapay zekaya karşı &#246;nlem alınmazsa birka&#231; yıl i&#231;inde insanlığın yok olabileceğini s&#246;yledi."
+        },
+        {
+          "title": "Anthropic yatırımcısı Jaan Tallinn'den yapay zek&#226; uyarısı: İnsanlık yok olabilir",
+          "source": "mansethaber",
+          "url": "https://mansethaber.com/haber/anthropic-yatirimcisi-jaan-tallinnden-yapay-zek-uyarisi-insanlik-yok-olabilir",
+          "publishedDate": "Sat, 05 Dec 2026 10:46:00 GMT",
+          "description": "Anthropic yatırımcısı Jaan Tallinn yapay zek&#226; insan kontrol&#252;n&#252; aşarsa birka&#231; yıl sonra insanlığın yok olabileceğini s&#246;yledi. H&#252;k&#252;metlerin &#246;nlem almasını istedi."
+        },
+        {
+          "title": "Anthropic yatırımcısı Tallinn, &quot;yapay zeka kontrol altına alınmazsa insanlığın yok olacağı&quot; uyarısında bulundu",
+          "source": "AA on MSN",
+          "url": "https://www.msn.com/tr-tr/haber/bilim-ve-teknoloji/anthropic-yat%C4%B1r%C4%B1mc%C4%B1s%C4%B1-tallinn-yapay-zeka-kontrol-alt%C4%B1na-al%C4%B1nmazsa-insanl%C4%B1%C4%9F%C4%B1n-yok-olaca%C4%9F%C4%B1-uyar%C4%B1s%C4%B1nda-bulundu/ar-AA2iViEJ",
+          "publishedDate": "Sat, 05 Dec 2026 10:41:00 GMT",
+          "description": "ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrol&#252;n&#252; aşmasını engelleyecek herhangi bir &#246;nlem alınmazsa gelecek birka&#231; yıl i&#231;inde &quot;insanl ..."
         },
         {
           "title": "Wsp&#243;łzałożyciel Skype’a Tallinn wezwał do wstrzymania szkolenia AI — Anadolu Agency",
@@ -364,141 +398,18 @@
           "url": "https://ehamedya.com.tr/haber/anthropic-yatirimcisi-jaan-tallinnden-yapay-zeka-uyarisi-insanlik-birkac-yil-icinde-yok-olabilir",
           "publishedDate": "Sat, 05 Dec 2026 05:29:00 GMT",
           "description": "Anthropic'in &#246;nde gelen yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrol&#252;nden &#231;ıkmasının ciddi sonu&#231;lar doğurabileceğini belirterek yeni ..."
-        },
-        {
-          "title": "Jaan Tallinn: Nijedna vlada na svijetu još nije shvatila što će se zapravo dogoditi s umjetnom inteligencijom",
-          "source": "Glas Slavonije",
-          "url": "https://www.glas-slavonije.hr/novosti/svijet/2026/12/05/jaan-tallinn-nijedna-vlada-na-svijetu-jos-nije-shvatila-sto-ce-se-zapravo-dogoditi-s-umjetnom-inteligencijom-802010/",
-          "publishedDate": "Sat, 05 Dec 2026 04:16:00 GMT",
-          "description": "Estonski milijarder, suosnivač Skypea i jedan od vodećih ulagača u tvrtku Anthropic Jaan Tallinn upozorio je u intervjuu za BBC da bi čovječanstvo moglo ..."
-        },
-        {
-          "title": "&quot;Human extinction”: Skype co-founder issues warning for the AI industry",
-          "source": "AOL",
-          "url": "https://www.aol.com/articles/human-extinction-skype-co-founder-111415000.html",
-          "publishedDate": "Sat, 05 Dec 2026 03:26:00 GMT",
-          "description": "Skype co-founder and Anthropic investor Jaan Tallinn has shared a serious warning about where AI could be headed. When the BBC's Laura Kuenssberg asked what he meant by saying that no government ..."
-        }
-      ]
-    },
-    {
-      "keyword": "manchester united",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "LIVE Premier League | United stevent na chaotische dag af op zege tegen Coventry, ondanks matige tweede helft",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/live-premier-league-united-stevent-na-chaotische-dag-af-op-zege-tegen-coventry-ondanks-matige-tweede-helft~aa8dc624/",
-          "publishedDate": "Fri, 04 Dec 2026 21:21:00 GMT",
-          "description": "Het geplaagde Manchester United zou zaterdagmiddag om 16.00 uur in eigen huis spelen tegen Coventry, maar supporters probeerden dat tegen te houden. Tientallen fans verzamelden zich bij het trainingsc"
-        },
-        {
-          "title": "Manchester United wordt op miraculeuze wijze geholpen in strijd tegen degradatie",
-          "source": "Voetbalzone on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/manchester-united-wordt-op-miraculeuze-wijze-geholpen-in-strijd-tegen-degradatie/ar-AA2iVZPC?ocid=BingNewsVerp",
-          "publishedDate": "Sat, 05 Dec 2026 09:03:27 GMT",
-          "description": "Crystal Palace heeft zaterdag een 0-3 voorsprong uit handen gegeven tegen Aston Villa. De Londenaren leidden bij rust met 0-3 en waren daarmee bijzonder hard op weg om de laatste plaats (voorlopig) aa"
-        }
-      ]
-    },
-    {
-      "keyword": "marianne timmer",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Marianne Timmer leeft op: ‘Er waren momenten dat ik dacht: ik kom mijn bed niet meer uit’",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/sport/marianne-timmer-leeft-op-er-waren-momenten-dat-ik-dacht-ik-kom-mijn-bed-niet-meer-uit~bdc7726b/",
-          "publishedDate": "Sat, 25 Nov 2023 02:39:00 GMT",
-          "description": "De laatste tijd komt Marianne Timmer weer spullen tegen uit Nagano (1998), of Turijn (2006). Ze bladert door plakboeken, vindt kledingstukken die nog uit haar tijd bij Jong Oranje komen en ze heeft ..."
-        },
-        {
-          "title": "Hoe &#233;&#233;n datum de rode draad vormt door het leven van Marianne Timmer",
-          "source": "De Telegraaf",
-          "url": "https://www.telegraaf.nl/sport/schaatsen/hoe-een-datum-de-rode-draad-vormt-door-het-leven-van-marianne-timmer/64153059.html",
-          "publishedDate": "Tue, 14 Feb 2023 23:29:00 GMT",
-          "description": "In restaurant De Veranda in Amsterdam neemt Timmer uitgebreid de tijd om haar verhaal te doen. Haar hond Chico wijkt het hele interview geen seconde van haar zijde. De grote herder legt geregeld zijn ..."
-        },
-        {
-          "title": "Marianne Timmer krijgt kippenvel van shorttrackers: ’Je ziet dat ze zoiets moois willen neerzetten’",
-          "source": "De Telegraaf",
-          "url": "https://www.telegraaf.nl/sport/marianne-timmer-krijgt-kippenvel-van-shorttrackers-je-ziet-dat-ze-zoiets-moois-willen-neerzetten/64464148.html",
-          "publishedDate": "Sun, 06 Feb 2022 09:39:00 GMT",
-          "description": "Timmer: „Zo’n olympische titel en zilveren plak aan het begin geven heel TeamNL een boost. Ik heb nog even met Carl gesproken en heb begrepen dat de sfeer er heel goed in zit”, vervolgde de olympisch ..."
-        },
-        {
-          "title": "Ex-topschaatsster Marianne Timmer viel volledig uit de toon bij Sportgala: ‘Als ik die foto’s terugzie…’",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/boulevard/nieuws/ex-topschaatsster-marianne-timmer-viel-volledig-uit-de-toon-bij-sportgala-als-ik-die-fotos-terugzie-2026120317133388957/",
-          "publishedDate": "Fri, 04 Dec 2026 23:00:00 GMT",
-          "description": "In de nieuwe aflevering van de Sportnieuws.nl Schaatspodcast blikt olympisch kampioene Marianne Timmer met presentator Aron Kleeven vooruit op de World Cup in Heerenveen. Ook gaat het over wie er ..."
-        },
-        {
-          "title": "Jutta Leerdam en Femke Kok zorgen voor 'misselijkmakend' dilemma: 'Dat is niet te beschrijven'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/schaatsen/nieuws/jutta-leerdam-en-femke-kok-zorgen-voor-misselijkmakend-dilemma-dat-is-niet-te-beschrijven-2026120315034467865/",
-          "publishedDate": "Fri, 04 Dec 2026 02:00:00 GMT",
-          "description": "Het jaar is bijna ten einde en dus laait ook de discussie weer op over wie er uitgeroepen moet worden tot Sportman en Sportvrouw van het Jaar. Bij de vrouwen lijken Jutta Leerdam en Femke Kok de groot ..."
-        },
-        {
-          "title": "Marianne Timmer vreest voor Nederland op afstand die ooit Nederlands domein was",
-          "source": "Mee Met Oranje",
-          "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marianne-timmer-nederlandse-schaatsers-10000-meter-thialf/",
-          "publishedDate": "Thu, 03 Dec 2026 23:37:00 GMT",
-          "description": "Marianne Timmer vreest een achterstand van bijna een halve minuut op de buitenlandse concurrentie. Twee jonge Nederlandse stayers bieden hoop."
-        },
-        {
-          "title": "Deze dag in 1998: Sportvrouw zonder verkiezing",
-          "source": "RTV Noord",
-          "url": "https://www.rtvnoord.nl/meningen/1455861/deze-dag-in-1998-sportvrouw-zonder-verkiezing",
-          "publishedDate": "Fri, 27 Nov 2026 23:30:00 GMT",
-          "description": "Wie er sporter van Groningen werd in 1998? De verkiezing door de lezers van het Nieuwsblad van het Noorden werd voor &#233;&#233;n keer overgeslagen, zo werd op 28 november van dat jaar bekendgemaakt. De twee o ..."
-        },
-        {
-          "title": "Schaatswereld luidt noodklok: 'Moeten we wachten tot het misgaat?'",
-          "source": "Mee Met Oranje",
-          "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marianne-timmer-zorgen-veiligheid-massastart/",
-          "publishedDate": "Mon, 23 Nov 2026 03:03:00 GMT",
-          "description": "Chaos, zware valpartijen en een weigerende schaatsbond: Marianne Timmer trekt fel van leer in de Schaatspodcast. 'Moeten we wachten tot het echt misgaat?' ..."
-        },
-        {
-          "title": "Marianne Timmer en Henk Timmer nemen na vijftien jaar relatiepauze",
-          "source": "NU",
-          "url": "https://www.nu.nl/achterklap/6005558/marianne-timmer-en-henk-timmer-nemen-na-vijftien-jaar-relatiepauze.html",
-          "publishedDate": "Mon, 21 Oct 2019 07:48:00 GMT",
-          "description": "Sportkoppel Marianne (45) en Henk Timmer (47) neemt na vijftien jaar een time-out in hun relatie. Marianne Timmer laat dit maandag weten op Twitter. &quot;Vandaag een moeilijke en verdrietige beslissing ..."
-        },
-        {
-          "title": "Marianne Timmer en Henk Timmer getrouwd",
-          "source": "NU",
-          "url": "https://www.nu.nl/overig/2926047/marianne-timmer-en-henk-timmer-getrouwd.html",
-          "publishedDate": "Thu, 04 Oct 2012 09:50:00 GMT",
-          "description": "STAVERDEN - Op een prachtig landgoed heeft Marianne Timmer donderdag haar jawoord gegeven aan Henk Timmer. De ex-schaatsster kondigde twee maanden geleden via Twitter al aan dat ze de oud-keeper zou ..."
-        }
-      ]
-    },
-    {
-      "keyword": "cane corso",
-      "trafficLabel": "5K+",
-      "articles": [
-        {
-          "title": "Zoekactie naar vermiste cane corso levert niets op: “Vermoedelijk is Timmy nog in de buurt”",
-          "source": "HLN",
-          "url": "https://www.hln.be/putte/zoekactie-naar-vermiste-cane-corso-levert-niets-op-vermoedelijk-is-timmy-nog-in-de-buurt~a53432b1/",
-          "publishedDate": "Wed, 09 Aug 2023 18:23:00 GMT",
-          "description": "Timmy ontsnapte dinsdag tijdens een wandeling met zijn baasje in de Pieperstraat. Om hem terug te vinden, organiseerden vrijwilligers van Dierenbescherming Mechelen een zoekactie. Het is voor het ..."
         }
       ]
     },
     {
       "keyword": "thomas acda",
-      "trafficLabel": "5K+",
+      "trafficLabel": "10K+",
       "articles": [
         {
           "title": "Thomas Acda bezeert duim bij val van fiets en Beau van Erven Dorens helpt dakloze",
           "source": "Algemeen Dagblad",
           "url": "https://www.ad.nl/show/thomas-acda-bezeert-duim-bij-val-van-fiets-en-beau-van-erven-dorens-helpt-dakloze~a3804f1c/",
-          "publishedDate": "Sat, 05 Dec 2026 08:11:00 GMT",
+          "publishedDate": "Sat, 05 Dec 2026 09:05:00 GMT",
           "description": "Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste, mooiste en opvallendste posts van bekende Nederland ..."
         },
         {
@@ -510,9 +421,9 @@
         },
         {
           "title": "Thomas Acda gewond na val met fiets",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5668974/thomas-acda-gewond-na-val-met-fiets",
-          "publishedDate": "Sat, 05 Dec 2026 04:04:00 GMT",
+          "source": "RTL Nieuws &amp; Entertainment on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/thomas-acda-gewond-na-val-met-fiets/ar-AA2iUIs9",
+          "publishedDate": "Sat, 05 Dec 2026 04:04:40 GMT",
           "description": "Thomas Acda (59) had zich zijn vrije maanden vermoedelijk anders voorgesteld. De zanger en acteur is ten val gekomen met de fiets en moet acht weken een spalk dragen, zo deelt hij op social media. Gel ..."
         },
         {
@@ -521,6 +432,13 @@
           "url": "https://www.ad.nl/show/acda-en-de-munnik-geven-hun-grootste-concert-ooit-en-gaan-verrassende-samenwerking-aan-apetrots-op-hem~a461564e/",
           "publishedDate": "Wed, 30 Sep 2026 02:12:00 GMT",
           "description": "Acda en de Munnik geven volgend jaar zomer hun grootste concert ooit in het Olympisch Stadion in Amsterdam. Ook brengen ze twee nieuwe albums uit, die - leuk detail - zijn geproduceerd door de zoon va ..."
+        },
+        {
+          "title": "Thomas Acda gewond geraakt bij fietsongeluk",
+          "source": "Drimble",
+          "url": "https://drimble.nl/dossiers/overige/108818403/thomas-acda-gewond-geraakt-bij-fietsongeluk.html",
+          "publishedDate": "Sat, 05 Dec 2026 15:47:00 GMT",
+          "description": "Zanger en acteur Thomas Acda (59) is gewond geraakt bij een val met zijn fiets. Daarbij heeft hij naar eigen zeggen een pees in zijn rechterduim afgescheurd. De artiest moet vanwege zijn verwonding ac ..."
         },
         {
           "title": "Thomas Acda deelt pijnlijke update na fietsongeluk",
@@ -556,13 +474,46 @@
           "url": "https://draadbreuk.nl/achtergrond/nieuwe-baantjer-thomas-acda-2027/",
           "publishedDate": "Fri, 27 Nov 2026 00:54:00 GMT",
           "description": "De nieuwe Baantjer met Thomas Acda als De Cock zou dit najaar starten, maar komt pas in 2027. Wat weten we over de cast, de opnames en het verhaal?"
+        }
+      ]
+    },
+    {
+      "keyword": "executie nidal hasan",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Laatste poging om executie tegen te houden mislukt: legerarts die 13 mensen doodschoot, komt om 21 uur voor vuurpeloton",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/buitenland/laatste-poging-om-executie-tegen-te-houden-mislukt-legerarts-die-13-mensen-doodschoot-komt-om-21-uur-voor-vuurpeloton~afaac4ba/",
+          "publishedDate": "Fri, 04 Dec 2026 22:08:00 GMT",
+          "description": "De Amerikaanse minister van Oorlog Pete Hegseth heeft op sociale media aangekondigd dat Nidal Hasan (56) straks om 14 uur lokale tijd (21 uur in Belgi&#235;) door een vuurpeloton ge&#235;xecuteerd zal worden. D"
         },
         {
-          "title": "Thomas Acda volgt Piet R&#246;mer op als De Cock in Baantjer",
-          "source": "bd.nl",
-          "url": "https://www.bd.nl/show/thomas-acda-volgt-piet-romer-op-als-de-cock-in-baantjer~a3c4ae2a/?slug_rd=1",
-          "publishedDate": "Mon, 17 Nov 2025 03:58:00 GMT",
-          "description": "Thomas Acda speelt de hoofdrol in de nieuwe reeks van Baantjer, de serie die volgend jaar terugkeert bij SBS 6. De acteur, zanger en schrijver kruipt in de huid van de legendarische rechercheur De ..."
+          "title": "Wat u moet weten over de executie van de schutter van Fort Hood, Nidal Hasan, in de VS",
+          "source": "MarketScreener",
+          "url": "https://nl.marketscreener.com/beursnieuws/wat-u-moet-weten-over-de-executie-van-de-schutter-van-fort-hood-nidal-hasan-in-de-vs-ce7851d2dc8cfe23",
+          "publishedDate": "Fri, 04 Dec 2026 10:33:00 GMT",
+          "description": "Het Amerikaanse Hooggerechtshof maakte vrijdag de weg vrij voor de eerste executie door het Amerikaanse leger in 65 jaar, die zaterdag zal plaatsvinden. Dit is wat u moet weten over de zaak van Nidal."
+        }
+      ]
+    },
+    {
+      "keyword": "cane corso",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Drie Cane Corso's bijten vrouw (81) en zoon dood in Virginia",
+          "source": "FOK!",
+          "url": "https://frontpage.fok.nl/nieuws/895725/1/1/50/drie-cane-corso-s-bijten-vrouw-81-en-zoon-dood-in-virginia.html",
+          "publishedDate": "Sat, 05 Dec 2026 14:28:00 GMT",
+          "description": "In de Amerikaanse staat Virginia zijn een 81-jarige vrouw en haar 48-jarige zoon doodgebeten door hun eigen drie waakhonden. De vrouw werd waarschijnlijk eerder op de dag aangevallen, haar zoon toen h ..."
+        },
+        {
+          "title": "Zoekactie naar vermiste cane corso levert niets op: “Vermoedelijk is Timmy nog in de buurt”",
+          "source": "HLN",
+          "url": "https://www.hln.be/putte/zoekactie-naar-vermiste-cane-corso-levert-niets-op-vermoedelijk-is-timmy-nog-in-de-buurt~a53432b1/",
+          "publishedDate": "Wed, 09 Aug 2023 18:23:00 GMT",
+          "description": "Timmy ontsnapte dinsdag tijdens een wandeling met zijn baasje in de Pieperstraat. Om hem terug te vinden, organiseerden vrijwilligers van Dierenbescherming Mechelen een zoekactie. Het is voor het ..."
         }
       ]
     },
@@ -571,18 +522,11 @@
       "trafficLabel": "5K+",
       "articles": [
         {
-          "title": "Rusland en de Navo staan steeds dreigender tegenover elkaar bij Kaliningrad",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/buitenland/rusland-en-de-navo-staan-steeds-dreigender-tegenover-elkaar-bij-kaliningrad~b72158b30/",
-          "publishedDate": "Wed, 30 Sep 2026 14:59:00 GMT",
-          "description": "Toen een Russische militaire helikopter zich vorige week woensdag eventjes boven Pools grondgebied waagde, reageerden de Poolse strijdkrachten onmiddellijk. Gevechtsvliegtuigen werden de lucht ..."
-        },
-        {
-          "title": "Rusland dreigt in brief aan NAVO met kernwapens als Kaliningrad wordt geblokkeerd",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/09/30/rusland-dreigt-in-brief-aan-navo-met-kernwapens-als-kaliningrad-wordt-geblokkeerd-a4937926",
-          "publishedDate": "Wed, 30 Sep 2026 10:56:00 GMT",
-          "description": "Brief aan NAVO Rusland beschuldigt de NAVO ervan „een gevaarlijke en roekeloze koers” te varen en zegt alle militaire middelen te gebruiken om de exclave Kaliningrad te verdedigen."
+          "title": "Hierom voert Kremlin de dreiging rond Kaliningrad op: ‘Voorbereiding op uitbreiding van de oorlog’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/buitenland/hierom-voert-kremlin-de-dreiging-rond-kaliningrad-op-voorbereiding-op-uitbreiding-van-de-oorlog~a3959903/",
+          "publishedDate": "Sat, 05 Dec 2026 08:30:00 GMT",
+          "description": "De spanningen rond de Russische exclave Kaliningrad lopen op na een verzonnen gesprek tussen de Franse president Emmanuel Macron en de Britse premier Andy Burnham. Volgens Moskou is de Navo uit op een ..."
         },
         {
           "title": "Amerikaanse generaal: ‘Navo kan Russische exclave Kaliningrad heel snel neutraliseren’",
@@ -599,11 +543,11 @@
           "description": "Naamswijziging Poolse regeringscommissie voor geografische namen adviseert om Kaliningrad op Poolse kaarten voortaan aan te duiden als Kr&#243;lewiec. De historische naam Kr&#243;lewiec maakt naar alle ..."
         },
         {
-          "title": "Rusland beschuldigt Frankrijk en Verenigd Koninkrijk vals: ‘Navo wil enclave Kaliningrad afsluiten en inlijven’",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/buitenland/rusland-beschuldigt-frankrijk-en-verenigd-koninkrijk-vals-navo-wil-enclave-kaliningrad-afsluiten-en-inlijven~a3959903/",
-          "publishedDate": "Sat, 05 Dec 2026 06:35:00 GMT",
-          "description": "De spanningen rond de Russische exclave Kaliningrad lopen op na een verzonnen gesprek tussen de Franse president Emmanuel Macron en de Britse premier Andy Burnham. Volgens Moskou is de Navo uit op een ..."
+          "title": "Kaliningrad: meer en meer Russisch militair fort tegen NAVO",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2434622-kaliningrad-meer-en-meer-russisch-militair-fort-tegen-navo",
+          "publishedDate": "Wed, 29 Jun 2022 14:34:00 GMT",
+          "description": "Het meest westelijke stukje Rusland, Kaliningrad, laat zich het best omschrijven als een bijzondere mix van Duitse vergane glorie en Sovjet-hoogbouw. De inwoners van het voormalige Duitse ..."
         },
         {
           "title": "Rusland beweert dat zes Europese landen begin 2027 Kaliningrad willen isoleren van het Russische vasteland",
@@ -618,6 +562,13 @@
           "url": "https://www.bnr.nl/nieuws/internationaal/10616500/litouwen-stuurt-extra-militairen-naar-grens-met-kaliningrad",
           "publishedDate": "Wed, 02 Dec 2026 02:57:00 GMT",
           "description": "Litouwen stuurt ‘onmiddellijk’ extra militairen naar de grens met de Russische exclave Kaliningrad uit angst voor Russische sabotageacties. Dat zei de Litouwse president Gitanas Nausėda maandag op een ..."
+        },
+        {
+          "title": "Zo is Kaliningrad ontstaan - de Russische oblast met een Duitse geschiedenis",
+          "source": "nationalgeographic",
+          "url": "https://www.nationalgeographic.nl/geschiedenis-archeologie/a64822248/kaliningrad",
+          "publishedDate": "Tue, 20 May 2025 05:11:00 GMT",
+          "description": "Kaliningrad is een Russische oblast: een bestuurlijke regio die je kunt vergelijken met een provincie. Hoewel het gebied geen enkele grens met Rusland deelt, valt deze exclave wel volledig onder ..."
         },
         {
           "title": "&quot;Welkom in Kr&#225;lovec!&quot;: Tsjechi&#235; spot met Vladimir Poetin en &quot;annexeert&quot; Russische enclave Kaliningrad",
