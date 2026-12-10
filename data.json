@@ -1,361 +1,498 @@
 {
-  "fetchedAt": "2026-12-09T14:28:58.882Z",
+  "fetchedAt": "2026-12-10T05:11:26.710Z",
   "trends": [
     {
-      "keyword": "viking - feyenoord",
+      "keyword": "jeroen overbeek",
+      "trafficLabel": "200K+",
+      "articles": [
+        {
+          "title": "Geliefd NOS-anchorman Jeroen Overbeek (60) kon met zijn rust en timing ook de meest beladen uitzendingen aan elkaar praten",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/sport/geliefd-nos-anchorman-jeroen-overbeek-60-kon-met-zijn-rust-en-timing-ook-de-meest-beladen-uitzendingen-aan-elkaar-praten~b40eb206/",
+          "publishedDate": "Wed, 09 Dec 2026 15:27:00 GMT",
+          "description": "Voor de woensdag overleden Jeroen Overbeek (60) stonden stagiairs gelijk aan de hoofdredactie. Collega’s prijzen de NOS-presentator als een vakman die met zijn dictie en gevoel voor taal de meest bela ..."
+        },
+        {
+          "title": "Bedroefde reacties op overlijden presentator Overbeek: 'Vakman die rust uitstraalde'",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2643117-bedroefde-reacties-op-overlijden-presentator-overbeek-vakman-die-rust-uitstraalde",
+          "publishedDate": "Wed, 09 Dec 2026 14:28:00 GMT",
+          "description": "Het overlijden van NOS-presentator Jeroen Overbeek leidt tot veel bedroefde reacties. De omroep heeft offline en online duizenden steunbetuigingen ontvangen. In talkshows wordt Overbeek onder meer ..."
+        },
+        {
+          "title": "NOS-collega’s in rouw na overlijden Jeroen Overbeek: ‘We gaan je z&#243; missen’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/show/nos-collegas-in-rouw-na-overlijden-jeroen-overbeek-we-gaan-je-zo-missen~aa21b83f/",
+          "publishedDate": "Wed, 09 Dec 2026 12:46:00 GMT",
+          "description": "Verschillende NOS-collega's van de overleden journaallezer Jeroen Overbeek reageren woensdag met veel verdriet op zijn dood. Op sociale media schrijven ze dat ze de presentator gaan missen."
+        },
+        {
+          "title": "Vandaag Inside-tafel staat stil bij overlijden Jeroen Overbeek: 'Ik schrok daar echt van'",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/entertainment/tv/videos/vandaag-inside-tafel-staat-stil-bij-overlijden-jeroen-overbeek-ik-schrok-da",
+          "publishedDate": "Wed, 09 Dec 2026 12:37:00 GMT",
+          "description": "De Vandaag Inside-tafel staat stil bij het overlijden van NOS-presentator Jeroen Overbeek (60). Eerder dit jaar was kanker vastgesteld bij de nieuwslezer."
+        },
+        {
+          "title": "NOS-nieuwslezer Jeroen Overbeek (60) overleden",
+          "source": "Tubantia",
+          "url": "https://www.tubantia.nl/show/nos-nieuwslezer-jeroen-overbeek-60-overleden~a532b48e/",
+          "publishedDate": "Wed, 09 Dec 2026 12:25:00 GMT",
+          "description": "Jeroen Overbeek is woensdag op 60-jarige leeftijd overleden aan de gevolgen van kanker. Dat maakt de NOS woensdag bekend. Overbeek presenteerde jarenlang het NOS Journaal en verzorgde steevast het com ..."
+        },
+        {
+          "title": "Overlijden Jeroen Overbeek 'enorme schok' voor NOS",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/overlijden-jeroen-overbeek-enorme-schok-voor-nos",
+          "publishedDate": "Wed, 09 Dec 2026 12:20:00 GMT",
+          "description": "De NOS opende het Achtuurjournaal met het verdrietige nieuws over Jeroen Overbeek. Collega Mark Visser noemt zijn overlijden na een ziekbed een enorme schok."
+        },
+        {
+          "title": "NOS-presentator Jeroen Overbeek (60) overleden. ‘Het is niet te bevatten’",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/cultuur/media/1341993/nos-presentator-jeroen-overbeek-60-overleden-het-is-niet-te-bevatten",
+          "publishedDate": "Wed, 09 Dec 2026 12:04:00 GMT",
+          "description": "Jeroen Overbeek, presentator bij de NOS, is op 60-jarige leeftijd overleden, meldt de NOS. Bij Overbeek werd eerder dit jaar kanker vastgesteld. Hij gold als een van de gezichtsbepalende figuren van h ..."
+        },
+        {
+          "title": "Jeroen Overbeek (60) overleden: de NOS-stem van de Dodenherdenking wilde nog terugkeren",
+          "source": "Welingelichte Kringen",
+          "url": "https://www.welingelichtekringen.nl/samenleving/jeroen-overbeek-60-overleden-de-nos-stem-van-de-dodenherdenking-wilde-nog-terugkeren",
+          "publishedDate": "Wed, 09 Dec 2026 11:21:00 GMT",
+          "description": "Hij wilde terug achter de nieuwstafel. Maar NOS-presentator Jeroen Overbeek is woensdag op 60-jarige leeftijd overleden, maanden nadat bij hem kanker was ontdekt. Op de redactie in Hilversum is het st ..."
+        },
+        {
+          "title": "NOS-presentator Jeroen Overbeek (60) overleden",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/nos-presentator-jeroen-overbeek-60-overleden-usj0gJ",
+          "publishedDate": "Wed, 09 Dec 2026 11:17:00 GMT",
+          "description": "NOS-presentator Jeroen Overbeek is op 60-jarige leeftijd overleden. De geliefde nieuwslezer kreeg eerder dit jaar kanker. Lees over zijn loopbaan en het NOS-eerbetoon."
+        },
+        {
+          "title": "NOS-presentator Jeroen Overbeek op 60-jarige leeftijd overleden",
+          "source": "TVgids.nl",
+          "url": "https://www.tvgids.nl/nieuws/actueel/nos-presentator-jeroen-overbeek-op-60-jarige-leeftijd-overleden",
+          "publishedDate": "Wed, 09 Dec 2026 11:08:00 GMT",
+          "description": "Presentator Jeroen Overbeek, jarenlang een van de vertrouwde gezichten van het NOS Journaal, is woensdag op 60-jarige leeftijd overleden. Dat heeft de NOS zojuist bekendgemaakt. Bij de nieuwslezer wer ..."
+        }
+      ]
+    },
+    {
+      "keyword": "psv - atlético madrid",
       "trafficLabel": "50K+",
       "articles": [
         {
-          "title": "Na het verlies tegen het Noorse Viking (3-2) staat Feyenoord onder hoogspanning",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/sport/na-het-verlies-tegen-het-noorse-viking-3-2-staat-feyenoord-onder-hoogspanning~b7820f4c/",
-          "publishedDate": "Wed, 09 Dec 2026 04:22:00 GMT",
-          "description": "W&#233;&#233;r een slechte start, w&#233;&#233;r een nederlaag, w&#233;&#233;r een negatief record. Op basis van de marktwaarde van de selectie zou Feyenoord vijf keer zo goed moeten zijn als Viking uit Stavanger."
-        },
-        {
-          "title": "Viking euforisch na Champions League-zege op Feyenoord: 'Gered door de VAR'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6419249/viking-euforisch-na-champions-league-zege-op-feyenoord-gered-door-de-var.html",
-          "publishedDate": "Tue, 08 Dec 2026 22:54:00 GMT",
-          "description": "Viking FK was dinsdag euforisch na de zwaarbevochten Champions League-zege op Feyenoord. Trainer Bjarte Lunde Aarsheim erkende dat de VAR de Noorse ploeg heeft geholpen om een 3-2-overwinning over de ..."
-        },
-        {
-          "title": "Feyenoord verliest ook van Viking in CL en beleeft slechtste reeks in 37 jaar",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6419228/feyenoord-verliest-ook-van-viking-in-cl-en-beleeft-slechtste-reeks-in-37-jaar.html",
-          "publishedDate": "Tue, 08 Dec 2026 12:39:00 GMT",
-          "description": "Feyenoord heeft dinsdag ook de Champions League-wedstrijd tegen Viking FK verloren. De Rotterdammers gingen in het Noorse Stavanger met 3-2 onderuit en beleefden zo een nieuw dieptepunt in de crisis."
-        },
-        {
-          "title": "Feyenoord verliest ook van Viking, tiende duel zonder zege",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2642938-feyenoord-verliest-ook-van-viking-tiende-duel-zonder-zege",
-          "publishedDate": "Tue, 08 Dec 2026 11:41:00 GMT",
-          "description": "De Rotterdammers gaan in de Champions League na een rampstart met 3-2 onderuit op het kunstgras in het Noorse Stavanger."
-        },
-        {
-          "title": "Sensatie tegen Bayern, een ‘eigen Beckham’ en oud-topscorer KKD: alles over Feyenoord-opponent Viking",
+          "title": "Talenten PSV onderuit tegen leeftijdsgenoten Atl&#233;tico Madrid, maar wel door naar knock-outfase",
           "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/sensatie-tegen-bayern-een-eigen-beckham-en-oud-topscorer-kkd-alles-over-feyenoord-opponent-viking~aff67720/",
-          "publishedDate": "Tue, 08 Dec 2026 06:02:00 GMT",
-          "description": "Feyenoord neemt het vanavond (18.45 uur) op tegen het Noorse Viking FK: voor de meeste Nederlandse voetbalvolgers een onbekende club. Maar ze hebben de voormalige topscorer van de Keuken Kampioen Divi ..."
+          "url": "https://www.ad.nl/regiosport-eindhoven/talenten-psv-onderuit-tegen-leeftijdsgenoten-atletico-madrid-maar-wel-door-naar-knock-outfase~a58a7908/",
+          "publishedDate": "Wed, 09 Dec 2026 09:58:00 GMT",
+          "description": "Een duel om des keizers baard? Zeker niet. Hoewel de talenten van PSV en Atl&#233;tico Madrid vooraf wisten dat ze een plekje bij de top 22 hadden bemachtigd, lonkte voor PSV een plek bij de top zes, wat e"
         },
         {
-          "title": "Chaos na Viking - Feyenoord: withete fans proberen Noors supportersvak binnen te dringen",
-          "source": "Voetbalzone on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/chaos-na-viking-feyenoord-withete-fans-proberen-noors-supportersvak-binnen-te-dringen/ar-AA2jbjzH",
-          "publishedDate": "Wed, 09 Dec 2026 01:30:34 GMT",
-          "description": "Na de nederlaag tegen Viking FK liep het uit de hand in Stavanger. Feyenoord-supporters probeerden het vak met Noorse fans binnen te dringen, waarna politie en stewards ingrepen."
-        },
-        {
-          "title": "Feyenoord verliest van Viking FC: ‘Ochtenkranten halen snoeihard uit’",
-          "source": "Voetbal4u",
-          "url": "https://www.voetbal4u.com/2026/12/09/feyenoord-verliest-van-viking-fc-ochtenkranten-halen-snoeihard-uit/",
-          "publishedDate": "Tue, 08 Dec 2026 19:04:00 GMT",
-          "description": "Feyenoord ging gisteren in de Champions League met 3-2 onderuit tegen het Noorse Viking FK. De Nederlandse ochtendkranten halen snoeihard uit naar het presteren van de Rotterdammers. Ze wisten nu al v ..."
-        },
-        {
-          "title": "Feyenoord lijdt tegen Viking nieuwe nederlaag en is uitgespeeld in Champions League",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2294828/feyenoord-lijdt-tegen-viking-nieuwe-nederlaag-en-is-uitgespeeld-in-champions-league",
-          "publishedDate": "Tue, 08 Dec 2026 12:39:00 GMT",
-          "description": "Feyenoord lijkt geen kans meer te maken op het behalen van de volgende ronde van de Champions League. In het Noorse Stavanger verloren de Rotterdammers met 3-2 van Viking FK, waardoor een negatief clu ..."
-        },
-        {
-          "title": "Feyenoord na rampzalige start strijdend ten onder tegen Viking",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/feyenoord-na-rampzalige-start-strijdend-ten-onder-tegen-viking",
-          "publishedDate": "Tue, 08 Dec 2026 11:39:00 GMT",
-          "description": "Feyenoord heeft dinsdagavond ook in Stavanger geen einde kunnen maken aan de historisch lange reeks zonder zege. Na een desastreuze start toonden de Rotterdammers veerkracht, maar de ploeg van Giovann ..."
-        },
-        {
-          "title": "Waar Feyenoord hoop uit kan putten tegen Viking FK",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/waar-feyenoord-hoop-uit-kan-putten-tegen-viking-fk",
-          "publishedDate": "Tue, 08 Dec 2026 01:00:00 GMT",
-          "description": "ADVERTORIAL – De donkere wolken hebben zich in de voorbije periode samengepakt voor Feyenoord. De Rotterdammers hopen dat de lucht dinsdagavond in Noorwegen weer opklaart. In de uitwedstrijd tegen Vik ..."
+          "title": "PSV - Atl&#233;tico Madrid op tv: hoe laat en waar is het duel live te zien?",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-atletico-madrid-live-tv-zender-9-december-2026",
+          "publishedDate": "Tue, 08 Dec 2026 21:55:00 GMT",
+          "description": "PSV staat voor een kraker tegen Atl&#233;tico Madrid in het Philips Stadion. Lees hier waar en hoe laat je de wedstrijd live kunt kijken via Ziggo Sport."
         }
       ]
     },
     {
-      "keyword": "gerard joling",
+      "keyword": "stand psv - atlético madrid",
+      "trafficLabel": "50K+",
+      "articles": [
+        {
+          "title": "PSV knokt zich naar punt tegen Atl&#233;tico Madrid in Champions League",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6419361/psv-knokt-zich-naar-punt-tegen-atletico-madrid-in-champions-league.html",
+          "publishedDate": "Wed, 09 Dec 2026 14:54:00 GMT",
+          "description": "PSV heeft woensdag door een late goal een punt gepakt tegen Atl&#233;tico Madrid in de Champions League. Ricardo Pepi scoorde in de 86e minuut en bepaalde zo de eindstand in het Philips Stadion op 1-1."
+        },
+        {
+          "title": "Pepi redt PSV met late gelijkmaker tegen Atl&#233;tico • Real Madrid koploper met 18 punten",
+          "source": "NOS",
+          "url": "https://nos.nl/liveblog/2643058-pepi-redt-psv-met-late-gelijkmaker-tegen-atletico-real-madrid-koploper-met-18-punten",
+          "publishedDate": "Wed, 09 Dec 2026 08:20:00 GMT",
+          "description": "Sjachtar Donetsk gaat ondertussen dankzij een goal van Alisson Santana in de vierde minuut aan de leiding tegen Slovan: 0-1. Beide ploegen worden gecoacht door twee oud-middenvelders: Yaya Tour&#233; en ..."
+        },
+        {
+          "title": "PSV op Rapport: twee diepe onvoldoendes na laat gelijkspel tegen Atl&#233;tico Madrid",
+          "source": "PSV Inside",
+          "url": "https://www.psvinside.nl/nieuws/psv-op-rapport-twee-diepe-onvoldoendes-na-laat-gelijkspel-tegen-atletico-madrid",
+          "publishedDate": "Wed, 09 Dec 2026 15:35:00 GMT",
+          "description": "PSV speelde op woensdag 9 december 2026 in het Philips Stadion met 1-1 gelijk tegen Atl&#233;tico Madrid in de Champions League."
+        },
+        {
+          "title": "PSV pakt zwaarbevochten punt in Champions League-duel met Atl&#233;tico Madrid: discutabele VAR-momenten voeren boventoon",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/psv-pakt-zwaarbevochten-punt-in-champions-league-duel-met-atletico-madrid-discutabele-var-momenten-voeren-boventoon-2026120913513437673/",
+          "publishedDate": "Wed, 09 Dec 2026 14:54:00 GMT",
+          "description": "PSV trof Atl&#233;tico Madrid in een zeer belangrijk duel in de Champions League. De Eindhovenaren moesten een resultaat pakken om nog zicht te houden op de play-offs. PSV vocht keihard voor een resultaat, ..."
+        },
+        {
+          "title": "Kov&#225;r vol ongeloof: 'Ik vond dit geen penalty'",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/kovar-snapt-niet-waarom-atletico-penalty-kreeg-ik-kon-niets-anders-doen",
+          "publishedDate": "Wed, 09 Dec 2026 14:45:00 GMT",
+          "description": "Matej Kovar begrijpt niet dat Atl&#233;tico Madrid woensdagavond een penalty heeft gekregen tegen PSV. Nadat Alex Baena het zestienmetergebied in werd gestuurd, zocht de Spanjaard het contact op met de Tsj ..."
+        },
+        {
+          "title": "PSV speelt in Philips Stadion gelijk tegen Atl&#233;tico Madrid",
+          "source": "Metro",
+          "url": "https://www.metronieuws.nl/in-het-nieuws/sport/2026/12/psv-atletico-gelijkmaker-pepi-championsleague-br/",
+          "publishedDate": "Wed, 09 Dec 2026 14:06:00 GMT",
+          "description": "PSV heeft woensdagavond in het Philips Stadion met een gelijkmaker vijf minuten voor tijd een punt veroverd in de Champions League tegen Atl&#233;tico Madrid. Het elftal van Peter Bosz speelde voor eigen p ..."
+        },
+        {
+          "title": "PSV pakt in slotfase punt tegen Atl&#233;tico Madrid in Champions League",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/psv-pakt-in-slotfase-punt-tegen-atletico-madrid-in-90603738",
+          "publishedDate": "Wed, 09 Dec 2026 14:03:00 GMT",
+          "description": "PSV kwam in Eindhoven via een late gelijkmaker van Ricardo Pepi tot 1-1 tegen Atl&#233;tico Madrid en houdt zo hoop op een plek bij de beste 24 ploegen."
+        },
+        {
+          "title": "PSV pakt punt tegen Atl&#233;tico Madrid na 1-1 in Champions League",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/psv-pakt-punt-tegen-atletico-madrid-na-1-1-in-champions-90603655",
+          "publishedDate": "Wed, 09 Dec 2026 14:00:00 GMT",
+          "description": "PSV pakte een punt tegen Atl&#233;tico Madrid (1-1). Ricardo Pepi zorgde in de slotfase voor de gelijkmaker en houdt de Champions League-droom in leven."
+        },
+        {
+          "title": "Maak ons je Google-favoriet",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/live-psv-atletico-madrid-volg-hier-live-alle-ontwikkelingen-rondom-het-duel",
+          "publishedDate": "Wed, 09 Dec 2026 11:30:00 GMT",
+          "description": "PSV staat in eigen huis voor een lastige opgave, want woensdagavond komt Atletico Madrid op bezoek. Volg hier alle ontwikkelingen rondom het duel live."
+        },
+        {
+          "title": "PSV ondanks nederlaag tegen Atl&#233;tico in koker bij Youth League-loting",
+          "source": "Vi",
+          "url": "https://www.vi.nl/nieuws/psv-ondanks-nederlaag-tegen-atletico-in-koker-bij-youth-league-loting",
+          "publishedDate": "Wed, 09 Dec 2026 08:55:00 GMT",
+          "description": "PSV Onder-19 heeft in de Youth League niet voor een nieuwe stunt tegen een Madrileense grootmacht kunnen zorgen. De Eindhovense beloften openden op De Herdgang wel de score, maar gingen uiteindelijk ..."
+        }
+      ]
+    },
+    {
+      "keyword": "arsenal - real madrid",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Gerard Joling ontdekt inbraakpoging in auto na tv-bezoek: ‘Het lijken wel twee kogelgaten!’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/gerard-joling-ontdekt-inbraakpoging-in-auto-na-tv-bezoek-het-lijken-wel-twee-kogelgaten~ab0be411/",
-          "publishedDate": "Wed, 09 Dec 2026 06:24:00 GMT",
-          "description": "Een onaangename verrassing voor Gerard Joling: de 66-jarige zanger liep afgelopen week naar zijn auto en zag dat er geprobeerd was om in te breken. „Het lijken wel twee kogelgaten!” ..."
+          "title": "Zes (!) goals voor rust &#233;n record Mbapp&#233;: Real Madrid verslaat Arsenal na heerlijk duel",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/arsenal-real-madrid-uitslag-champions-league-mbappe-record",
+          "publishedDate": "Wed, 09 Dec 2026 14:58:00 GMT",
+          "description": "Wat een clash in Londen! Arsenal jaagde verwoed op de aansluitingstreffer, maar stuitte op een ijzersterk Real Madrid na een bizarre openingsfase."
         },
         {
-          "title": "Gerard Joling betreurt uitspraak over uiterlijk Sophie Hilbrand",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5669611/gerard-joling-betreurt-uitspraak-over-uiterlijk-sophie-hilbrand-doe-het",
-          "publishedDate": "Wed, 09 Dec 2026 01:43:00 GMT",
-          "description": "Gerard Joling (66) is niet trots op de manier waarop hij zich onlangs in 'Vandaag Inside' uitliet over Sophie Hilbrand (51). De zanger erkent tegenover 'Shownieuws' dat hij zich te veel heeft laten me ..."
-        },
-        {
-          "title": "Gerard Joling ontdekt poging tot inbraak na bezoek aan Vandaag Inside",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5669544/gerard-joling-poging-tot-inbraak-bezoek-vandaag-inside",
-          "publishedDate": "Tue, 08 Dec 2026 10:52:00 GMT",
-          "description": "Gerard Joling (66) heeft een vervelende afsluiting van zijn bezoek aan 'Vandaag Inside' achter de rug. In zijn nieuwste vlog vertelt de zanger dat er op de parkeerplaats is geprobeerd om in zijn auto ..."
-        },
-        {
-          "title": "Gerard Joling heeft spijt van opmerking over uiterlijk Sophie Hilbrand: ‘Soms laat ik mij gaan’",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/media/bekend/gerard-joling-sophie-hilbrand-uiterlijk~c5bedff",
-          "publishedDate": "Wed, 09 Dec 2026 06:09:00 GMT",
-          "description": "Gerard Joling liet zich aan tafel bij 'Vandaag Inside' gaan over het uiterlijk van Sophie Hilbrand. Daar heeft hij nu spijt van. Lees hier meer."
-        },
-        {
-          "title": "Gerard Joling betreurt uitspraak over Sophie Hilbrand, maar niet iedereen gelooft hem",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/gerard-joling-betreurt-uitspraak-over-sophie-hilbrand-maar-niet-iedereen-gelooft-hem/ar-AA2jcf2U",
-          "publishedDate": "Wed, 09 Dec 2026 05:25:24 GMT",
-          "description": "Een avondje talkshow, een paar glazen wijn en een stevige mening over andermans uiterlijk. Bij Gerard Joling is dat ge ..."
-        },
-        {
-          "title": "HEFTIG: Gerard Joling doet schokkende ontdekking: ‘Het lijken wel twee kogelgaten’",
-          "source": "100%NL Magazine",
-          "url": "https://www.100pmagazine.nl/nieuws/gerard-joling-doet-schokkende-ontdekking-het-lijken-wel-twee-kogelgaten/",
-          "publishedDate": "Wed, 09 Dec 2026 04:44:00 GMT",
-          "description": "Wat een gezellige avond had moeten zijn, kreeg voor Gerard Joling een vervelend staartje. De zanger deelt op sociale media wat er is gebeurd."
-        },
-        {
-          "title": "Gerard Joling stuit op nare verrassing na bezoek aan Vandaag Inside: 'Het lijken wel kogelgaten!'",
-          "source": "vandaaginside",
-          "url": "https://www.vandaaginside.nl/media/bners/artikelen/gerard-joling-stuit-op-nare-verrassing-na-bezoek-aan-vandaag-inside-het-lij",
-          "publishedDate": "Wed, 09 Dec 2026 04:23:00 GMT",
-          "description": "Gerard Joling schoof vorige week donderdag aan bij Vandaag Inside. Na afloop van de uitzending kwam Gerard bij zijn auto, waar hem een vervelende verrassing stond te wachten. Een van de autoruiten was ..."
-        },
-        {
-          "title": "Tooske Ragas vindt Gerard Joling erg fake: ‘Als je &#233;cht spijt hebt…’",
-          "source": "Mediacourant",
-          "url": "https://www.mediacourant.nl/2026/12/tooske-ragas-vindt-gerard-joling-erg-fake-als-je-echt-spijt-hebt/",
-          "publishedDate": "Wed, 09 Dec 2026 03:30:00 GMT",
-          "description": "Gerard Joling heeft spijt van de manier waarop hij in Vandaag Inside over Gordon en Sophie Hilbrand heeft gesproken, maar Tooske Ragas zet vraagtekens bij zijn publieke spijtbetuiging. &quot;Heeft hij Soph ..."
-        },
-        {
-          "title": "Gerard Joling heeft spijt na uitspraken in ‘Vandaag Inside’",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/gerard-joling-heeft-spijt-na-uitspraken-in-vandaag-inside/",
-          "publishedDate": "Wed, 09 Dec 2026 01:20:00 GMT",
-          "description": "Gerard Joling kijkt met &quot;een soort van spijt&quot; terug op een aantal uitspraken over Gordon en Sophie Hilbrand die hij deed in ‘Vandaag Inside’."
-        },
-        {
-          "title": "Gerard Joling zorgt voor onrust met foto van beschadigde ruit",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/gerard-joling-zorgt-voor-onrust-met-foto-van-beschadigde-ruit-90570972",
-          "publishedDate": "Tue, 08 Dec 2026 14:42:00 GMT",
-          "description": "Zanger Gerard Joling deelde een foto van een zwaar beschadigde ruit zonder uitleg, waarna fans speculeerden over kogelinslagen, ijs of een promotiestunt."
+          "title": "LIVE. Tzolis wringt schietkans de nek om, kan Arsenal nog terugknokken tegen Real?",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/champions-league/live-tzolis-wringt-schietkans-de-nek-om-kan-arsenal-nog-terugknokken-tegen-real~a269c56c/",
+          "publishedDate": "Wed, 09 Dec 2026 00:30:00 GMT",
+          "description": "Real Madrid doet het voorlopig uitstekend in de &lt;a href=&quot;https://www.hln.be/champions-league&quot; target=&quot;_blank&quot;&gt;Champions League. De ‘Koninklijke’ staat met 15 op 15 alleen aan de leiding van het klasse"
         }
       ]
     },
     {
-      "keyword": "volle zalen",
+      "keyword": "prinses märtha louise",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Cornald Maas over het Songfestival en de nieuwe reeks 'Volle Zalen'",
-          "source": "BNNVARA",
-          "url": "https://www.bnnvara.nl/pauw-de-wit/videos/20261207-pauwendewit-cornald-maas",
-          "publishedDate": "Sun, 06 Dec 2026 16:00:00 GMT",
-          "description": "Morgen begint het nieuwe seizoen van 'Volle Zalen'. Presentator Cornald Maas duikt in het leven van bekende Nederlandse theaterpersoonlijkheden en in de nieuwe reeks volgt hij Chantal Janzen, Jan Jaap ..."
-        },
-        {
-          "title": "Chantal Janzen kampt met lichamelijke klachten door drukke carri&#232;re",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/chantal-janzen-lichamelijke-klachten-drukke-carriere",
-          "publishedDate": "Wed, 09 Dec 2026 05:06:00 GMT",
-          "description": "Chantal Janzen merkt dat haar drukke leven zijn tol eist. De spanning en stress uiten zich soms pas maanden later in lichamelijke klachten, zoals migraine."
-        },
-        {
-          "title": "Dinsdag is 'Volle Zalen' terug op NPO 2",
-          "source": "TVvisie",
-          "url": "https://tvvisie.be/inhoud/nederland/dinsdag-is-volle-zalen-terug-op-npo-2_143809/",
-          "publishedDate": "Sun, 06 Dec 2026 16:00:00 GMT",
-          "description": "Reportageprogramma met Cornald Maas waarin bekende theater persoonlijkheden uit de wereld van cabaret, toneel en muziek op bijzondere wijze worden geportretteerd."
-        },
-        {
-          "title": "Dorpsverhalen, een verdwenen toren en straks volle zalen: Beek stort zich op groot theaterspektakel",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/berg-en-dal/dorpsverhalen-een-verdwenen-toren-en-straks-volle-zalen-beek-stort-zich-op-groot-theaterspektakel~a739fe0a/",
-          "publishedDate": "Wed, 02 Dec 2026 08:01:00 GMT",
-          "description": "Maar een handjevol mensen kent het verhaal van Het geluid van de toren. Al twee jaar lang bereidt de lokale harmonie KNA deze grote muzikale theaterproductie in stilte voor. Honderden mensen helpen me ..."
-        },
-        {
-          "title": "Volle zalen voor Sint en Piet, meer dan 100 kaartjes geschonken!",
-          "source": "houtensnieuws",
-          "url": "https://www.houtensnieuws.nl/lokaal/lokaal/1332467/volle-zalen-voor-sint-en-piet-meer-dan-100-kaartjes-geschonken-",
-          "publishedDate": "Tue, 01 Dec 2026 05:23:00 GMT",
-          "description": "Stichting De Rode Mantel kijkt terug op een zeer geslaagde theaterdag. Op zondag 29 november speelde de stichting tweemaal de Sinterklaasvoorstelling Sint &amp; Piet op het Marseplein in Theater Aan de.."
-        },
-        {
-          "title": "Theaterpubliek is minder voorspelbaar en veeleisender. Hoe trek je nu volle zalen?",
-          "source": "adformatie.nl",
-          "url": "https://www.adformatie.nl/marketing/merkstrategie/hoe-trek-je-nu-volle-zalen",
-          "publishedDate": "Fri, 18 Jul 2025 00:56:00 GMT",
-          "description": "Het nieuwe theaterseizoen barst traditiegetrouw los in september. Tot voor kort was het vaste prik: in mei bestelden duizenden abonnees hun kaarten voor het hele jaar. Zo lag een flink deel van de ..."
-        }
-      ]
-    },
-    {
-      "keyword": "witte kerst",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Droom jij van een witte kerst? Dit is de eerste verwachting voor 2026",
-          "source": "Girlscene on MSN",
-          "url": "https://www.msn.com/nl-nl/weer/meteorologie/droom-jij-van-een-witte-kerst-dit-is-de-eerste-verwachting-voor-2026/ar-AA2jcbYP",
-          "publishedDate": "Wed, 09 Dec 2026 03:51:00 GMT",
-          "description": "Kerstboom staat, lichtjes branden en de kerstplaylist draait al weken op repeat. Het enige wat nog ontbreekt aan het complete kerstplaatje: een dik pak sneeuw. Maar maken we dat dit jaar ook mee? Weer ..."
-        },
-        {
-          "title": "Krijgen we een witte kerst in 2026? Dit is de verwachting",
-          "source": "Rodi.nl",
-          "url": "https://www.rodi.nl/haarlem/nieuws/513596/krijgen-we-een-witte-kerst-in-2026-dit-is-de-verwachting",
-          "publishedDate": "Wed, 09 Dec 2026 02:59:00 GMT",
-          "description": "REGIO – Krijgen we dit jaar een witte kerst? Nu december steeds dichterbij komt, hopen veel Nederlanders op sneeuw tijdens de feestdagen. Een besneeuwd landschap, verlichte kerstbomen en een witte t.."
-        },
-        {
-          "title": "Kans op witte kerst klein: week voor kerst waarschijnlijk zacht",
-          "source": "Blik op nieuws",
-          "url": "https://www.blikopnieuws.nl/nieuws/311794/kans-op-witte-kerst-klein-week-voor-kerst-waarschijnlijk-zacht.html",
-          "publishedDate": "Wed, 09 Dec 2026 00:38:00 GMT",
-          "description": "De kans op een witte kerst is dit jaar ongeveer 7 procent, gelijk aan de statistische kans. De week voor kerst verloopt waarschijnlijk zacht, met overdag 5 tot 10 graden en ook 's nachts temperaturen ..."
-        },
-        {
-          "title": "Een witte kerst in 2026? Meteorologen zien voorlopig weinig reden voor hoop, maar sluiten sneeuw niet uit",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/in-het-nieuws/binnenland/2026/12/witte-kerst-2026-meteorologen-weinig-reden-hoop-sneeuw/",
-          "publishedDate": "Wed, 09 Dec 2026 00:21:00 GMT",
-          "description": "Een witte kerst lijkt voorlopig dus niet erg waarschijnlijk, maar uitgesloten is het zeker niet. Op 15 december komt Weeronline met een nieuwe verwachting. Dan weten we waarschijnlijk een stuk meer."
-        },
-        {
-          "title": "Witte kerst? Dit is de eerste verwachting",
-          "source": "Weeronline",
-          "url": "https://www.weeronline.nl/nieuws/9-12-2026-eerste-verwachting-kerst",
-          "publishedDate": "Tue, 08 Dec 2026 23:30:00 GMT",
-          "description": "Sinterklaas is terug in Spanje en veel tuinen hangen al vol kerstverlichting. Kunnen we al iets zeggen over de kans op een witte kerst? We vertellen het je in dit artikel. | Weeronline ..."
-        },
-        {
-          "title": "Na de koude novembermaand: krijgen we dit jaar een witte kerst?",
-          "source": "Vriendin",
-          "url": "https://www.vriendin.nl/nieuwtjes/krijgen-we-dit-jaar-een-witte-kerst/",
-          "publishedDate": "Mon, 30 Nov 2026 04:15:00 GMT",
-          "description": "Een dik pak sneeuw tijdens de kerstdagen: voor veel mensen hoort het bij het ultieme kerstplaatje. Krijgen we een witte kerst?"
-        },
-        {
-          "title": "Weeronline deelt al voorspelling over kans op een witte kerst: ‘Slecht nieuws’",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/in-het-nieuws/binnenland/2026/11/weeronline-al-voorspelling-over-kans-op-een-witte-kerst/",
-          "publishedDate": "Mon, 30 Nov 2026 02:03:00 GMT",
-          "description": "December begint naar verwachting met zacht en grijs weer. Rond pakjesavond wordt het volgens weerdienst Weeronline weer kouder, met mogelijk winterweer. Die kou hebben we de afgelopen dagen allemaal ..."
-        },
-        {
-          "title": "Krijgen we eindelijk een witte kerst in Brabant? Onze weerman vertelt het in Brabant",
-          "source": "Omroep Brabant",
-          "url": "https://www.omroepbrabant.nl/nieuws/6036728/krijgen-we-eindelijk-een-witte-kerst-in-brabant-onze-weerman-vertelt-het",
-          "publishedDate": "Mon, 30 Nov 2026 01:10:00 GMT",
-          "description": "De verwarming stond het afgelopen weekend bij veel mensen te loeien en op sommige plekken werden de schaatsen uit het vet gehaald. Zondag werden ook de eerste adventskaarsen weer aangestoken. En dan k ..."
-        },
-        {
-          "title": "Krijgen we een witte kerst? D&#237;t voorspellen de weerexperts",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/nieuws/voorspelling-witte-kerst-of-niet-2026~ca8bb12",
-          "publishedDate": "Sun, 29 Nov 2026 04:18:00 GMT",
-          "description": "Het is n&#233;t wat minder handig op de fiets, maar een dik pak sneeuw maakt de kerst wel helemaal compleet. Krijgen we die witte kerst ook? De eerste voorspelling is al bekend."
-        },
-        {
-          "title": "Witte kerst op komst? Zo groot is de kans op sneeuw tijdens de feestdagen",
-          "source": "MSN",
-          "url": "https://www.msn.com/nl-nl/weer/meteorologie/witte-kerst-op-komst-zo-groot-is-de-kans-op-sneeuw-tijdens-de-feestdagen/ar-AA1RWhQr",
-          "publishedDate": "Mon, 08 Dec 2025 04:30:00 GMT",
-          "description": "De grote vraag van dit jaar is natuurlijk: kunnen we met kerst de slee weer van zolder halen en sneeuwballen gooien in de straat? Of valt er geen sneeuwvlokje te bekennen, wat dan weer een meevaller ..."
-        }
-      ]
-    },
-    {
-      "keyword": "boer zoekt vrouw",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Hilde vond voor Boer zoekt vrouw-uitzendingen nieuwe liefde: 'Jij moest mij zien daten met een ander'",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5669665/hilde-vindt-na-afwijzing-boer-jan-boer-zoekt-vrouw-alsnog-de-liefde",
-          "publishedDate": "Wed, 09 Dec 2026 05:47:00 GMT",
-          "description": "Hilde hoopte in 'Boer zoekt vrouw' het hart van boer Jan te veroveren, maar hij viel als een blok voor Tessa. Inmiddels heeft Cupido ook bij Hilde raak geschoten. Op Instagram stelt ze haar nieuwe lie ..."
-        },
-        {
-          "title": "Joey blikt terug op Boer zoekt vrouw-avontuur: 'Het heeft me in ieder geval een stuk zelfreflectie gebracht'",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5669616/joey-blikt-terug-op-liefdesavontuur-boer-zoekt-vrouw-dat-stukje-had-ik",
-          "publishedDate": "Wed, 09 Dec 2026 01:10:00 GMT",
-          "description": "'Boer zoekt vrouw' heeft paardenhouder Joey (31) geen partner opgeleverd om het boerenleven mee te delen. Toch kijkt hij met een goed gevoel terug op zijn deelname. In gesprek met KRO-NCRV blikt de bo ..."
-        },
-        {
-          "title": "NPO wil meer programma's dagelijks uitzenden na experiment Boer zoekt Vrouw",
+          "title": "Echtgenoot Noorse prinses M&#228;rtha Louise opgenomen na spoedoperatie",
           "source": "NU.nl",
-          "url": "https://www.nu.nl/media/6418414/npo-wil-meer-programmas-dagelijks-uitzenden-na-experiment-boer-zoekt-vrouw.html",
-          "publishedDate": "Tue, 01 Dec 2026 10:21:00 GMT",
-          "description": "Drie weken lang iedere dag Boer zoekt Vrouw: het was een spannend experiment voor NPO en KRO-NCRV. Het programma was ruim twintig jaar vaste prik op zondagavond en er was vrees voor overkill. Maar de ..."
+          "url": "https://www.nu.nl/koningshuis/6419325/echtgenoot-noorse-prinses-martha-louise-opgenomen-na-spoedoperatie.html",
+          "publishedDate": "Wed, 09 Dec 2026 08:20:00 GMT",
+          "description": "Durek Verrett, de echtgenoot van de Noorse prinses M&#228;rtha Louise, ligt in het ziekenhuis. De Amerikaan moest onlangs met spoed worden geopereerd, vertelt hij in een video op Instagram."
         },
         {
-          "title": "Jan en Tessa uit Boer zoekt Vrouw nog steeds samen: ‘Soms denk ik dat mijn moeder dit van boven heeft gestuurd’",
+          "title": "Man van M&#228;rtha Louise met spoed geopereerd in ziekenhuis",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/koningshuis/man-van-martha-louise-met-spoed-geopereerd-in-ziekenhuis",
+          "publishedDate": "Wed, 09 Dec 2026 07:30:00 GMT",
+          "description": "De man van prinses M&#228;rtha Louise ligt nog in het ziekenhuis na een spoedoperatie van 4,5 uur. Hij kreeg een infectie en hoge koorts en is nog niet uit de gevarenzone."
+        },
+        {
+          "title": "Man van prinses M&#228;rtha Louise ondergaat spoedoperatie: ‘Nog niet uit de gevarenzone’",
+          "source": "royalty-online",
+          "url": "https://www.royalty-online.nl/monarchie/noorwegen/duek-verrett-spoedoperatie/",
+          "publishedDate": "Wed, 09 Dec 2026 07:09:00 GMT",
+          "description": "Durek Verrett, de echtgenoot van de Noorse prinses M&#228;rtha Louise, kampt opnieuw met ernstige gezondheidsproblemen. De 52-jarige Amerikaan werd met spoed opgenomen in het ziekenhuis en onderging een ur ..."
+        },
+        {
+          "title": "Echtgenoot van prinses M&#228;rtha Louise ondergaat spoedoperatie",
+          "source": "rtl",
+          "url": "https://www.rtl.nl/boulevard/artikel/5669688/man-van-martha-louise-met-spoed-geopereerd-ziekenhuis",
+          "publishedDate": "Wed, 09 Dec 2026 06:30:00 GMT",
+          "description": "Volgens Durek moest zijn vrouw hem twee weken geleden naar het ziekenhuis brengen. Na onderzoek bleek dat zijn dikke en dunne darm uit hun normale positie waren geraakt door verklevingen die waren ..."
+        },
+        {
+          "title": "Prinses M&#228;rtha Louise blikt terug op bewogen tijd met echtgenoot: 'Heel wat meegemaakt'",
+          "source": "RTL Boulevard (NL) on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/prinses-m%C3%A4rtha-louise-blikt-terug-op-bewogen-tijd-met-echtgenoot-heel-wat-meegemaakt/ar-AA2hG7E1",
+          "publishedDate": "Tue, 17 Nov 2026 22:08:29 GMT",
+          "description": "Prinses M&#228;rtha Louise (55) heeft woensdag op Instagram een liefdevolle boodschap gedeeld voor haar echtgenoot Durek Verrett (52), ter gelegenheid van zijn 52e verjaardag. De zus van de Noorse koning H ..."
+        },
+        {
+          "title": "Prinses M&#228;rtha Louise spreekt zich uit over racisme",
+          "source": "Nieuws",
+          "url": "https://nieuws.nl/koningshuis/prinses-martha-louise-spreekt-zich-uit-over-racisme",
+          "publishedDate": "Sun, 05 Oct 2025 03:00:00 GMT",
+          "description": "M&#228;rtha Louise heeft zich uitgesproken over racisme. De Noorse prinses schrijft in een bericht op Instagram onder meer dat haar relatie met de Amerikaan Duret Verrett haar hier meer inzicht in heeft ..."
+        },
+        {
+          "title": "Prinses M&#228;rtha Louise verlaagt vraagprijs woning",
+          "source": "telegraaf.nl",
+          "url": "https://www.telegraaf.nl/entertainment/royals/prinses-martha-louise-verlaagt-vraagprijs-woning/81589459.html",
+          "publishedDate": "Mon, 04 Aug 2025 03:46:00 GMT",
+          "description": "„Dit prachtige huis staat nu weer te koop. Het wacht alleen nog op een nieuw gezin dat er net zoveel van zal houden als wij hebben gedaan”, schrijft M&#228;rtha Louise, de 53-jarige dochter van koning ..."
+        },
+        {
+          "title": "Noorse Prinses M&#228;rtha Louise zet huis te koop voor 1,7 miljoen euro",
+          "source": "AD",
+          "url": "https://www.ad.nl/show/noorse-prinses-martha-louise-zet-huis-te-koop-voor-1-7-miljoen-euro~af9162f6/",
+          "publishedDate": "Sun, 11 May 2025 10:23:00 GMT",
+          "description": "De Noorse prinses M&#228;rtha Louise heeft haar huis in Lommedalen, in de buurt van Oslo, te koop gezet. De woning moet zo'n 20.000.000 Noorse kronen (1,7 miljoen euro) opleveren. „Ons huis in Lommedalen ..."
+        },
+        {
+          "title": "Noorse prinses M&#228;rtha Louise legt offici&#235;le functies neer",
+          "source": "De Stentor",
+          "url": "https://www.destentor.nl/show/noorse-prinses-martha-louise-legt-officiele-functies-neer~a108577c/",
+          "publishedDate": "Tue, 08 Nov 2022 16:00:00 GMT",
+          "description": "De Noorse prinses M&#228;rtha Louise heeft haar offici&#235;le functies voor het Noorse koningshuis neergelegd. Dat maakte het Noorse hof gisteren bekend. De prinses kwam tot die beslissing na overleg met haar ..."
+        }
+      ]
+    },
+    {
+      "keyword": "liverpool - porto",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "FC Porto bezorgt invaller Cody Gakpo met Liverpool flinke kater, Joey Veerman boekt late zege met Dortmund",
           "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/jan-en-tessa-uit-boer-zoekt-vrouw-nog-steeds-samen-soms-denk-ik-dat-mijn-moeder-dit-van-boven-heeft-gestuurd~ac3d75d6/",
-          "publishedDate": "Fri, 27 Nov 2026 04:44:00 GMT",
-          "description": "Boer Jan koos voor Tessa in het liefdesprogramma Boer zoekt Vrouw. Voor de zogeheten citytrip reisden de twee af naar Toscane, maar de echte liefde ontstond pas maanden later in de Ardennen. En wel in ..."
+          "url": "https://www.ad.nl/voetbal/fc-porto-bezorgt-invaller-cody-gakpo-met-liverpool-flinke-kater-joey-veerman-boekt-late-zege-met-dortmund~ac857276/",
+          "publishedDate": "Wed, 09 Dec 2026 15:31:00 GMT",
+          "description": "Liverpool heeft in de competitiefase van de Champions League een verrassende nederlaag geleden. De Engelsen kwamen op Anfield na een uur spelen op een 1-0-voorsprong tegen FC Porto, maar toch trok de ..."
         },
         {
-          "title": "Hilde deelt prachtig liefdesnieuws na Boer zoekt Vrouw: “Iedereen mag het weten..”",
-          "source": "LoveReality",
-          "url": "https://lovereality.nl/hilde-deelt-prachtig-liefdesnieuws-na-boer-zoekt-vrouw-iedereen-mag-het-weten/",
-          "publishedDate": "Wed, 09 Dec 2026 06:10:00 GMT",
-          "description": "Tijdens Boer zoekt Vrouw streed Hilde tevergeefs om het hart van Boer Jan, maar inmiddels is ze dan toch van de markt. Op Instagram maakt ze haar relatie met vriendje Cas wereldkundig. Hilde &lt;3 Cas Ze ..."
+          "title": "LIVE Champions League | Liverpool verrassend achter tegen FC Porto, Veerman met Dortmund naast Inter",
+          "source": "ED.nl",
+          "url": "https://www.ed.nl/voetbal/live-champions-league-stuntploegen-como-en-real-betis-nog-in-balans-hekkenluister-slovan-op-achterstand~ac857276/",
+          "publishedDate": "Wed, 09 Dec 2026 14:49:00 GMT",
+          "description": "Negen duels in de Champions League vanavond. Het verrassend presterende Como speelt om 18.45 uur uit tegen Real Betis, vanaf 21.00 uur staan onder meer de duels Liverpool-FC Porto en Borussia Dortmund ..."
         },
         {
-          "title": "Boer Maurice openhartig na ‘Boer zoekt vrouw’: ‘Emotie tonen is helemaal niet erg’",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/boer-maurice-openhartig-na-boer-zoekt-vrouw-emotie-tonen-is-helemaal-niet-erg/",
-          "publishedDate": "Tue, 08 Dec 2026 01:01:00 GMT",
-          "description": "Boer Maurice vond tijdens het vijftiende seizoen van ‘Boer zoekt vrouw’ niet de liefde waarop hij had gehoopt."
+          "title": "G&#246;z&#252;b&#252;y&#252;k scheidsrechter bij Liverpool tegen FC Porto",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/nieuws/sport/artikel/5669210/gozubuyuk-scheidsrechter-bij-liverpool-tegen-fc-porto",
+          "publishedDate": "Mon, 07 Dec 2026 00:59:00 GMT",
+          "description": "Scheidsrechter Serdar G&#246;z&#252;b&#252;y&#252;k heeft woensdag de leiding bij de ontmoeting tussen Liverpool en FC Porto in de Champions League. Danny Makkelie fluit op dat moment de wedstrijd tussen RC Lens en FK Bo ..."
         },
         {
-          "title": "Zo gaat het nu met ‘Boer zoekt vrouw’-boer Jan en zijn liefde Tessa",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/zo-gaat-het-nu-met-boer-zoekt-vrouw-boer-jan-en-zijn-liefde-tessa/",
-          "publishedDate": "Mon, 07 Dec 2026 01:54:00 GMT",
-          "description": "Boer Jan vond tijdens het vijftiende seizoen van ‘Boer zoekt vrouw’ de liefde bij logee Tessa. Nu kunnen ze samen vooruitkijken."
+          "title": "Porto wint zeer emotioneel duel van Liverpool, Dortmund pakt zege in extremis",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/porto-wint-zeer-emotioneel-duel-van-liverpool-dortmund-wint-in-extremis/ar-AA2jdG97",
+          "publishedDate": "Wed, 09 Dec 2026 14:24:00 GMT",
+          "description": "Een gigantische stunt van FC Porto: de Portugese kampioen, onder leiding van Francesco Farioli, heeft gewonnen van Liverpool. Op Anfield werd het verrassend 1-2. Borussia Dortmund heeft in eigen huis ..."
         },
         {
-          "title": "Urkse Grietje-Marij deed mee aan Boer zoekt Vrouw. ‘God heeft een andere weg voor mij’",
-          "source": "Nederlands Dagblad",
-          "url": "https://www.nd.nl/leven/leven/1341208/urkse-grietje-marij-deed-mee-aan-boer-zoekt-vrouw-god-heeft-een-andere-weg-voor-mij",
-          "publishedDate": "Thu, 03 Dec 2026 13:39:00 GMT",
-          "description": "Grietje-Marij Pasterkamp (33) uit Urk zocht de liefde bij boer Anne in Boer zoekt Vrouw, maar werd niet gekozen. Toch kijkt ze met veel positiviteit terug op haar deelname. ‘Ik dacht dat mijn geloof e ..."
+          "title": "Farioli verrast op Anfield, Ueda geeft Lille nog meer hoop in Champions League",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/farioli-verrast-op-anfield-ueda-geeft-lille-nog-meer-hoop-in-champions-league/ar-AA2jdQ4F",
+          "publishedDate": "Wed, 09 Dec 2026 14:14:10 GMT",
+          "description": "Liverpool is woensdagavond in eigen huis verrast door FC Porto in de Champions League. De ploeg van Francesco Farioli greep een minuut voor tijd de overwinning op Anfield (1-2). In Duitsland vierde he ..."
         },
         {
-          "title": "Keek je Boer zoekt Vrouw al voordat je aan dit avontuur begon?",
-          "source": "Winq.nl",
-          "url": "https://www.winq.nl/briefschrijver-richard-over-zijn-boer-zoekt-vrouw-avontuur-het-was-terreur-voor-mijn-zenuwstelsel/320762",
-          "publishedDate": "Wed, 02 Dec 2026 00:32:00 GMT",
-          "description": "Na twee nachten op de boerderij moest Richard alweer naar huis. Hoe heeft hij de logeerweek ervaren en heeft hij nog contact met Joey?"
+          "title": "Op welke zender kijk je Liverpool – FC Porto live?",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/op-welke-zender-kijk-je-liverpool-fc-porto-live/",
+          "publishedDate": "Wed, 09 Dec 2026 01:28:00 GMT",
+          "description": "Een heerlijke voetbalavond op woensdag. In de Champions League gaat de focus onder meer op Liverpool tegen FC Porto. Waar kijk je dit duel live? SN TV ..."
         },
         {
-          "title": "Liefde of een gebroken hart? Zo eindigt ‘Boer zoekt vrouw’ 2026",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/media/boer-zoekt-vrouw-reunie-2026~a0abd93",
-          "publishedDate": "Fri, 27 Nov 2026 14:30:00 GMT",
-          "description": "Verkeerde opmerkingen, tranen, een stiekeme zoenpartij, een hoop lol en hier en daar een gebroken hart: dit seizoen van Boer zoekt vrouw had het allemaal. Maar bij wie sloeg de vonk &#233;cht over? En waar ..."
+          "title": "Mbapp&#233; breekt record van Messi, Porto wint voor het eerst op Engelse bodem",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/mbappe-breekt-record-van-messi-porto-wint-voor-het-eerst-op-engelse-bodem",
+          "publishedDate": "Tue, 08 Dec 2026 22:30:00 GMT",
+          "description": "Woensdagavond stond de Champions League-liefhebber - buiten het duel van PSV om - nog acht wedstrijden te wachten. De clash tussen Arsenal en Real Madrid springt direct in het oog. Het Borussia Dortmu ..."
+        },
+        {
+          "title": "Liverpool vs Porto: Voorspelling, Tips en Odds | Champions League",
+          "source": "Eurosport",
+          "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/liverpool-vs-porto-voorspelling-tips-en-odds-champions-league-09-12-26/",
+          "publishedDate": "Tue, 08 Dec 2026 15:59:00 GMT",
+          "description": "Porto voert de Liga Portugal aan, maar stond voor speelronde zes pas 22e in de Champions League na drie nederlagen in vijf duels, terwijl Liverpool vijfde stond. Liverpool verloor zaterdag met 0-3 bij ..."
+        },
+        {
+          "title": "Update over Liverpool-Nederlanders voor clash met Farioli",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/update-over-liverpool-nederlanders-voor-clash-met-farioli/",
+          "publishedDate": "Tue, 08 Dec 2026 10:10:00 GMT",
+          "description": "Andoni Iraola heeft dinsdag tijdens de persconferentie een update gegeven over de fysieke gesteldheid van Cody Gakpo en Ryan Gravenberch. Voor Gakpo is er ..."
+        },
+        {
+          "title": "Liverpool - Porto: wedtips, mogelijke opstellingen en waar te kijken",
+          "source": "news.bet365",
+          "url": "https://news.bet365.nl/nl-nl/article/liverpool-porto-wedtips-mogelijke-opstellingen-en-waar-te-kijken/2026120803301349412",
+          "publishedDate": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "description": "Liverpool kan woensdag tegen Porto een grote stap zetten richting rechtstreekse kwalificatie voor de knock-outs van de UEFA Champions League. Hier vind je alles wat je moet weten over de wedstrijd in ..."
+        }
+      ]
+    },
+    {
+      "keyword": "luchtweginfectie",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/gezondheid/6419336/golf-van-luchtweginfecties-in-nederland-vooral-griep-en-corona-heersen.html",
+          "publishedDate": "Wed, 09 Dec 2026 09:30:00 GMT",
+          "description": "Steeds meer mensen in Nederland kampen met een luchtweginfectie. Het gaat vooral om infecties met het griep- en coronavirus, meldt het Rijksinstituut voor Volksgezondheid en Milieu. Ook het aantal men ..."
+        },
+        {
+          "title": "Meer Nederlanders ziek door griep, corona en andere luchtwegvirussen",
+          "source": "actueel365.nl",
+          "url": "https://actueel365.nl/griep-corona-golf-luchtweginfecties",
+          "publishedDate": "Wed, 09 Dec 2026 20:12:00 GMT",
+          "description": "Griep en corona gaan momenteel veel rond in Nederland. Het aantal mensen met luchtwegklachten en huisartsbezoeken neemt toe, blijkt uit cijfers van het ..."
+        },
+        {
+          "title": "Golf van griep en corona",
+          "source": "Westlanders.nu",
+          "url": "https://westlanders.nu/zorg/golf-van-griep-en-corona/",
+          "publishedDate": "Wed, 09 Dec 2026 09:10:00 GMT",
+          "description": "Westlanden 09.12.2026 - Het aantal mensen met een luchtweginfectie neemt in Nederland snel toe. Het RIVM spreekt inmiddels van een golf van ..."
+        },
+        {
+          "title": "Griep en corona verspreiden zich: aantal zieken neemt snel toe",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griep-en-corona-verspreiden-zich-aantal-zieken-neemt-snel-toe",
+          "publishedDate": "Wed, 09 Dec 2026 08:46:00 GMT",
+          "description": "De griep en het coronavirus zorgen voor een flinke toename van het aantal zieken in Nederland. Steeds meer mensen kampen met een infectie aan de luchtwegen."
+        },
+        {
+          "title": "Meer mensen met luchtweginfectie op de IC",
+          "source": "Skipr",
+          "url": "https://www.skipr.nl/nieuws/meer-mensen-met-luchtweginfectie-op-de-ic/",
+          "publishedDate": "Wed, 09 Dec 2026 08:45:00 GMT",
+          "description": "Steeds meer mensen in Nederland kampen met een infectie aan de luchtwegen. Vooral griep en het coronavirus gaan rond, constateert het RIVM."
+        },
+        {
+          "title": "Grenswaarden aangegeven voor monitoring acute luchtweginfecties",
+          "source": "ZorgKrant.nl",
+          "url": "https://zorgkrant.nl/anders/21729-grenswaarden-aangegeven-voor-monitoring-acute-luchtweginfecties",
+          "publishedDate": "Tue, 01 Dec 2026 00:01:00 GMT",
+          "description": "Door te tellen hoeveel mensen met een acute luchtweginfectie, zoals griep of corona, bij de huisarts komen, houden we zicht op de verspreiding van deze infectieziekten ..."
+        },
+        {
+          "title": "Corona is weer terug, net nu de laatste vaccinaties worden gegeven",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/gezond/corona-is-weer-terug-net-nu-de-laatste-vaccinaties-worden-gegeven~acc5d2ad/",
+          "publishedDate": "Thu, 19 Nov 2026 04:22:00 GMT",
+          "description": "Het coronavirus is weer echt terug van weggeweest. Van alle virussen waar in laboratoria op wordt getest, is het coronavirus momenteel het meest voorkomende. Al een week of tien is er een stijgende li ..."
+        },
+        {
+          "title": "Paus “enkele dagen” in ziekenhuis met luchtweginfectie",
+          "source": "Gazet van Antwerpen",
+          "url": "https://www.gva.be/buitenland/paus-enkele-dagen-in-ziekenhuis-met-luchtweginfectie/35726387.html",
+          "publishedDate": "Sat, 03 Jan 2026 16:00:00 GMT",
+          "description": "Paus Franciscus (86), die woensdag in Rome in het ziekenhuis werd opgenomen, heeft een luchtweginfectie en zal “enkele dagen” in het ziekenhuis blijven, zo heeft de persdienst van de Heilige Stoel ..."
+        },
+        {
+          "title": "Zo gaat het nu met koningin Camilla na haar luchtweginfectie en het missen van evenementen",
+          "source": "ELLE",
+          "url": "https://www.elle.com/nl/lifestyle/lifestyle-nieuws/a63038895/koningin-camilla-gezondheidsupdate-luchtweginfectie/",
+          "publishedDate": "Thu, 28 Nov 2024 00:58:00 GMT",
+          "description": "Nadat koning Charles en Camilla terugkwamen van hun koninklijke tour door Australi&#235; en Samoa, kreeg de koningin last van een luchtweginfectie. Na rust op dokters advies, verscheen ze langzaam weer bij ..."
+        },
+        {
+          "title": "Koningin Camilla heeft luchtweginfectie en legt werk even neer",
+          "source": "telegraaf.nl",
+          "url": "https://www.telegraaf.nl/entertainment/royals/koningin-camilla-heeft-luchtweginfectie-en-legt-werk-even-neer/64361126.html",
+          "publishedDate": "Tue, 05 Nov 2024 07:14:00 GMT",
+          "description": "„Hare Majesteit de Koningin is momenteel onwel door een luchtweginfectie, waarvoor haar artsen een korte periode van rust hebben geadviseerd”, laat een woordvoerder van het paleis weten. „Tot haar ..."
+        }
+      ]
+    },
+    {
+      "keyword": "gianpiero lambiase",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Max Verstappen flikt het weer: zege in Abu Dhabi na geweldige passeeracties en sprookjeseinde met Lambiase",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/formule-1/max-verstappen-flikt-het-weer-zege-in-abu-dhabi-na-geweldige-passeeracties-en-sprookjeseinde-met-lambiase~abe44c40/",
+          "publishedDate": "Sun, 06 Dec 2026 11:47:00 GMT",
+          "description": "Ma-gi-straal. Een ander woord is er niet voor de manier waarop Max Verstappen zondag de allerlaatste race van het jaar in Abu Dhabi op zijn naam schreef. De Nederlander won op een manier waarop nieman ..."
+        },
+        {
+          "title": "Gianpiero Lambiase blikt terug op elf jaar met Max Verstappen: &quot;Hoogte- en dieptepunten&quot;",
+          "source": "RaceXpress",
+          "url": "https://www.racexpress.nl/formule-1/gianpiero-lambiase-blikt-terug-op-elf-jaar-met-max-verstappen-hoogte-en-dieptepunten/n/158643",
+          "publishedDate": "Wed, 09 Dec 2026 12:01:00 GMT",
+          "description": "Gianpiero Lambiase heeft teruggeblikt op zijn laatste race als race-engineer van Max Verstappen bij Red Bull Racing. De Grand Prix van Abu Dhabi vormde ..."
+        },
+        {
+          "title": "Steiner ziet zeldzaam Verstappen-fenomeen: “Dit hou je normaal nooit zo lang vol”",
+          "source": "F1 Maximaal",
+          "url": "https://www.f1maximaal.nl/formule-1/steiner-ziet-iets-ongekends-bij-verstappen-dan-moet-je-van-goeden-huize-komen",
+          "publishedDate": "Wed, 09 Dec 2026 11:20:00 GMT",
+          "description": "Guenther Steiner vindt de langdurige samenwerking tussen Max Verstappen en Gianpiero Lambiase een van de duidelijkste bewijzen van de kwaliteit van de vertrekkende race-engineer. Lambiase werkte sinds ..."
+        },
+        {
+          "title": "Verstappen en Lambiase cruciaal voor Red Bull: &quot;Gaan hem enorm missen&quot;",
+          "source": "RacingNews365 on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/verstappen-en-lambiase-cruciaal-voor-red-bull-gaan-hem-enorm-missen/ar-AA2jbFYP",
+          "publishedDate": "Wed, 09 Dec 2026 05:00:00 GMT",
+          "description": "Red Bull-teambaas Laurent Mekies staat na de Grand Prix van Abu Dhabi uitgebreid stil bij het einde van de samenwerking tussen Max Verstappen en race-engineer Gianpiero Lambiase. Hij stelt dat de twee ..."
+        },
+        {
+          "title": "Waarom Gianpiero Lambiase voor laatste F1-race samen zijn excuses aanbood aan Max Verstappen",
+          "source": "Motorsport.com on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/motorsport/waarom-gianpiero-lambiase-voor-laatste-f1-race-samen-zijn-excuses-aanbood-aan-max-verstappen/ar-AA2j6rSO",
+          "publishedDate": "Tue, 08 Dec 2026 02:51:07 GMT",
+          "description": "De vertrekkend race-engineer wist dat de balans bij Red Bull niet naar wens was, maar is onder de indruk dat Verstappen desondanks de overwinning uit het vuur wist te slepen in Abu Dhabi."
+        },
+        {
+          "title": "Vertrek Gianpiero Lambiase gooit plannen Williams om: Alex Albon wacht op nieuwe race-engineer",
+          "source": "RaceXpress",
+          "url": "https://www.racexpress.nl/formule-1/vertrek-gianpiero-lambiase-gooit-plannen-williams-om-alex-albon-wacht-op-nieuwe-race-engineer/n/158564",
+          "publishedDate": "Mon, 07 Dec 2026 13:02:00 GMT",
+          "description": "Williams-coureur Alex Albon krijgt niet Tom Hart als nieuwe race-engineer, omdat Hart bij Red Bull Racing blijft. Daar neemt hij de rol over van ..."
+        },
+        {
+          "title": "McLaren verduidelijkt de toekomstige rol van Gianpiero Lambiase en veroordeelt &quot;nepnieuws&quot;.",
+          "source": "autohebdo",
+          "url": "https://www.autohebdo.nl/nieuws/f1/McLaren-verduidelijkt-de-toekomstige-rol-van-Gianpiero-Lambiase-en-hekelt-nepnieuws..html",
+          "publishedDate": "Sun, 06 Dec 2026 02:02:00 GMT",
+          "description": "In april kondigde McLaren de contractering van Gianpiero Lambiase aan &quot;uiterlijk in 2028&quot;, na de diverse contracten die momenteel bij Red Bull lopen."
+        },
+        {
+          "title": "Verstappen zonder Lambiase zet discussie over wereldtitels op scherp",
+          "source": "GPblog",
+          "url": "https://www.gpblog.com/nl/nieuws/verstappen-zonder-lambiase-zet-discussie-over-wereldtitels-op-scherp",
+          "publishedDate": "Sat, 05 Dec 2026 04:00:00 GMT",
+          "description": "Max Verstappen moet vanaf volgend seizoen verder zonder Gianpiero Lambiase als zijn vaste race-engineer. In de F1 VANDAAG-podcast van GPblog benadrukken Tim Kraaij en Gandor Bronkhorst hoe belangrijk."
+        },
+        {
+          "title": "Verstappen dwingt Brown terug te komen op oordeel over Red Bull",
+          "source": "GPblog",
+          "url": "https://www.gpblog.com/nl/nieuws/verstappen-dwingt-brown-terug-te-komen-op-oordeel-over-red-bull",
+          "publishedDate": "Sat, 05 Dec 2026 01:03:00 GMT",
+          "description": "Zak Brown had Red Bull Racing aan het begin van het F1-seizoen afgeschreven, maar komt daar nu op terug. De McLaren-CEO ziet zijn team in Abu Dhabi tegenover Max Verstappen staan in de strijd om de de ..."
+        },
+        {
+          "title": "McLaren en Red Bull in gesprek over Lambiase: &quot;We hebben een plan&quot;",
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/nl/f1-nieuws/1093785/mclaren-en-red-bull-in-gesprek-over-lambiase-we-hebben-een-plan/",
+          "publishedDate": "Fri, 04 Dec 2026 09:58:00 GMT",
+          "description": "McLaren -CEO Zak Brown heeft tegenover Sky Sports onthuld dat zijn team in gesprek is met Red Bull Racing om Gianpiero Lambiase al in 2027 naar Woking te halen. In aanloop naar de seizoensfinale in ..."
         }
       ]
     },
     {
       "keyword": "sophie hilbrand",
-      "trafficLabel": "5K+",
+      "trafficLabel": "10K+",
       "articles": [
         {
           "title": "Gerard Joling betreurt uitspraak over uiterlijk Sophie Hilbrand",
@@ -363,6 +500,13 @@
           "url": "https://www.rtl.nl/boulevard/artikel/5669611/gerard-joling-betreurt-uitspraak-over-uiterlijk-sophie-hilbrand-doe-het",
           "publishedDate": "Wed, 09 Dec 2026 01:43:00 GMT",
           "description": "Gerard Joling (66) is niet trots op de manier waarop hij zich onlangs in 'Vandaag Inside' uitliet over Sophie Hilbrand (51). De zanger erkent tegenover 'Shownieuws' dat hij zich te veel heeft laten me ..."
+        },
+        {
+          "title": "Presentator Sophie Hilbrand: ‘Ik hoop dat ik een plek kan cre&#235;ren waar mensen wat meer begrip voor elkaar krijgen’",
+          "source": "Volkskrant",
+          "url": "https://www.volkskrant.nl/volkskrant-magazine/presentator-sophie-hilbrand-ik-hoop-dat-ik-een-plek-kan-creeren-waar-mensen-wat-meer-begrip-voor-elkaar-krijgen~bff8fc4c/",
+          "publishedDate": "Thu, 05 Sep 2024 09:00:00 GMT",
+          "description": "Sophie Hilbrand (48), in spijkerbroek en -jack, wit T-shirt, zit onder een bewolkte hemel op een terras in Amsterdam-Noord, op fietsafstand van haar woning. Het is de derde week van augustus, een paar ..."
         },
         {
           "title": "Gerard Joling heeft spijt van opmerking over uiterlijk Sophie Hilbrand: ‘Soms laat ik mij gaan’",
@@ -391,13 +535,6 @@
           "url": "https://www.shownieuws.nl/tv/spraakmakend/artikelen/gerard-joling-excuses-gordon-sophie-hilbrand",
           "publishedDate": "Wed, 09 Dec 2026 02:12:00 GMT",
           "description": "Gerard Joling bood excuses aan voor zijn uitspraken over Gordon en Sophie Hilbrand. Aan de Shownieuws-tafel wordt die stap gewaardeerd."
-        },
-        {
-          "title": "Gerard Joling heeft spijt na uitspraken in ‘Vandaag Inside’",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/gerard-joling-heeft-spijt-na-uitspraken-in-vandaag-inside/",
-          "publishedDate": "Wed, 09 Dec 2026 01:20:00 GMT",
-          "description": "Gerard Joling kijkt met &quot;een soort van spijt&quot; terug op een aantal uitspraken over Gordon en Sophie Hilbrand die hij deed in ‘Vandaag Inside’."
         },
         {
           "title": "Gerard Joling heeft spijt van uitspraken bij Vandaag Inside: 'Had ik niet moeten doen!'",
@@ -430,264 +567,78 @@
       ]
     },
     {
-      "keyword": "verdriet",
+      "keyword": "arend jan boekestijn",
       "trafficLabel": "5K+",
       "articles": [
         {
-          "title": "Veel boosheid en verdriet bij nabestaanden beveiliger Berry na geweld Overasselt",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5669648/overasselt-beveiliger-berry-gedood",
-          "publishedDate": "Wed, 09 Dec 2026 04:15:00 GMT",
-          "description": "De nabestaanden van de 51-jarige beveiliger Berry, die op 1 september werd doodgeschoten in Overasselt, kwamen vandaag oog in oog met de verdachten van het extreme geweld. Bij hen heerst veel boosheid ..."
+          "title": "Oud-Kamerlid Arend Jan Boekestijn getroffen door herseninfarct",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/media/6419350/oud-kamerlid-arend-jan-boekestijn-getroffen-door-herseninfarct.html",
+          "publishedDate": "Wed, 09 Dec 2026 11:17:00 GMT",
+          "description": "Oud-Tweede Kamerlid en geopolitiek duider Arend Jan Boekestijn heeft een herseninfarct gehad. Hij is voorlopig niet te horen in zijn podcasts."
         },
         {
-          "title": "Verdriet bij FC Utrecht na overlijden van 7-jarige supporter: ‘Rust zacht, lieve Jimi’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/verdriet-bij-fc-utrecht-na-overlijden-van-7-jarige-supporter-rust-zacht-lieve-jimi~a0f94b05c/",
-          "publishedDate": "Thu, 19 Nov 2026 13:22:00 GMT",
-          "description": "FC Utrecht heeft met verdriet gereageerd op het overlijden van Jimi Groeneveld. De club laat weten diep geraakt te zijn door het nieuws. De 7-jarige Jimi was afgelopen seizoen aanvoerder tijdens de FC ..."
+          "title": "Arend Jan Boekestijn getroffen door herseninfarct",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/show/arend-jan-boekestijn-getroffen-door-herseninfarct~ae3dc3dc/",
+          "publishedDate": "Wed, 09 Dec 2026 13:52:00 GMT",
+          "description": "Columnist, podcastmaker en oud-Kamerlid Arend Jan Boekestijn is maandag getroffen door een herseninfarct. Dat heeft Boekestijn gemeld in een bericht op X."
         },
         {
-          "title": "S10 heeft leven lang ‘verdriet, angst en woede’ na verlies tweelingbroer Emiel: ‘Er zijn veel tranen’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/s10-heeft-leven-lang-verdriet-angst-en-woede-na-verlies-tweelingbroer-emiel-er-zijn-veel-tranen~ac35863e/",
-          "publishedDate": "Thu, 16 Apr 2026 08:34:00 GMT",
-          "description": "Het voelt nog altijd ‘heel dubbel’ voor S10 om op het podium te staan sinds het overlijden van haar tweelingbroer Emiel. Op Instagram staat de zangeres uitgebreid stil bij het verlies en het vrijkomen ..."
-        },
-        {
-          "title": "Het mooiste geschilderde verdriet: de tranen van een vrouw op de Kruisafneming",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2022/05/18/het-mooiste-geschilderde-verdriet-de-tranen-van-een-vrouw-op-de-kruisafneming-a4124746",
-          "publishedDate": "Wed, 18 May 2022 03:26:00 GMT",
-          "description": "Weemoed, spijt, droefheid en niet te stelpen verdriet: zo lang het zich ophoudt in de kunst, vinden we het mooi. Op veilige afstand van het echte leven mogen de tranen stromen. I’m too sad to tell you ..."
-        },
-        {
-          "title": "Rouwen &amp; Vieren: D&#233; plek waar verdriet en liefde ruimte krijgen",
-          "source": "zenderstreeknieuws",
-          "url": "https://www.zenderstreeknieuws.nl/nieuws/nieuws/487535/rouwen-vieren-de-plek-waar-verdriet-en-liefde-ruimte-krijgen",
-          "publishedDate": "Tue, 08 Dec 2026 16:01:00 GMT",
-          "description": "IJsselstein – “Rouw is de erfenis van liefde.” Met die woorden raakt uitvaartondernemer Hendrik-Jan van Oostrum de kern van Rouwen &amp; Vieren. Vanaf zaterdag staat op het terras van Loft88 aan de Mole.."
-        },
-        {
-          "title": "Achter de oranje gloed van Museum Nijkerk schuilt een verhaal van onbeschrijflijk verdriet: ‘Geweld tegen vrouwen is dichterbij dan je denkt’",
-          "source": "nijkerkerveen.org",
-          "url": "https://www.nijkerkerveen.org/achter-de-oranje-gloed-van-museum-nijkerk-schuilt-een-verhaal-van-onbeschrijflijk-verdriet-geweld-tegen-vrouwen-is-dichterbij-dan-je-denkt/",
-          "publishedDate": "Wed, 25 Nov 2026 09:29:00 GMT",
-          "description": "Museum Nijkerk kleurt sinds woensdagavond 25 november oranje. De verlichting straalt over de gevel en zelfs de lantaarn is in het oranje gehuld. Een mooi en hoopvol gezicht, maar achter die warme gloe ..."
-        },
-        {
-          "title": "‘Door verlies en verdriet gebroken gezinnen’",
-          "source": "Antilliaans Dagblad",
-          "url": "https://antilliaansdagblad.com/artikel/curacao/20260706/door-verlies-en-verdriet-gebroken-gezinnen",
-          "publishedDate": "Mon, 06 Jul 2026 16:00:00 GMT",
-          "description": "Aan de schietpartij is een korte woordenwisseling en vechtpartij tussen de verdachte en het slachtoffer voorafgegaan. De verdachte heeft het slachtoffer vervolgens met &#233;&#233;n schot, gericht op het ..."
-        },
-        {
-          "title": "Hoe kan ik met mijn verdriet leven?",
-          "source": "jw",
-          "url": "https://www.jw.org/nl/bibliotheek/brochures/wanneer-iemand-sterft/met-verdriet-leven/",
-          "publishedDate": "Sat, 11 Jan 2020 16:12:00 GMT",
-          "description": "„IK VOELDE me feitelijk verplicht mijn gevoelens in te houden”, legt Mike uit als hij zich de dood van zijn vader weer voor de geest roept. Voor Mike was het onderdrukken van zijn verdriet iets wat ..."
-        },
-        {
-          "title": "Recensie: Team Mortis: blind verdriet RECENSIE",
-          "source": "chicklit",
-          "url": "https://www.chicklit.nl/boekrecensies/167738/recensie-team-mortis-blind-verdriet",
-          "publishedDate": "Tue, 04 Jun 2019 17:00:00 GMT",
-          "description": "In dit Team Mortis-avontuur gaan de vier jongeren Erika, Andreas, Nielsen en Felix op zoek naar de dader achter de ‘puzzelmoorden’. De slachtoffers kregen telkens vijf puzzelstukken te zien die hun ..."
-        },
-        {
-          "title": "Recensie: Vergeten verdriet - Eline Trenson",
-          "source": "chicklit",
-          "url": "https://www.chicklit.nl/boekrecensies/164687/recensie-vergeten-verdriet",
-          "publishedDate": "Tue, 06 Feb 2018 16:00:00 GMT",
-          "description": "‘Vita’, het Latijnse woord voor leven en de naam van de overleden dochter van Johannes. In Vergeten verdriet pent Johannes jaren na de dood van zijn dochter zijn herinneringen aan haar neer ter ..."
-        }
-      ]
-    },
-    {
-      "keyword": "kenia",
-      "trafficLabel": "5K+",
-      "articles": [
-        {
-          "title": "Goudkoorts breekt uit in Kenia, zelfs peuters werken in illegale mijn",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2627587-goudkoorts-breekt-uit-in-kenia-zelfs-peuters-werken-in-illegale-mijn",
-          "publishedDate": "Thu, 20 Aug 2026 05:43:00 GMT",
-          "description": "Een bij toeval ontdekte goudader in het westen van Kenia heeft meer dan 10.000 mensen, onder wie veel jonge kinderen, op de been gebracht. Het dorpje Cheporor wordt dusdanig overspoeld door ..."
-        },
-        {
-          "title": "Dodental noodweer in Kenia opgelopen tot 181, honderdduizenden Kenianen ontheemd",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2024/05/02/dodental-noodweer-in-kenia-opgelopen-tot-181-honderdduizenden-kenianen-ontheemd-a4197713",
-          "publishedDate": "Thu, 02 May 2024 00:30:00 GMT",
-          "description": "Klimaatcrisis De hevige regenval en overstromingen hebben grote delen van de Keniaanse infrastructuur weggespoeld, waaronder woningen, wegen en bruggen. Bij de overstromingen en aardverschuivingen in ..."
-        },
-        {
-          "title": "&quot;Niet iedere ondernemer heeft behoefte aan een volledig nieuwe kwekerij&quot;",
-          "source": "GroentenNieuws",
-          "url": "https://www.groentennieuws.nl/article/9900642/niet-iedere-ondernemer-heeft-behoefte-aan-een-volledig-nieuwe-kwekerij/",
-          "publishedDate": "Wed, 09 Dec 2026 03:14:00 GMT",
-          "description": "Growpact Global is voortgekomen uit de praktijkervaring van Growpact Kitale in Kenia. Sinds de start in 2017 heeft Growpact Kitale ervaring opgedaan met het opzetten en exploiteren van ..."
-        },
-        {
-          "title": "Weer Kenia",
-          "source": "meteovista",
-          "url": "https://www.meteovista.be/Afrika/Kenia/30",
-          "publishedDate": "Mon, 07 Dec 2026 08:20:00 GMT",
-          "description": "Kenia ligt in Oost-Afrika aan de Indische Oceaan. Er heerst een tropisch klimaat. Aan de kust is het erg vochtig, vooral in januari en februari. De lange regenperiode duurt van maart tot begin juni, ..."
-        },
-        {
-          "title": "Kenia start na jaren vertraging met commerci&#235;le olieproductie en mikt op 50.000 vaten per dag",
-          "source": "Business AM (Nederlands) on MSN",
-          "url": "https://www.msn.com/nl-nl/geldzaken/economie/kenia-start-na-jaren-vertraging-met-commerci%C3%ABle-olieproductie-en-mikt-op-50-000-vaten-per-dag/ar-AA2iKHdX",
-          "publishedDate": "Wed, 02 Dec 2026 23:03:00 GMT",
-          "description": "Key takeaways Na bijna anderhalf decennium van verwachtingen maakt Kenia officieel de overstap naar een commerci&#235;le olieproducerende natie. De activiteiten zullen van start gaan in het Lokichar-bekken ..."
-        },
-        {
-          "title": "Ajax stuurt ondanks felle kritiek delegatie naar Kenia voor lucratief oefenduel",
-          "source": "VoetbalPrimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2165667/ajax-delegatie-maakt-ondanks-kritiek-reis-naar-kenia.html",
-          "publishedDate": "Wed, 02 Dec 2026 12:24:00 GMT",
-          "description": "Een delegatie van Ajax is woensdag in Kenia verwelkomd door sportsecretaris Salim Mvurya, zo heeft hij laten weten op Facebook. Ajax speelt begin januari een lucratief oefenduel in het nieuwe ..."
-        },
-        {
-          "title": "Kenia begint na bijna vijftien jaar met olieproductie in de Great Rift",
-          "source": "MarketScreener",
-          "url": "https://nl.marketscreener.com/beursnieuws/kenia-begint-na-bijna-vijftien-jaar-met-olieproductie-in-de-great-rift-ce7851dcd980f120",
-          "publishedDate": "Tue, 01 Dec 2026 19:56:00 GMT",
-          "description": "Kenia zal woensdag beginnen met het oppompen van ruwe olie, een stap die de export kan diversifi&#235;ren en de inkomsten in harde valuta kan verhogen, bijna vijftien jaar nadat in het Oost-Afrikaanse land ..."
-        },
-        {
-          "title": "Een idee dat vleugels kreeg in Kenia",
-          "source": "rvo",
-          "url": "https://www.rvo.nl/onderwerpen/overzicht-combitracks/een-idee-dat-vleugels-kreeg-kenia",
-          "publishedDate": "Mon, 15 Dec 2025 03:01:00 GMT",
-          "description": "Hoe zorg je ervoor dat hulpgoederen snel en effici&#235;nt op de juiste plek terechtkomen? Op die vraag zocht Wings For Aid een antwoord. Mede dankzij de combitrack LSH (life science &amp; health) Kenia kan ..."
-        },
-        {
-          "title": "Senaatsvoorzitter Kenia bezoekt Staten-Generaal",
-          "source": "Eerste",
-          "url": "https://www.eerstekamer.nl/nieuws/20250123/senaatsvoorzitter_kenia_bezoekt",
-          "publishedDate": "Wed, 22 Jan 2025 16:00:00 GMT",
-          "description": "De Voorzitters van de Eerste en Tweede Kamer ontvingen donderdag 23 januari de voorzitter van de senaat van Kenia, Amason Kingi. Eerste Kamervoorzitter Jan Anthonie Bruijn en Tweede Kamervoorzitter ..."
-        },
-        {
-          "title": "Staatsbezoek Kenia",
-          "source": "koninklijkhuis",
-          "url": "https://www.koninklijkhuis.nl/actueel/nieuws/2025/01/07/staatsbezoek-kenia",
-          "publishedDate": "Tue, 07 Jan 2025 07:05:00 GMT",
-          "description": "Zijne Majesteit de Koning en Hare Majesteit Koningin M&#225;xima brengen op uitnodiging van president William Ruto een staatsbezoek aan Kenia. Het bezoek vindt plaats van dinsdag 18 tot en met donderdag 20 ..."
-        }
-      ]
-    },
-    {
-      "keyword": "femke broeders bol",
-      "trafficLabel": "5K+",
-      "articles": [
-        {
-          "title": "Even gluren: zo ziet de man van Femke Broeders-Bol eruit",
-          "source": "FEM FEM (NL) on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/even-gluren-zo-ziet-de-man-van-femke-broeders-bol-eruit/ar-AA28LyZA",
-          "publishedDate": "Wed, 09 Dec 2026 05:02:37 GMT",
-          "description": "We kennen Femke Bol natuurlijk allemaal als groot talent op de atletiekbaan. Ze is een van onze geheime wapens als het ..."
-        },
-        {
-          "title": "Femke Broeders-Bol krijgt opvallende aankondiging vanuit de VS: 'Ze is terug'",
-          "source": "Mee Met Oranje",
-          "url": "https://www.meemetoranje.nl/atletiek/nieuws/femke-broeders-bol-rentree-800-meter-indoor-boston-2027/",
-          "publishedDate": "Wed, 09 Dec 2026 00:56:00 GMT",
-          "description": "De eerste wedstrijd van Femke Broeders-Bol in 2027 is bekend. De Nederlandse topatlete keert terug naar een plek waar ze eerder atletiekgeschiedenis schreef."
-        },
-        {
-          "title": "Femke Broeders-Bol stapt over naar 800 meter indoor in Boston",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/femke-broeders-bol-stapt-over-naar-800-meter-indoor-in-boston-90579576",
-          "publishedDate": "Wed, 09 Dec 2026 00:37:00 GMT",
-          "description": "Nederlandse atlete Femke Broeders-Bol neemt eind februari deel aan de Indoor Grand Prix in Boston op de 800 meter, na een succesvolle overstap van de 400 meter."
-        },
-        {
-          "title": "Topatlete Femke Broeders-Bol maakt nieuwe uitdaging in atletiek bekend: organisatie kondigt Nederlandse groots aan",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/atletiek/nieuws/topatlete-femke-broeders-bol-maakt-nieuwe-uitdaging-in-atletiek-bekend-organisatie-kondigt-nederlandse-groots-aan-2026120823003989765/",
-          "publishedDate": "Tue, 08 Dec 2026 16:21:00 GMT",
-          "description": "Het verhaal van Broeders-Bol is bekend. Jarenlang boekte ze enorme successen op de 400 meter horden. Daar werd ze meermaals wereldkampioene en pakte ze tweemaal brons op de Olympische Spelen. Eind ..."
-        },
-        {
-          "title": "Femke Broeders-Bol loopt 800 meter indoor in Boston",
-          "source": "Hardloopnieuws",
-          "url": "https://www.hardloopnieuws.nl/femke-broeders-bol-loopt-800-meter-indoor-in-boston/",
-          "publishedDate": "Tue, 08 Dec 2026 12:26:00 GMT",
-          "description": "Femke Broeders-Bol zal op 6 februari volgend jaar in Boston 800 meter lopen. Dat is een Indoor Grand Prix-wedstrijd. Zij is daar eerder geweest. De atlete ..."
-        },
-        {
-          "title": "Keely Hodgkinson (rivale van Femke Broeders-Bol) toont heftige gevolgen van blessure: '5 maanden later'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/atletiek/nieuws/keely-hodgkinson-rivale-van-femke-broeders-bol-toont-heftige-gevolgen-van-blessure-5-maanden-later-2026120422162989361/",
-          "publishedDate": "Fri, 04 Dec 2026 15:45:00 GMT",
-          "description": "Topatlete Keely Hodgkinson kreeg afgeopen seizoen een flinke tegenslag te verwerken nadat ze ten val kwam tijdens een training. De gevolgen daarvan zijn vijf maanden later nog steeds zichtbaar."
-        },
-        {
-          "title": "Femke Broeders-Bol blijkt meer talenten te bezitten naast atletiek en zet deze in voor het goede doel",
-          "source": "Mannenzaken",
-          "url": "https://mannenzaken.nl/nieuws/femke-broeders-bol-blijkt-meer-talenten-te-bezitten-naast-atletiek-en-zet-deze-in-voor-het-goede-doel",
-          "publishedDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "description": "Femke Broeders-Bol heeft de afgelopen jaren al meer dan genoeg bewezen op de atletiekbaan, maar blijkbaar kan de 26-jarige Nederlandse topatlete nog veel meer dan alleen ontzettend hard rennen. Terwij ..."
-        },
-        {
-          "title": "Femke Broeders-Bol verrast met bijzonder nieuws na succesvol atletiekseizoen",
-          "source": "Weekend Online",
-          "url": "https://www.weekend-online.nl/bners/femke-broeders-bol-kinderboek/",
-          "publishedDate": "Mon, 30 Nov 2026 02:01:00 GMT",
-          "description": "Femke Broeders-Bol heeft opnieuw een kinderboek uitgebracht. De atlete deelt op Instagram vol trots beelden van haar nieuwste boek en koppelt de uitgave aan een goed doel. Met haar verhalen wil ze kin ..."
-        },
-        {
-          "title": "Femke Broeders-Bol schrijft aan een nieuw hoofdstuk en daar komt geen horde aan te pas: &quot;Klaar om hard te werken&quot;",
-          "source": "Mannenzaken",
-          "url": "https://mannenzaken.nl/nieuws/femke-broeders-bol-schrijft-aan-een-nieuw-hoofdstuk-en-daar-komt-geen-horde-aan-te-pas-klaar-om-hard-te-werken",
-          "publishedDate": "Thu, 26 Nov 2026 02:00:00 GMT",
-          "description": "Femke Broeders-Bol heeft de afgelopen jaren zo'n beetje alles gewonnen wat er te winnen valt op de atletiekbaan. Toch is de 26-jarige Nederlandse voorlopig nog lang niet klaar met het najagen van nieu ..."
-        },
-        {
-          "title": "Femke Broeders-Bol kondigt nieuw hoofdstuk aan met cryptische Insta-post",
-          "source": "Mee Met Oranje",
-          "url": "https://www.meemetoranje.nl/atletiek/nieuws/ben-broeders-femke-bol-kondigt-nieuw-hoofdstuk/",
-          "publishedDate": "Sat, 21 Nov 2026 11:44:00 GMT",
-          "description": "Met een nieuw notitieboekje en een maand vol zware trainingen richt Femke Broeders-Bol haar vizier op 2027. Lees hier wat de topatlete van plan is."
-        }
-      ]
-    },
-    {
-      "keyword": "nederlandse vrouw winterslaap",
-      "trafficLabel": "5K+",
-      "articles": [
-        {
-          "title": "Nederlandse vrouw belandde ruim 30 jaar lang elke winter in soort winterslaap: mysterie mogelijk opgelost",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/nederlandse-vrouw-belandde-ruim-30-jaar-lang-elke-winter-in-soort-winterslaap-mysterie-mogelijk-opgelost~a3b561fb/",
-          "publishedDate": "Mon, 07 Dec 2026 23:54:00 GMT",
-          "description": "Wetenschappers zijn er mogelijk in geslaagd te verklaren waarom een Nederlandse vrouw meer dan 30 jaar lang elke winter in een soort winterslaap terechtkwam. De sleutel lag in haar hersenen."
-        },
-        {
-          "title": "Deze Nederlandse vrouw verkeerde elk jaar in een soort winterslaap: hoe zit dat?",
+          "title": "Arend Jan Boekestijn getroffen door herseninfarct: ‘Artsen waren er snel bij’",
           "source": "LINDA.nl",
-          "url": "https://www.linda.nl/nieuws/nederlandse-vrouw-winterslaap-hersenen~df979d0",
-          "publishedDate": "Tue, 08 Dec 2026 23:51:00 GMT",
-          "description": "Een Nederlandse vrouw leek elk jaar in een soort winterslaap te gaan. Na haar dood werden haar hersenen onderzocht."
+          "url": "https://www.linda.nl/nieuws/arend-jan-boekestijn-getroffen-door-herseninfarct-artsen-waren-er-snel-bij~2da1048f",
+          "publishedDate": "Wed, 09 Dec 2026 13:19:00 GMT",
+          "description": "Arend Jan Boekestijn (67) is maandag getroffen door een herseninfarct. De podcastmaker en oud-VVD-Kamerlid deelt het nieuws zelf op X."
         },
         {
-          "title": "Ruim dertig jaar lang hield deze Nederlandse vrouw een soort winterslaap: dit vonden onderzoekers in haar brein",
-          "source": "MSN",
-          "url": "https://www.msn.com/nl-nl/gezondheid/algemeen/ruim-dertig-jaar-lang-hield-deze-nederlandse-vrouw-een-soort-winterslaap-dit-vonden-onderzoekers-in-haar-brein/ar-AA2iJ5He",
-          "publishedDate": "Wed, 02 Dec 2026 13:00:00 GMT",
-          "description": "Zodra de temperaturen buiten dalen en de dagen korter worden, zouden veel mensen het liefst de hele winter onder het warme wol liggen en met de eerste zonnestralen weer wakker worden. Voor &#233;&#233;n ..."
+          "title": "Arend Jan Boekestijn herstelt na herseninfarct; vervanging gezocht",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/arend-jan-boekestijn-herstelt-na-herseninfarct-vervanging-gezocht-90599643",
+          "publishedDate": "Wed, 09 Dec 2026 12:38:00 GMT",
+          "description": "Presentator Arend Jan Boekestijn heeft een herseninfarct gehad en neemt tijdelijk afscheid van zijn werkzaamheden bij Vandaag Inside en theateroptredens."
         },
         {
-          "title": "Vrouw kwam dertig jaar lang steeds weer in een winterslaap terecht",
-          "source": "New Scientist",
-          "url": "https://www.newscientist.nl/nieuws/vrouw-kwam-meer-dan-dertig-jaar-lang-steeds-weer-in-een-soort-winterslaap-terecht/",
-          "publishedDate": "Mon, 30 Nov 2026 03:33:00 GMT",
-          "description": "Neurologen zijn op een opmerkelijk geval gestuit: een vrouw die elke winter in een soort 'winterslaap' belandde."
+          "title": "Politiek duider Arend Jan Boekestijn (67) getroffen door herseninfarct",
+          "source": "Transport Online",
+          "url": "https://www.transport-online.nl/147704/politiek-duider-arend-jan-boekestijn-67-getroffen-door-herseninfarct/",
+          "publishedDate": "Wed, 09 Dec 2026 11:35:00 GMT",
+          "description": "HILVERSUM – Historicus, voormalig Tweede Kamerlid en politiek duider Arend Jan Boekestijn (67) heeft maandag 7 december een herseninfarct gehad. Dat meldt hij woensdagavond zelf op X. Boekestijn, een ..."
+        },
+        {
+          "title": "Arend Jan Boekestijn tijdelijk uit de running na herseninfarct",
+          "source": "Spreekbuis.nl",
+          "url": "https://www.spreekbuis.nl/arend-jan-boekestijn-tijdelijk-uit-de-running-na-herseninfarct/",
+          "publishedDate": "Wed, 09 Dec 2026 11:15:00 GMT",
+          "description": "Historicus, politiek commentator en podcastmaker Arend Jan Boekestijn heeft afgelopen maandag een herseninfarct gehad. Dat meldt hij woensdagavond op X. Hoewel Boekestijn naar eigen zeggen snel weer k ..."
+        },
+        {
+          "title": "Vandaag Inside-gast Arend Jan Boekestijn getroffen door herseninfarct",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/arend-jan-boekestijn-vi-getroffen-door-herseninfarct",
+          "publishedDate": "Wed, 09 Dec 2026 11:13:00 GMT",
+          "description": "Schrik rond Arend Jan Boekestijn: de vaste tafelgast van Vandaag Inside deelt op X dat hij is getroffen door een herseninfarct."
+        },
+        {
+          "title": "Nieuwe podcast Tim de Wit en Arend Jan Boekestijn: ‘Buitenlandse onderwerpen trekken steeds groter publiek’",
+          "source": "AD",
+          "url": "https://www.ad.nl/show/nieuwe-podcast-tim-de-wit-en-arend-jan-boekestijn-buitenlandse-onderwerpen-trekken-steeds-groter-publiek~aa4ebe95/",
+          "publishedDate": "Thu, 20 Aug 2026 00:00:00 GMT",
+          "description": "Europa draait door krijgt zodoende twee nieuwe presentatoren, journalisten Maaike Schoon en Tom Dohle. Hun eerste podcast staat op 3 september online. Zowel De Wit en Boekestijn als de VPRO kunnen hun ..."
+        },
+        {
+          "title": "Arend Jan Boekestijn: ‘Europa ligt met het hoofd op het hakblok’",
+          "source": "Gelderlander",
+          "url": "https://www.gelderlander.nl/enschede/arend-jan-boekestijn-europa-ligt-met-het-hoofd-op-het-hakblok~a00314e4/?slug_rd=1",
+          "publishedDate": "Sat, 10 Jan 2026 07:00:00 GMT",
+          "description": "Veel tijd voor een introductiepraatje heeft hij niet. Het zijn drukke tijden voor het voormalig VVD-kamerlid en de goed ingevoerde podcastmaker, die ook nog altijd docent Internationale Betrekkingen ..."
+        },
+        {
+          "title": "Hoe denkt Arend Jan Boekestijn over Oekra&#239;ne na twee jaar oorlog? ‘Poetin heeft de tijd. Wij niet’",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/nieuws/nederland/1213766/hoe-denkt-arend-jan-boekestijn-over-oekraine-na-twee-jaar-oor",
+          "publishedDate": "Thu, 22 Feb 2024 23:22:00 GMT",
+          "description": "Dit weekend gaat de oorlog in Oekra&#239;ne alweer zijn derde jaar in. Historicus en podcastmaker Arend Jan Boekestijn blikt terug op de strijd, de dood van Aleksej Navalny en de gemoedstoestand van ..."
         }
       ]
     }
