@@ -1,431 +1,169 @@
 {
-  "fetchedAt": "2026-12-11T10:59:32.462Z",
+  "fetchedAt": "2026-12-12T04:00:14.834Z",
   "trends": [
     {
-      "keyword": "stvv - ajax",
-      "trafficLabel": "100K+",
-      "articles": [
-        {
-          "title": "Ajax-coach M&#237;chel ruziet na duel met STVV-trainer: 'Ik was boos door hun gedrag'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6419499/ajax-coach-michel-ruziet-na-duel-met-stvv-trainer-ik-was-boos-door-hun-gedrag.html",
-          "publishedDate": "Thu, 10 Dec 2026 23:50:00 GMT",
-          "description": "Ajax-trainer M&#237;chel S&#225;nchez heeft het na de Conference League-wedstijd bij STVV (2-0) aan de stok gekregen met de trainer van de tegenstander. De Spanjaard was boos over het gedrag van de thuisploeg."
-        },
-        {
-          "title": "STVV bezorgt Ajax het schaamrood op de wangen: Nederlandse pers spaart Amsterdammers niet",
-          "source": "Voetbalkrant.com on MSN",
-          "url": "https://www.msn.com/nl-be/sport/voetbal/stvv-bezorgt-ajax-het-schaamrood-op-de-wangen-nederlandse-pers-spaart-amsterdammers-niet/ar-AA2jl6mT",
-          "publishedDate": "Fri, 11 Dec 2026 02:30:00 GMT",
-          "description": "STVV heeft donderdagavond niet alleen op Stayen indruk gemaakt met zijn 2-0-zege tegen Ajax. Ook in Nederland is de overwinning van de Kanaries bijzonder hard aangekomen. De Nederlandse ochtendkranten ..."
-        },
-        {
-          "title": "Sebaoui na zege van STVV op Ajax: “Ze hebben ons echt onderschat”",
-          "source": "voetbalfocus",
-          "url": "https://voetbalfocus.be/stvv-ajax-sebaoui-reactie-conference-league/",
-          "publishedDate": "Fri, 11 Dec 2026 02:13:00 GMT",
-          "description": "Voor Sebaoui kwam de overwinning onverwacht, al vond hij dat STVV er over de hele wedstrijd aanspraak op maakte. “Heel gek, een onverwachte overwinning”, vertelde hij in de mixed zone aan Het Laatste ..."
-        },
-        {
-          "title": "‘Ajax heeft zich gisteren in Europa totaal voor gek gezet’",
-          "source": "Voetbal4u",
-          "url": "https://www.voetbal4u.com/2026/12/11/ajax-heeft-zich-gisteren-in-europa-totaal-voor-gek-gezet/",
-          "publishedDate": "Fri, 11 Dec 2026 01:44:00 GMT",
-          "description": "Ajax ging gisteren in de Conference League op bezoek bij STVV met 2-0 ten onder. De Nederlandse kranten spreken schande van het spel van de Amsterdammers en noemen het dan ook dramatisch."
-        },
-        {
-          "title": "Ajax-nederlaag tegen STVV opnieuw slecht nieuws voor Nederlandse co&#235;ffici&#235;nten",
-          "source": "Ajax Showtime on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/ajax-nederlaag-tegen-stvv-opnieuw-slecht-nieuws-voor-nederlandse-co%C3%ABffici%C3%ABnten/ar-AA2jkchL",
-          "publishedDate": "Fri, 11 Dec 2026 01:10:00 GMT",
-          "description": "De nederlaag van Ajax tegen STVV heeft niet alleen sportieve gevolgen voor de Amsterdammers, maar is ook een tegenvaller voor het Nederlandse voetbal. Dat schrijft Voetbal International, dat wijst op ..."
-        },
-        {
-          "title": "M&#237;chel S&#225;nchez onthult bizarre blunder bij STVV - Ajax",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-michel-sanchez-wisselfout-scheidsrechter-stvv",
-          "publishedDate": "Fri, 11 Dec 2026 00:35:00 GMT",
-          "description": "Chaos langs de lijn bij STVV - Ajax: trainer M&#237;chel S&#225;nchez haalt na afloop uit naar de vierde official over een pijnlijke wisselfout."
-        },
-        {
-          "title": "Ongelukkige uitspraken van Ajax-speler zette STVV op scherp: 'Hij wist bijna niets!'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-youri-baas-persconferentie-motivatie-stvv",
-          "publishedDate": "Thu, 10 Dec 2026 23:58:00 GMT",
-          "description": "“Hij kende ons amper.” Hoe beelden van Ajax-verdediger Youri Baas voor de wedstrijd zorgden voor ongekende motivatie en een stunt bij STVV."
-        },
-        {
-          "title": "Onrust bij Ajax - STVV: twaalf aanhoudingen na 'gespannen situatie' in Sint-Truiden",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/onrust-bij-ajax-stvv-twaalf-aanhoudingen-na-gespannen-situatie-in-sint-truiden-2026121106062720324/",
-          "publishedDate": "Thu, 10 Dec 2026 23:18:00 GMT",
-          "description": "De gemoederen liepen tijdens Ajax - STVV hoog op. De Belgische politie heeft donderdag twaalf mensen aangehouden bij het Conference League-duel. Er werden bovendien acht stadionverboden uitgedeeld."
-        },
-        {
-          "title": "Ajax-trainer M&#237;chel S&#225;nchez boos na afloop van duel met STVV: 'Dat vind ik geen leuk gedrag'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/ajax-trainer-michel-sanchez-boos-na-afloop-van-duel-met-stvv-dat-vind-ik-geen-leuk-gedrag-2026121105214367148/",
-          "publishedDate": "Thu, 10 Dec 2026 22:27:00 GMT",
-          "description": "Ajax verloor donderdag met 2-0 van STVV uit Sint-Truiden in de Conference League. Na afloop was er een opmerkelijk onderonsje tussen de trainers van beide ploegen. M&#237;chel S&#225;nchez schudde Jonas De Roec ..."
-        },
-        {
-          "title": "Trainer STVV gebruikte woorden van Baas als motivatie tegen Ajax",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/video/trainer-stvv-gebruikte-woorden-van-baas-als-motivatie-tegen-ajax",
-          "publishedDate": "Thu, 10 Dec 2026 16:00:00 GMT",
-          "description": "In de zoektocht naar motivatie voor zijn spelers kwam STVV-trainer Jonas De Roeck uit bij de persconferentie die Ajax-verdediger Youri Baas gaf in aanloop naar het Conference League duel tussen beide ..."
-        }
-      ]
-    },
-    {
-      "keyword": "yolanthe cabau",
+      "keyword": "enzo knol",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Yolanthe Cabau laat eicellen invriezen: 'Ik ben geen twintig meer'",
+          "title": "Enzo Knol breekt borstbeen en nek- en ruggenwervels bij val tijdens snowboarden",
           "source": "NU.nl",
-          "url": "https://www.nu.nl/achterklap/6419519/yolanthe-cabau-laat-eicellen-invriezen-ik-ben-geen-twintig-meer.html",
-          "publishedDate": "Fri, 11 Dec 2026 02:48:00 GMT",
-          "description": "Yolanthe Cabau heeft haar eicellen laten invriezen omdat ze graag nog een kind wil. De 41-jarige actrice vertelt in het tweede seizoen van haar Netflix-realityserie YOLANTHE dat ze bang is dat ze ande ..."
+          "url": "https://www.nu.nl/media/6419582/enzo-knol-breekt-borstbeen-en-nek-en-ruggenwervels-bij-val-tijdens-snowboarden.html",
+          "publishedDate": "Fri, 11 Dec 2026 09:32:00 GMT",
+          "description": "Vlogger Enzo Knol is tijdens zijn wintersportvakantie hard ten val gekomen en heeft daarbij meerdere botten gebroken. De 33-jarige YouTuber moet worden geopereerd en ligt naar verwachting zeker een we ..."
         },
         {
-          "title": "Yolanthe open over jeugdtrauma in nieuw seizoen realityserie: ‘Ik ben als kind seksueel misbruikt’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/yolanthe-open-over-jeugdtrauma-in-nieuw-seizoen-realityserie-ik-ben-als-kind-seksueel-misbruikt~a6c4470a/",
-          "publishedDate": "Thu, 10 Dec 2026 08:30:00 GMT",
-          "description": "Yolanthe Cabau is seksueel misbruikt toen ze 8 jaar oud was. Dat vertelt ze in de eerste aflevering van het nieuwe seizoen van haar realityserie Yolanthe, die donderdag op Netflix is verschenen. In de ..."
+          "title": "YouTuber Enzo Knol zwaargewond na snowboardval: meerdere wervels gebroken",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/boulevard/artikel/5670137/enzo-knol-zwaargewond-na-snowboardval-meerdere-wervels-gebroken",
+          "publishedDate": "Fri, 11 Dec 2026 08:16:00 GMT",
+          "description": "Een flinke domper voor Enzo Knol (33) tijdens zijn wintersportvakantie. De YouTuber is hard ten val gekomen tijdens het snowboarden en heeft daarbij meerdere botten gebroken. Momenteel ligt hij in het ..."
         },
         {
-          "title": "Yolanthe Cabau seksueel misbruikt als kind: 'Wil niemand dicht bij me hebben'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/achterklap/6419422/yolanthe-cabau-seksueel-misbruikt-als-kind-wil-niemand-dicht-bij-me-hebben.html",
-          "publishedDate": "Thu, 10 Dec 2026 04:31:00 GMT",
-          "description": "Yolanthe Cabau vertelt in het tweede seizoen van haar Netflix-serie YOLANTHE voor het eerst dat ze als kind seksueel is misbruikt. Tijdens een gesprek met haar therapeut deelt ze openhartig dat dit tr ..."
+          "title": "Vlogger Enzo Knol in ziekenhuis na snowboard-ongeluk: 'Het zijn pijnlijke dagen'",
+          "source": "RTV Utrecht",
+          "url": "https://www.rtvutrecht.nl/nieuws/4131749/vlogger-enzo-knol-in-ziekenhuis-na-snowboard-ongeluk-het-zijn-pijnlijke-dagen",
+          "publishedDate": "Fri, 11 Dec 2026 11:06:00 GMT",
+          "description": "Enzo Knol is tijdens het snowboarden ernstig gewond geraakt. Daarbij heeft de bekende vlogger uit Soesterberg drie ruggenwervels, &#233;&#233;n nekwervel en zijn borstbeen gebroken. Dat schrijft hij in een beri ..."
         },
         {
-          "title": "Yolanthe Cabau onthult jeugdtrauma in nieuw seizoen Netflix-serie: 'Ik was acht jaar'",
-          "source": "TVgids.nl",
-          "url": "https://www.tvgids.nl/nieuws/streaming/yolanthe-cabau-jeugdtrauma-seksueel-misbruik-netflix-serie",
-          "publishedDate": "Fri, 11 Dec 2026 02:36:00 GMT",
-          "description": "Yolanthe Cabau deelde eerder al dat ze een groot trauma, waar ze nog nooit eerder over sprak, zou delen in het nieuwe seizoen van haar realityserie op Netflix. Nu kan de hele wereld het horen."
+          "title": "Enzo Knol in ziekenhuis na snowboardongeluk: ‘Pijnlijke, spannende en onzekere dagen’",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/show/enzo-knol-in-ziekenhuis-na-snowboardongeluk-pijnlijke-spannende-en-onzekere-dagen~a2d99ed5/",
+          "publishedDate": "Fri, 11 Dec 2026 11:00:00 GMT",
+          "description": "Enzo Knol (33) ligt momenteel in het ziekenhuis in Innsbruck, Oostenrijk. De populaire vlogger kwam hard ten val tijdens het snowboarden en heeft onder meer drie ruggenwervels gebroken. ‘Voor nu nemen ..."
         },
         {
-          "title": "Gespot op het vliegveld: is deze knappe miljonair de nieuwe liefde van Yolanthe Cabau?",
-          "source": "FEM FEM (NL) on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/gespot-op-het-vliegveld-is-deze-knappe-miljonair-de-nieuwe-liefde-van-yolanthe-cabau/ar-AA2jli4b",
-          "publishedDate": "Fri, 11 Dec 2026 01:09:33 GMT",
-          "description": "Terwijl ik, net als de rest van Nederland, heerlijk aan het tweede seizoen van de reallifeserie van Yolanthe ben begonnen, is in de serie KL24/7 op Videoland iets bijzonders te zien. Yolanthe komt daa ..."
-        },
-        {
-          "title": "Wesley zou er 'geen vrede' mee hebben als Yolanthe een nieuwe kerel aan de haak slaat, zij reageert",
-          "source": "Panorama",
-          "url": "https://panorama.nl/artikel/712692/wesley-zou-er-geen-vrede-mee-hebben-als-yolanthe-een-nieuwe-kerel-aan-de-haak-slaat-zij-reageert",
-          "publishedDate": "Fri, 11 Dec 2026 01:00:00 GMT",
-          "description": "Het nieuwe seizoen van Yolanthes realityserie is donderdag 10 december op Netflix geslingerd. En daarin doet Wesley Sneijder een opvallende uitspraak."
-        },
-        {
-          "title": "Yolanthe Cabau krijgt goed nieuws over kans op tweede zwangerschap",
-          "source": "RTL Boulevard (NL) on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/yolanthe-cabau-krijgt-goed-nieuws-over-kans-op-tweede-zwangerschap/ar-AA2jhVKq",
-          "publishedDate": "Thu, 10 Dec 2026 11:12:21 GMT",
-          "description": "Yolanthe Cabau (41) droomt van een tweede kind. Om die droom in vervulling te laten gaan, heeft de actrice haar eicellen laten invriezen. In het tweede seizoen van haar Netflix-realityserie 'YOLANTHE' ..."
-        },
-        {
-          "title": "Yolanthe Cabau werd als kind seksueel misbruikt: ‘Ik wist niet wat hij met me deed’",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/entertainment/2026/12/yolanthe-kind-seksueel-misbruikt-br/",
-          "publishedDate": "Thu, 10 Dec 2026 06:01:00 GMT",
-          "description": "Hoewel ze het misbruik jarenlang heeft weggestopt, zorgde een rouwkaart ervoor dat de herinneringen weer naar boven kwamen."
-        },
-        {
-          "title": "Yolanthe Cabau (ex Wesley Sneijder) vertelt voor het eerst over groot trauma als kind: 'Al die jaren weggestopt'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/boulevard/nieuws/yolanthe-cabau-ex-wesley-sneijder-vertelt-voor-het-eerst-over-groot-trauma-als-kind-al-die-jaren-weggestopt-2026121011050310859/",
-          "publishedDate": "Thu, 10 Dec 2026 04:33:00 GMT",
-          "description": "Actrice en onderneemster Yolanthe Cabau heeft in het tweede seizoen van haar realityserie voor het eerst vertelt over een traumatische ervaring die ze meemaakte als kind. Ze werd op achtjarige leeftij ..."
-        },
-        {
-          "title": "Yolanthe Cabau deelt pijnlijk jeugdtrauma: ‘Ik heb het heel ver weggestopt’",
-          "source": "100%NL Magazine",
-          "url": "https://www.100pmagazine.nl/nieuws/yolanthe-cabau-deelt-pijnlijk-jeugdtrauma-ik-heb-het-heel-ver-weggestopt/",
-          "publishedDate": "Thu, 10 Dec 2026 04:29:00 GMT",
-          "description": "Yolanthe Cabau doet een heftige onthulling over haar jeugd in het tweede seizoen van haar Netflixserie YOLANTHE. Lees het hier."
-        }
-      ]
-    },
-    {
-      "keyword": "ziekenhuis",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Live Nieuwegein | Vrijwel alle planbare zorg in ziekenhuis vandaag geschrapt",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/binnenland/6314413/live-nieuwegein-vrijwel-alle-planbare-zorg-in-ziekenhuis-vandaag-geschrapt.html",
-          "publishedDate": "Sun, 26 May 2024 21:48:00 GMT",
-          "description": "Zondagavond stortten de oprijhellingen in van alle zes verdiepingen van de parkeergarage. Alle planbare zorg wordt voorlopig geschrapt omdat bezoekers en personeel niet kunnen parkeren. Op deze foto ..."
-        },
-        {
-          "title": "Hasselts Jessa Ziekenhuis werkt mee aan veelbelovende longkankerbehandeling: “Risico op verdere ziekteontwikkeling of overlijden daalt met 42 procent”",
+          "title": "YouTuber Enzo Knol in ziekenhuis na snowboardongeluk: “Pijnlijke, spannende en onzekere dagen”",
           "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/hasselt/hasselts-jessa-ziekenhuis-werkt-mee-aan-veelbelovende-longkankerbehandeling-risico-op-verdere-ziekteontwikkeling-of-overlijden-daalt-met-42-procent~af6de983/",
-          "publishedDate": "Fri, 11 Dec 2026 01:27:00 GMT",
-          "description": "Een nieuw geneesmiddel biedt perspectief voor longkankerpati&#235;nten bij wie de standaardbehandeling niet langer aanslaat. Dat blijkt uit een internationale studie waaraan ook het Jessa Ziekenhuis in Has ..."
+          "url": "https://www.hln.be/showbizz/youtuber-enzo-knol-in-ziekenhuis-na-snowboardongeluk-pijnlijke-spannende-en-onzekere-dagen~a2d99ed5/",
+          "publishedDate": "Fri, 11 Dec 2026 10:45:00 GMT",
+          "description": "Enzo Knol (33) ligt momenteel in het ziekenhuis in Innsbruck, Oostenrijk. De populaire Nederlandse vlogger kwam hard ten val tijdens het snowboarden en heeft onder meer drie ruggenwervels gebroken. “V ..."
         },
         {
-          "title": "Zorgverzekering 2027 kiezen? Controleer of jouw ziekenhuis gecontracteerd is",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/zorgverzekering-2027-ziekenhuiscontract-controleren",
-          "publishedDate": "Thu, 10 Dec 2026 21:55:00 GMT",
-          "description": "Zorgverzekeraars onderhandelen nog over een deel van de ziekenhuiscontracten voor 2027. Bij Menzis was voor bijna een kwart van de onderzochte ..."
+          "title": "Enzo Knol in Oostenrijks ziekenhuis na snowboard-ongeluk",
+          "source": "RTV Drenthe",
+          "url": "https://www.rtvdrenthe.nl/nieuws/19027941/enzo-knol-in-oostenrijks-ziekenhuis-na-snowboard-ongeluk",
+          "publishedDate": "Fri, 11 Dec 2026 09:58:00 GMT",
+          "description": "Hij is hard gevallen, en daarbij zijn drie ruggenwervels, een nekwervel en zijn borstbeen gebroken. Knol ligt in Innsbruck in het ziekenhuis, waar hij waarschijnlijk zondag wordt geopereerd. &quot;Het zijn ..."
         },
         {
-          "title": "Udens ziekenhuis waarschuwt: pati&#235;nten moeten mogelijk zelf zorgkosten betalen",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/noord-brabant-uden-ziekenhuis-bernhoven-zorgverzekeraars-zorgkosten-2027",
-          "publishedDate": "Thu, 10 Dec 2026 09:05:00 GMT",
-          "description": "Ziekenhuis Bernhoven in Uden heeft voor 2027 nog geen contract met Achmea, Menzis en ASR. Pati&#235;nten moeten daardoor volgend jaar mogelijk een deel van hun zorgkosten zelf betalen of de rekening van hu ..."
+          "title": "Enzo Knol zwaargewond na snowboardongeluk: &quot;Pijnlijke, spannende en onzekere dagen&quot;",
+          "source": "PUNA.NL",
+          "url": "https://www.puna.nl/news/enzo-knol-zwaargewond-na-snowboardongeluk-pijnlijke-spannende-en-onzekere-dagen",
+          "publishedDate": "Fri, 11 Dec 2026 09:50:00 GMT",
+          "description": "Enzo Knol brak tijdens zijn wintersportvakantie drie ruggenwervels, een nekwervel en zijn borstbeen. De YouTuber ligt in het ziekenhuis in Innsbruck."
         },
         {
-          "title": "Telefoonstoring bij CMC, ziekenhuis bereikbaar via alternatieve nummers",
-          "source": "Curacao.nu",
-          "url": "https://www.curacao.nu/nieuws/gezondheidszorg/99494/telefoonstoring-bij-cmc-ziekenhuis-bereikbaar-via-alternatieve-nummers",
-          "publishedDate": "Sat, 05 Dec 2026 04:36:00 GMT",
-          "description": "WILLEMSTAD – Het Cura&#231;ao Medical Center (CMC) kampt met een technische storing in de telefooncentrale. Het ziekenhuis heeft twee alternatieve telefoonnummers bekendgemaakt waarop pati&#235;nten en andere.."
+          "title": "Enzo Knol in ziekenhuis na val tijdens wintersportvakantie",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/enzo-knol-in-ziekenhuis-na-val-tijdens-wintersportvakantie",
+          "publishedDate": "Fri, 11 Dec 2026 09:22:00 GMT",
+          "description": "Enzo Knol brak bij een val tijdens zijn wintersportvakantie meerdere wervels en zijn borstbeen. Hij ligt in Innsbruck en wordt waarschijnlijk zondag geopereerd."
+        },
+        {
+          "title": "Enzo Knol breekt drie ruggenwervels, nekwervel en borstbeen tijdens wintersport: 'Hele andere wending dan gehoopt'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/enzo-knol-breekt-drie-ruggenwervels-een-nekwervel-en-borstbeen",
+          "publishedDate": "Fri, 11 Dec 2026 09:11:00 GMT",
+          "description": "Enzo Knol heeft tijdens zijn wintersportvakantie ernstige blessures opgelopen, waaronder drie gebroken ruggenwervels."
+        },
+        {
+          "title": "Enzo Knol zwaargewond geraakt bij snowboardongeluk: 'Pijnlijke, spannende en onzekere dagen'",
+          "source": "vandaaginside",
+          "url": "https://www.vandaaginside.nl/media/bners/artikelen/enzo-knol-zwaargewond-geraakt-bij-snowboardongeluk-pijnlijke-spannende-en-o",
+          "publishedDate": "Fri, 11 Dec 2026 09:00:00 GMT",
+          "description": "Youtuber Enzo Knol is tijdens zijn wintersportvakantie in Oostenrijk in het ziekenhuis beland. Bij een val tijdens het snowboarden brak hij drie ruggenwervels, een nekwervel en zijn borstbeen."
         }
       ]
     },
     {
-      "keyword": "sarov",
+      "keyword": "japan",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Sarov explosion: six dead, including two leading scientists",
-          "source": "Around Prague",
-          "url": "https://aroundprague.cz/en/news/world/sarov-explosion-two-of-the-six-dead-were-leading-defence-scientists",
-          "publishedDate": "Thu, 10 Dec 2026 14:18:00 GMT",
-          "description": "Obituaries show six people, not five, died in the 3 December blast at the Sarov nuclear centre. Two of them were leading specialists in military development."
+          "title": "Voor het eerst een huwelijk tussen twee vrouwen erkend in conservatief Japan",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2642378-voor-het-eerst-een-huwelijk-tussen-twee-vrouwen-erkend-in-conservatief-japan",
+          "publishedDate": "Sat, 05 Dec 2026 02:17:00 GMT",
+          "description": "Een Japans-Frans koppel stapte drie jaar geleden naar de rechter omdat hun Franse huwelijk niet door hun Japanse gemeente werd erkend."
         },
         {
-          "title": "Developers of experimental russian military systems killed in explosion at Sarov nuclear center",
-          "source": "Ukrainian News",
-          "url": "https://ukranews.com/en/news/1193403-developers-of-experimental-russian-military-systems-were-killed-in-an-explosion-at-the-sarov",
-          "publishedDate": "Thu, 10 Dec 2026 14:04:00 GMT",
-          "description": "Among those killed in the explosion at the russian nuclear center in Sarov were two high-ranking scientists who had been working on experimental projects for ..."
-        },
-        {
-          "title": "Apr&#232;s l'explosion de Sarov, les avions am&#233;ricains et le silence",
-          "source": "France-Soir",
-          "url": "https://www.francesoir.fr/politique-monde/apres-l-explosion-de-sarov-les-avions-americains-et-le-silence",
-          "publishedDate": "Tue, 08 Dec 2026 07:32:00 GMT",
-          "description": "En cinq jours, une explosion mortelle frappe le cœur du nucl&#233;aire russe, un avion am&#233;ricain traqueur de radioactivit&#233; se pose dans le Suffolk, et un appareil du minist&#232;re am&#233;ricain de la Justice fait ..."
-        },
-        {
-          "title": "What Is Sarov, Russia's Secret Nuclear City At The Centre Of Its Atomic Weapons Programme?",
-          "source": "Outlook India",
-          "url": "https://www.outlookindia.com/international/what-is-sarov-russias-secret-nuclear-city-at-the-centre-of-its-atomic-weapons-programme",
-          "publishedDate": "Sat, 05 Dec 2026 09:23:00 GMT",
-          "description": "An explosion has pulled the closed city of Sarov into view. Five people were killed in a blast at the country's main nuclear weapons research centre, in a town that gave the Soviet Union its first ..."
-        },
-        {
-          "title": "Wat weten we over Sarov, de geheime Russische stad waar kernwapens worden ontwikkeld en 5 doden vielen bij een explosie?",
-          "source": "Business AM on MSN",
-          "url": "https://www.msn.com/nl-be/nieuws/other/wat-weten-we-over-sarov-de-geheime-russische-stad-waar-kernwapens-worden-ontwikkeld-en-5-doden-vielen-bij-een-explosie/ar-AA2iSqCe",
-          "publishedDate": "Fri, 04 Dec 2026 07:44:00 GMT",
-          "description": "Key takeaways Recente dodelijke ongevallen in een belangrijk Russisch centrum voor nucleair onderzoek hebben Sarov in de schijnwerpers gezet. Het is een uiterst geheimzinnige nederzetting die ooit van ..."
-        },
-        {
-          "title": "Incident met vijf doden in Russisch atoomcentrum",
-          "source": "TCE on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/incident-met-vijf-doden-in-russisch-atoomcentrum/ar-AA2iS6jQ",
-          "publishedDate": "Fri, 04 Dec 2026 07:23:21 GMT",
-          "description": "Het Russische kernonderzoekscentrum meldt een incident op zijn terrein. Vijf mensen kwamen om het leven. Rusland geeft details over de doodsoorzaak."
-        },
-        {
-          "title": "Incident in Russisch nucleair onderzoekscentrum: vijf doden",
-          "source": "BNR Nieuwsradio",
-          "url": "https://www.bnr.nl/nieuws/internationaal/10616653/incident-in-russisch-nucleair-onderzoekscentrum-vijf-doden",
-          "publishedDate": "Fri, 04 Dec 2026 07:08:00 GMT",
-          "description": "Sinds de jaren veertig speelt het onderzoekscentrum een belangrijke rol in de Russische ontwikkeling van kernwapens."
-        },
-        {
-          "title": "Vijf personen overleden na “noodsituatie” in Russisch kernwapencentrum: mogelijk verband met Oekra&#239;ense droneaanvallen in de regio",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/buitenland/vijf-personen-overleden-na-noodsituatie-in-russisch-kernwapencentrum-mogelijk-verband-met-oekraiense-droneaanvallen-in-de-regio~a1300d06/",
-          "publishedDate": "Fri, 04 Dec 2026 06:11:00 GMT",
-          "description": "Vijf mensen zijn omgekomen bij een incident in een onderzoekscentrum waar kernwapens worden getest in de Russische stad Sarov. Dat meldt het Russische staatsnieuwsagentschap Tass op basis van informat ..."
-        },
-        {
-          "title": "Vijf doden bij ongeval in Russisch nucleair onderzoekscentrum: &quot;Geen gevaar voor bevolking&quot;, beweren autoriteiten",
-          "source": "VRT",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/ongeval-nucleair-onderzoekscentrum-rusland-5-doden/",
-          "publishedDate": "Fri, 04 Dec 2026 04:10:00 GMT",
-          "description": "Bij een ongeval in het Russische nucleaire onderzoekscentrum van Sarov zijn volgens de autoriteiten 5 mensen om het leven gekomen. Dat meldt het Russische staatsnieuwsagentschap Tass. Het ongeval zou ..."
-        },
-        {
-          "title": "Vijf medewerkers overleden na nucleaire noodsituatie tijdens onderhoud bij Russische kerncentrale",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/buitenland/vijf-medewerkers-overleden-na-nucleaire-noodsituatie-tijdens-onderhoud-bij-russische-kerncentrale~a1300d06/",
-          "publishedDate": "Fri, 04 Dec 2026 02:56:00 GMT",
-          "description": "Een belangrijke nucleaire onderzoeksfaciliteit in Rusland heeft donderdagavond een “nucleaire noodsituatie” afgekondigd op een van haar productielocaties in Sarov. Er zijn vijf medewerkers van de kern ..."
-        }
-      ]
-    },
-    {
-      "keyword": "staatsloterij",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Staatsloterij levert opnieuw beste kerstcommercial af: dit scoren de andere reclames",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/staatsloterij-levert-opnieuw-beste-kerstcommercial-af-dit-scoren-de-andere-reclames~a33064337/",
-          "publishedDate": "Mon, 07 Dec 2026 11:01:00 GMT",
-          "description": "Supermarkten en andere retailers spelen deze kerstperiode weer massaal in op ons gemoed. Bedrijven spenderen miljoenen aan gewiekste reclames over dieren, vriendschap, naasten, liefdesverdriet en heim ..."
-        },
-        {
-          "title": "Geef elkaar een beetje geluk: Wat is geluk volgens jou?",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/advertorial/advertorial-staatsloterij",
-          "publishedDate": "Fri, 08 Apr 2016 01:12:00 GMT",
-          "description": "Nieuws en video's uit de rubriek Staatsloterij. Betrouwbaar, gratis en snel op NU.nl, de grootste nieuwssite van Nederland."
-        },
-        {
-          "title": "RTL gaat stap verder, verkoopt verhaallijn in GTST aan Staatsloterij",
-          "source": "Mediacourant",
-          "url": "https://www.mediacourant.nl/2026/12/rtl-gaat-stap-verder-verkoopt-verhaallijn-in-gtst-aan-staatsloterij/",
-          "publishedDate": "Thu, 10 Dec 2026 08:30:00 GMT",
-          "description": "RTL gaat wel h&#233;&#233;l ver met de commerci&#235;le exploitatie van Goede Tijden Slechte Tijden. De Staatsloterij krijgt nu zelfs een eigen verhaallijn en daarin lijkt een belangrijke rol weggelegd voor Natasja ..."
-        },
-        {
-          "title": "Staatsloterij verweven in GTST-verhaallijn, inclusief interactief microdrama",
-          "source": "Spreekbuis.nl",
-          "url": "https://www.spreekbuis.nl/staatsloterij-verweven-in-gtst-verhaallijn-inclusief-interactief-microdrama/",
-          "publishedDate": "Thu, 10 Dec 2026 06:18:00 GMT",
-          "description": "RTL, Banijay Benelux en Staatsloterij gaan verder dan traditionele productplaatsing. Vanaf 17 december speelt de Oudejaarstrekking van Staatsloterij een prominente rol in de verhaallijn van Goede Tijd ..."
-        },
-        {
-          "title": "'Kerstreclame' Oudejaarsloterij: pingu&#239;n brengt een lach en een traan",
-          "source": "TVgids.nl",
-          "url": "https://www.tvgids.nl/nieuws/actueel/kerstreclame-oudejaarsloterij-pinguin-lach-traan",
-          "publishedDate": "Wed, 09 Dec 2026 04:11:00 GMT",
-          "description": "Dat dieren het altijd goed doen in kerstreclames wisten we al maar de nieuwe kerst/oudjaarscommercial van de Staatsloterij is wel echt een pareltje. Met in de hoofdrol... een pingu&#239;n!"
-        },
-        {
-          "title": "Staatsloterij nieuwe sponsor van GTST",
-          "source": "CasinoNieuws.nl",
-          "url": "https://www.casinonieuws.nl/landgebonden/staatsloterij-nieuwe-sponsor-van-gtst/",
-          "publishedDate": "Mon, 07 Dec 2026 01:29:00 GMT",
-          "description": "Het televisieprogramma Goede Tijden Slechte Tijden heeft sinds deze maand de Staatsloterij als nieuwe sponsor."
-        },
-        {
-          "title": "Staatsloterij lanceert oudejaarscommercial ‘Geloof in geluk’ met pingu&#239;n",
-          "source": "Adformatie",
-          "url": "https://www.adformatie.nl/creatie/campagnes/staatsloterij-lanceert-oudejaarscommercial-geloof-in-geluk",
-          "publishedDate": "Fri, 04 Dec 2026 12:57:00 GMT",
-          "description": "Matthijs van Heijningen regisseert, Ruben Hein zingt: TBWA\\Neboko maakt een filmische oudejaarscommercial voor Staatsloterij."
-        },
-        {
-          "title": "Kopieer de URL naar het klembord",
-          "source": "CasinoNieuws.nl",
-          "url": "https://www.casinonieuws.nl/landgebonden/staatsloterij-gaat-met-vliegtuigen-op-zoek-naar-prijswinnaars-oudejaarstrekking-nog-e-45-miljoen-te-claimen/",
-          "publishedDate": "Fri, 27 Nov 2026 02:36:00 GMT",
-          "description": "Een groot deel van de loten van de Oudejaarstrekking is nog niet verzilverd. Daarom laat de Staatsloterij vliegtuigen de lucht in."
-        },
-        {
-          "title": "Staatsloterij zoekt winnaars van 544.545 euro aan prijzengeld in Gelderland",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/doetinchem/staatsloterij-zoekt-winnaars-van-544-545-euro-aan-prijzengeld-in-gelderland~a195ad1e/",
-          "publishedDate": "Thu, 26 Nov 2026 06:29:00 GMT",
-          "description": "Staatsloterij zoekt in Gelderland winnaars van de Oudejaarstrekking 2025 die hun prijs nog niet hebben opgehaald. In de provincie gaat het om 544.545 euro aan prijzengeld, terwijl landelijk nog 4.540."
-        },
-        {
-          "title": "Staatsloterij verloot 13,5 miljoen onder bedrogen deelnemers",
-          "source": "AD",
-          "url": "https://www.ad.nl/economie/staatsloterij-verloot-13-5-miljoen-onder-bedrogen-deelnemers~aa6bf7cd/",
-          "publishedDate": "Mon, 10 Apr 2017 12:04:00 GMT",
-          "description": "De Staatsloterij is dit overeengekomen met de Stichting Staatsloterijschadeclaim, een van de organisaties waarmee de Staatsloterij al jaren in onderhandeling was. Bij die stichting zijn enige ..."
-        }
-      ]
-    },
-    {
-      "keyword": "zaltbommel",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "De 80-jarige Truus trapte niet in de babbeltruc | Luisterverhaal op zondag",
+          "title": "Nederlander Max T. (20) opgepakt in Japan en uitgeleverd aan VS vanwege online kindermisbruik",
           "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/11/29/de-80-jarige-truus-trapte-niet-in-de-babbeltruc-luisterverhaal-op-zondag-a4942531",
-          "publishedDate": "Sat, 28 Nov 2026 21:00:00 GMT",
-          "description": "Afgelopen zomer probeerden oplichters via een babbeltruc een vrouw uit Zaltbommel van haar sieraden te beroven. Ze speelde het spelletje mee en belde stiekem 112. „Waar blijft de politie nou?”Heb je v ..."
+          "url": "https://www.nrc.nl/nieuws/2026/12/03/nederlander-max-t-20-opgepakt-in-japan-en-uitgeleverd-aan-vs-vanwege-online-kindermisbruik-a4942951",
+          "publishedDate": "Thu, 03 Dec 2026 05:55:00 GMT",
+          "description": "Arrestatie: Een Nederlander die in Japan is gearresteerd, wordt verdacht van online kinderen uitbuiten, cyberstalking en kinderporno produceren en verspreiden. Er hangt Max T. een celstraf van minimaa ..."
         },
         {
-          "title": "Ongeval met letsel op Steenweg in Zaltbommel",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/112-nieuws-zaltbommel/ongeval-met-letsel-op-steenweg-in-zaltbommel~a6c8f19e/",
-          "publishedDate": "Mon, 09 Nov 2026 03:43:00 GMT",
-          "description": "De brandweer is de afgelopen 30 dagen 20 keer naar Zaltbommel gestuurd. De ambulance werd in die periode 124 keer gealarmeerd. Meer artikelen over de inzet van de hulpdiensten lees je in onze sectie ..."
+          "title": "Meer dan 110 vluchten geschrapt in Japan door technische storingen bij tientallen luchthavens",
+          "source": "VRT",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/japan-storing-vliegverkeer/",
+          "publishedDate": "Wed, 09 Dec 2026 04:45:00 GMT",
+          "description": "In Japan zijn al zeker 110 vluchten geschrapt wegens technische storingen bij tientallen luchthavens. Het zou gaan om problemen bij het bedrijf Amadeus, een leverancier van software voor verschillende ..."
         },
         {
-          "title": "Wina Ricardo staat met eerste avondvullende cabaretvoorstelling in Zaltbommel",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/zaltbommel/wina-ricardo-staat-met-eerste-avondvullende-cabaretvoorstelling-in-zaltbommel~af980fa6f/",
-          "publishedDate": "Fri, 11 Dec 2026 02:03:00 GMT",
-          "description": "Cabaretier Wina Ricardo speelt haar eerste avondvullende cabaretvoorstelling Wina's Wereld in De Poorterij in Zaltbommel. Woensdag 16 december begint de voorstelling om 20.00 uur."
+          "title": "Japan 30-Year Bond Sale Sees Weaker Demand After JGB Swings",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-10/japan-30-year-bond-sale-sees-weaker-demand-than-12-month-average-mwa53xcl",
+          "publishedDate": "Mon, 09 Nov 2026 19:38:00 GMT",
+          "description": "Japan’s 30-year government bond auction drew soft demand as sharp moves in the yield curve following a selloff in AI-related stocks damped investor risk appetite. The bid-to-cover ratio at Tuesday’s ..."
         },
         {
-          "title": "112 Zaltbommel: actueel overzicht 112 meldingen vandaag",
-          "source": "Alarmeringen",
-          "url": "https://alarmeringen.nl/gelderland/gelderland-zuid/zaltbommel/",
-          "publishedDate": "Thu, 10 Dec 2026 22:15:00 GMT",
-          "description": "Het actuele overzicht van 112 meldingen en 112 nieuws uit Zaltbommel van vandaag afkomstig van de brandweer, ambulance, traumahelikopter, politie en andere 112 hulpdiensten."
+          "title": "Japan lanceert ruimtemissie die bodemstalen van 'aardappelmaan' van Mars naar aarde moet brengen",
+          "source": "vrt",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/10/19/japan-ruimtemissie-phobos-manen-van-mars/",
+          "publishedDate": "Mon, 19 Oct 2026 14:41:00 GMT",
+          "description": "Japan heeft een onbemande ruimtemissie naar Phobos gelanceerd, een van de manen van Mars. De ruimtesonde gaat er bodemstalen verzamelen en die naar de aarde brengen. Dat is nooit eerder gebeurd. Er ..."
         },
         {
-          "title": "Tess (10) is de nieuwe kinderburgemeester van Zaltbommel: ‘Mijn droom is dat alle kinderen veilig kunnen opgroeien’",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/zaltbommel/tess-10-is-de-nieuwe-kinderburgemeester-van-zaltbommel-mijn-droom-is-dat-alle-kinderen-veilig-kunnen-opgroeien~ac0c78f8/",
-          "publishedDate": "Thu, 10 Dec 2026 12:06:00 GMT",
-          "description": "De gemeente Zaltbommel heeft een nieuwe kinderburgemeester. Donderdagavond is Tess (10) be&#235;digd."
+          "title": "Pacifist Japan moving from exclusive self-defense to military buildup",
+          "source": "Defense News",
+          "url": "https://www.defensenews.com/global/asia-pacific/2025/12/31/pacifist-japan-moving-from-exclusive-self-defense-to-military-buildup/",
+          "publishedDate": "Wed, 31 Dec 2025 07:32:00 GMT",
+          "description": "The Japan Air Self-Defense Force’s F-15 fighters holding a joint military drill with the U.S. B-52 bomber on Dec. 10, 2025. (Japan’s Ministry of Defense/AP) Japan is barreling forward with efforts to ..."
         },
         {
-          "title": "Politie zet beeld van verdachte online die reclameborden bekladde",
-          "source": "Drimble",
-          "url": "https://drimble.nl/regio/gelderland/rivierenland/108811330/politie-zet-beeld-van-verdachte-online-die-reclameborden-bekladde.html",
-          "publishedDate": "Fri, 04 Dec 2026 17:37:00 GMT",
-          "description": "De geblurde foto van de man die in Zaltbommel reclameborden van een supermarkt bekladde,is nu openbaar gemaakt. De man, die wordt verdacht van vernieling, deed in september boodschappen bij de AH aan ..."
+          "title": "Japan warns of possible megaquake after powerful earthquake, raising fears of potential 98-foot tsunami",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/japan-earthquake-megaquake-advisory-tsunami/",
+          "publishedDate": "Tue, 09 Dec 2025 08:21:00 GMT",
+          "description": "Japan issued a megaquake advisory Tuesday after a magnitude 7.5 earthquake struck the northern part of the country, causing 34 mostly mild injuries and some damage to roads and buildings. The ..."
         },
         {
-          "title": "Toren Zaltbommel is baken voor laatste vlucht van deze Hercules C-130",
-          "source": "Gelderlander",
-          "url": "https://www.gelderlander.nl/zaltbommel/toren-zaltbommel-is-baken-voor-laatste-vlucht-van-deze-hercules-c-130~a6ed32a5/",
-          "publishedDate": "Fri, 04 Dec 2026 01:22:00 GMT",
-          "description": "Voor vliegtuigliefhebbers is dinsdagmiddag 8 december een moment om vrij te houden. Via een livestream kunnen zij dan de laatste vlucht van een Hercules transportvliegtuig meemaken. Het toestel draagt ..."
+          "title": "HYBE JAPAN、日本における事業強化および拡大のための組織改編を発表",
+          "source": "PR TIMES",
+          "url": "https://prtimes.jp/main/html/rd/p/000000556.000045862.html",
+          "publishedDate": "Mon, 09 Jun 2025 06:00:00 GMT",
+          "description": "HYBEの日本本社である株式会社HYBE JAPAN（本社：東京都港区、代表取締役兼CEO：ハン・ヒョンロック）は、日本における事業強化および拡大を目的とした、6月1日付の組織改編をお知らせします。"
         },
         {
-          "title": "Gemeente Zaltbommel voor 1 euro nieuwe eigenaar Grote of Sint-Maartenskerk in Zaltbommel – en ander plaatselijk kerknieuws",
-          "source": "RD",
-          "url": "https://www.rd.nl/artikel/gemeente-zaltbommel-voor-1-euro-nieuwe-eigenaar-grote-of-sint-maartenskerk-in-zaltbommel-en-ander-plaatselijk-kerknieuws",
-          "publishedDate": "Thu, 12 Nov 2026 08:24:00 GMT",
-          "description": "De gemeente Zaltbommel wordt voor het symbolische bedrag van 1 euro de nieuwe eigenaar van de Grote of Sint-Maartenskerk in Zaltbommel. Het gebouw krijgt een bredere functie als plek voor cultuur, ..."
+          "title": "De mooiste bezienswaardigheden van Japan",
+          "source": "ANWB",
+          "url": "https://www.anwb.nl/vakantie/japan/bezienswaardigheden",
+          "publishedDate": "Sun, 09 May 2021 10:54:00 GMT",
+          "description": "ANWB in samenwerking met Japan National Tourism Organisation. Een combinatie van traditionele tempels en moderne architectuur, een lange lijst van heerlijke gerechten en een unieke geschiedenis: Japan ..."
         },
         {
-          "title": "Bloemenkweker en energiebedrijven presenteren windmolenplan in Zaltbommel",
-          "source": "groentennieuws",
-          "url": "https://www.groentennieuws.nl/article/9879931/bloemenkweker-en-energiebedrijven-presenteren-windmolenplan-in-zaltbommel/",
-          "publishedDate": "Tue, 06 Oct 2026 04:25:00 GMT",
-          "description": "Om de energiedoelen te halen, zijn in de gemeente Zaltbommel twee of drie extra windmolens nodig. Vier partijen hebben hiervoor een concreet plan ingediend: drie energiebedrijven en bloemenkweker ..."
-        },
-        {
-          "title": "Autobedrijf van 't Hoog Zaltbommel",
-          "source": "autoscout24",
-          "url": "https://www.autoscout24.nl/autobedrijven/autobedrijf-van-t-hoog-zaltbommel/reviews",
-          "publishedDate": "Thu, 08 Jan 2026 16:00:00 GMT",
-          "description": "Ik had gereageerd op een autosite. Ewoud belde terug, gaf correcte en duidelijke informatie. Wij naar Zaltbommel. Auto stond klaar, 100% opgeladen op mijn verzoek. Perfecte Duitse importauto. Alles er ..."
+          "title": "Rondreis Japan",
+          "source": "ANWB",
+          "url": "https://www.anwb.nl/vakantie/japan/rondreis",
+          "publishedDate": "Mon, 15 Dec 2014 14:50:00 GMT",
+          "description": "Droom je van een reis langs futuristische steden en eeuwenoude tempels? Met een rondreis door Japan beleef je de perfecte balans tussen moderne cultuur en traditionele bezienswaardigheden. Bij ANWB ..."
         }
       ]
     },
     {
       "keyword": "elektriciteit",
-      "trafficLabel": "10K+",
+      "trafficLabel": "20K+",
       "articles": [
+        {
+          "title": "Vaste energiecontracten goedkoper, variabele tarieven stijgen",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/economie/6419554/vaste-energiecontracten-goedkoper-variabele-tarieven-stijgen.html",
+          "publishedDate": "Fri, 11 Dec 2026 06:38:00 GMT",
+          "description": "De tarieven voor vaste contracten voor gas en elektriciteit zijn in november met 6,5 procent gedaald ten opzichte van de maand ervoor. Het is de eerste daling sinds juli, zo meldt de Autoriteit Consum ..."
+        },
         {
           "title": "Stroomprijs sinds april verdrievoudigd door hoge gasprijs en sluiting centrales",
           "source": "NU.nl",
@@ -434,11 +172,18 @@
           "description": "De gemiddelde dynamische elektriciteitsprijs was in november bijna drie keer zo hoog als in april. Dat komt door het koude weer, de hoge gasprijs en het verdwijnen van kern- en kolencentrales in Noord ..."
         },
         {
-          "title": "EU wil miljarden in uitbreiding stroomnet steken om verspilling tegen te gaan",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6418548/eu-wil-miljarden-in-uitbreiding-stroomnet-steken-om-verspilling-tegen-te-gaan.html",
-          "publishedDate": "Wed, 02 Dec 2026 08:10:00 GMT",
-          "description": "Europa wil voorkomen dat duurzame stroom verloren gaat doordat landen hun elektriciteit niet goed met elkaar kunnen delen. Daarom moeten de stroomnetten beter op elkaar worden aangesloten. EU-landen h ..."
+          "title": "Gezin bij luchthaven maandenlang zonder nutsvoorzieningen",
+          "source": "nu",
+          "url": "https://nu.cw/2026/12/11/gezin-bij-luchthaven-maandenlang-zonder-nutsvoorzieningen/",
+          "publishedDate": "Fri, 11 Dec 2026 12:37:00 GMT",
+          "description": "Een gezin woonachtig nabij The Dome, in de omgeving van de Curacaose luchthaven zit al zeven maanden zonder water en elektriciteit. Dat meldt avondkrant Amigoe. Voormalig politicus Anthoy Godett stelt ..."
+        },
+        {
+          "title": "Waddenfonds steunt ontwikkeling slimenergiesysteem op Ameland",
+          "source": "persbureau-ameland",
+          "url": "https://www.persbureau-ameland.nl/waddenfonds-steunt-ontwikkeling-slimenergiesysteem-op-ameland",
+          "publishedDate": "Fri, 11 Dec 2026 04:11:00 GMT",
+          "description": "AMELAND - Ameland ontvangt ruim 1,7 miljoen euro subsidie voor innovatief energieprogramma Ballum 11 december 2026 - Ameland krijgt 1,7 miljoen euro ..."
         },
         {
           "title": "Betaalbare elektriciteit: Raad bepaalt standpunt over nettarieven",
@@ -476,148 +221,51 @@
           "description": "Mensen met een dynamisch energiecontract, kijk uit! Dat was vanochtend de boodschap op de radio. De stroomprijzen stijgen vandaag tot recordhoogte door een combinatie van factoren. Bekend ..."
         },
         {
-          "title": "Hoge lng-prijzen leiden ertoe dat Japan voor het eerst in jaren meer elektriciteit opwekt met steenkool dan met gas",
-          "source": "Business AM",
-          "url": "https://businessam.be/hoge-lng-prijzen-doen-japan-voor-het-eerst-in-jaren-meer-elektriciteit-opwekken-met-steenkool-dan-met-gas/",
-          "publishedDate": "Wed, 02 Dec 2026 02:14:00 GMT",
-          "description": "Key takeaways Japan wekt door de sterk stijgende kosten voor vloeibaar aardgas (lng) meer elektriciteit op met steenkool dan met gas. Stijgende brandstofprijzen hebben in belangrijke Aziatische econom ..."
-        },
-        {
-          "title": "Datacenters slurpen nu 5 procent van alle Nederlandse stroom: CBS ziet verbruik verder stijgen",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/lifestyle/duurzaamheid/2026/11/datacenters-5-procent-elektriciteit-slechts-een-ander-land-verbruikt-meer-energie/",
-          "publishedDate": "Wed, 18 Nov 2026 02:47:00 GMT",
-          "description": "Nederlandse datacenters slurpten in 2025 maar liefst 5 procent van alle elektriciteit op, blijkt uit nieuwe cijfers van het Centraal Bureau voor de Statistiek (CBS). In Europa ligt alleen in Ierland ..."
-        },
-        {
-          "title": "King Sue Ham &amp; Sausage Co., Inc. sluit retailleveringsovereenkomst voor elektriciteit met ACEN RES",
-          "source": "MarketScreener",
-          "url": "https://nl.marketscreener.com/beursnieuws/king-sue-ham-sausage-co-inc-sluit-retailleveringsovereenkomst-voor-elektriciteit-met-acen-res-ce7851d2d188f323",
-          "publishedDate": "Thu, 12 Nov 2026 20:28:00 GMT",
-          "description": "King Sue Ham &amp; Sausage Co. Inc. heeft met ACEN RES een retailleveringsovereenkomst voor elektriciteit gesloten om zijn belangrijkste productieactiviteiten van hernieuwbare energie te voorzien."
+          "title": "Ondanks naderend verbod steeds meer elektriciteit uit kolen",
+          "source": "Welingelichte Kringen",
+          "url": "https://www.welingelichtekringen.nl/economie/ondanks-naderend-verbod-steeds-meer-elektriciteit-uit-kolen",
+          "publishedDate": "Tue, 01 Dec 2026 08:08:00 GMT",
+          "description": "DEN HAAG (ANP) - Nederlandse kolencentrales produceren steeds meer elektriciteit, terwijl het einde van de kolenstroom in Nederland nadert. In het derde kwartaal van 2026 is bijna twee keer zoveel ele ..."
         }
       ]
     },
     {
-      "keyword": "poepvirus",
-      "trafficLabel": "10K+",
+      "keyword": "wk darts",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "‘Poepvirus’ maakt opmars vlak voor kerst: RIVM ziet nu veel meer besmettingen",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/binnenland/poepvirus-maakt-opmars-vlak-voor-kerst-rivm-ziet-nu-veel-meer-besmettingen~a9c98f60/",
-          "publishedDate": "Thu, 10 Dec 2026 12:23:00 GMT",
-          "description": "Nederlandse overleed in bijzijn van vriendinnen op Comomeer, Italiaan bekent schuld en moet 3 jaar de cel in Nederlandse overleed in bijzijn van vriendinnen op Comomeer, Italiaan bekent schuld en moet ..."
+          "title": "Opgeluchte Jeffrey de Graaf (36) na overtuigende start op WK darts: ‘Dat zit nog steeds ergens in je achterhoofd’",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/darts/nieuws/opgeluchte-jeffrey-de-graaf-36-na-overtuigende-start-op-wk-darts-dat-zit-nog-steeds-ergens-in-je-achterhoofd-2026121118591597259/",
+          "publishedDate": "Fri, 11 Dec 2026 16:56:00 GMT",
+          "description": "Jeffrey de Graaf kwam direct op de eerste dag van het WK darts in actie. De topdarter nam het op tegen David Fidler en won eenvoudig met 3-0 in sets. “Anders wordt het een pijnlijke decembermaand.”"
         },
         {
-          "title": "Hygi&#235;ne het beste wapen? Vijf vragen beantwoord over het ‘poepvirus’",
-          "source": "AD",
-          "url": "https://www.ad.nl/breda/hygiene-het-beste-wapen-vijf-vragen-beantwoord-over-het-poepvirus~a070f3c1/",
-          "publishedDate": "Tue, 01 Sep 2026 14:32:00 GMT",
-          "description": "Bij een introductiekamp van BUAS in Poppel werden zeker 175 mensen hondsberoerd; sommigen zijn zelfs naar het ziekenhuis gebracht. Aanvankelijk werd er gedacht aan een verband met voedsel maar de GGD ..."
-        },
-        {
-          "title": "‘Poepvirus’ is met opmars bezig: weer behoorlijke piek na uitzonderlijk 2024",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/gezond/poepvirus-is-met-opmars-bezig-weer-behoorlijke-piek-na-uitzonderlijk-2024~ae5e3de2/",
-          "publishedDate": "Thu, 11 Dec 2025 23:38:00 GMT",
-          "description": "In 2024 turfde rijksgezondheidsdienst RIVM bij laboratoria 50 procent meer van het norovirus dan in de jaren voor corona, de periode tussen 2016 en 2019. „Begin dit jaar was het ook nog aan de hoge ..."
-        },
-        {
-          "title": "Gevreesd `poepvirus` in opmars: noro- en rotavirus slaan weer toe",
-          "source": "drimble",
-          "url": "https://drimble.nl/opinie/105005233/gevreesd-poepvirus-in-opmars-noro-en-rotavirus-slaan-weer-toe.html",
-          "publishedDate": "Thu, 11 Dec 2025 22:33:00 GMT",
-          "description": "Het gevreesde &#180; poepvirus&#180; maakt een duidelijke opmars, vooral in de vorm van zeer besmettelijke buikgriepvirussen als noro- en rotavirus. Huisartsen en GGD&#180;s zien in de wintermaanden traditiegetrouw ..."
-        }
-      ]
-    },
-    {
-      "keyword": "don mclean",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Singer-songwriter Don McLean (81) overleden",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/laatste-nieuws/singer-songwriter-don-mclean-81-overleden~bade4f65/",
-          "publishedDate": "Thu, 10 Dec 2026 22:55:00 GMT",
-          "description": "De Amerikaanse zanger Don McLean is overleden. De singer-songwriter, vooral bekend van zijn hit American Pie, overleed donderdag in Californi&#235;, zo staat in een statement op zijn sociale media. McLean ..."
-        },
-        {
-          "title": "Singer-songwriter Don McLean, van klassieker ‘American Pie’, overleden",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/10/singer-songwriter-don-mclean-van-klassieker-american-pie-overleden-a4943571",
-          "publishedDate": "Thu, 10 Dec 2026 15:29:00 GMT",
-          "description": "Don McLean (1945-2026) | singer-songwriter: De Amerikaanse muzikant Don McLean is op 81-jarige leeftijd overleden. De singer-songwriter, vooral bekend van zijn hit ‘American Pie’, overleed aan de gevo ..."
-        },
-        {
-          "title": "American Pie-zanger Don McLean (81) overleden na hartaanval",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/american-pie-zanger-don-mclean-81-overleden-na-hartaanval~bcb059c0/",
-          "publishedDate": "Thu, 10 Dec 2026 15:05:00 GMT",
-          "description": "De Amerikaanse singer-songwriter Don McLean is overleden op 81-jarige leeftijd. De New Yorker verwierf zijn grootste bekendheid met het nummer American Pie."
-        },
-        {
-          "title": "American Pie-zanger Don McLean op 81-jarige leeftijd overleden",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/muziek/6419489/american-pie-zanger-don-mclean-op-81-jarige-leeftijd-overleden.html",
-          "publishedDate": "Thu, 10 Dec 2026 14:36:00 GMT",
-          "description": "De Amerikaanse zanger Don McLean is op 81-jarige leeftijd overleden. Zijn bekendste nummer American Pie groeide uit tot een klassieker."
-        },
-        {
-          "title": "Don McLean, van folkrockklassieker American Pie, overleden",
-          "source": "OOR",
-          "url": "https://oor.nl/news/don-mclean-van-folkrockklassieker-american-pie-overleden/",
-          "publishedDate": "Thu, 10 Dec 2026 23:37:00 GMT",
-          "description": "De Amerikaanse singer-songwriter Don McLean, die wereldberoemd werd met zijn folkrockklassieker American Pie, is donderdag op 81-jarige leeftijd gestorven."
-        },
-        {
-          "title": "‘American Pie’-zanger Don McLean overleden op 81-jarige leeftijd",
-          "source": "De Morgen",
-          "url": "https://www.demorgen.be/nieuws/american-pie-zanger-don-mclean-overleden-op-81-jarige-leeftijd~bb6541b0/",
-          "publishedDate": "Thu, 10 Dec 2026 22:49:00 GMT",
-          "description": "De Amerikaanse zanger Don McLean is overleden. De singer-songwriter, vooral bekend van zijn hit ‘American Pie’, overleed donderdag in Californi&#235;, staat in een statement op zijn sociale media. McLean w ..."
-        },
-        {
-          "title": "&quot;The day the music died&quot;: Don McLean (81) is overleden",
-          "source": "VRT NWS on MSN",
-          "url": "https://www.msn.com/nl-be/nieuws/other/american-pie-zanger-don-mclean-81-overleden/ar-AA2jj21I",
-          "publishedDate": "Thu, 10 Dec 2026 20:58:30 GMT",
-          "description": "De Amerikaanse singer-songwriter Don McLean is overleden. McLean was vooral bekend van zijn hit 'American Pie'. Hij was 81 jaar."
-        },
-        {
-          "title": "Zanger Don McLean (81) overleden aan hartstilstand",
-          "source": "Weekend Online",
-          "url": "https://www.weekend-online.nl/nieuws/zanger-don-mclean-81-overleden-aan-hartstilstand/",
-          "publishedDate": "Thu, 10 Dec 2026 15:50:00 GMT",
-          "description": "De Amerikaanse zanger Don McLean is op 81-jarige leeftijd overleden. De muzikant stierf donderdag in een ziekenhuis in Californi&#235;."
-        },
-        {
-          "title": "Hartstilstand werd zanger Don McLean fataal",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/hartstilstand-werd-zanger-don-mclean-fataal",
-          "publishedDate": "Thu, 10 Dec 2026 15:21:00 GMT",
-          "description": "De singer-songwriter achter American Pie overleed op 81-jarige leeftijd na een hartstilstand. Tot enkele weken voor zijn dood stond Don McLean nog op het podium."
-        },
-        {
-          "title": "American Pie-zanger Don McLean (81) overleden",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/american-pie-zanger-don-mclean-81-overleden-Xjyf4e",
-          "publishedDate": "Thu, 10 Dec 2026 14:45:00 GMT",
-          "description": "Don McLean, de legendarische zanger van American Pie, is op 81-jarige leeftijd overleden in Californi&#235;. Lees meer over zijn muzikale nalatenschap."
+          "title": "Maik Kuivenhoven en andere Westlandse darters naar het WK in Ally Pally",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/maik-kuivenhoven-en-andere-westlandse-darters-naar-het-wk-90667830",
+          "publishedDate": "Fri, 11 Dec 2026 01:28:00 GMT",
+          "description": "Maik Kuivenhoven keert na vier jaar terug op het WK darts in Londen. Samen met Raymond van Barneveld, Dirk van Duijvenbode en Jeffrey de Zwaan vertegenwoordigt hij de regio in Ally Pally, waar hij hoopt op een stunt tegen topspelers als Luke Littler."
         }
       ]
     },
     {
       "keyword": "brand alkmaar",
-      "trafficLabel": "10K+",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Veel rook bij uitslaande brand in bedrijfspand in Alkmaar",
+          "title": "Grote in bedrijfspand aan Lorentzstraat in Alkmaar onder controle, pand vrijwel volledig verwoest",
           "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/112-nieuws-alkmaar/veel-rook-bij-uitslaande-brand-in-bedrijfspand-in-alkmaar~a4274f0e/",
-          "publishedDate": "Fri, 11 Dec 2026 01:05:00 GMT",
-          "description": "In een bedrijfspand aan de Lorentzstraat in Alkmaar woedt een uitslaande brand. Bij de brand komt veel rook vrij. De brandweer is met groot materieel aanwezig om het vuur te bestrijden."
+          "url": "https://www.ad.nl/112-nieuws-alkmaar/grote-in-bedrijfspand-aan-lorentzstraat-in-alkmaar-onder-controle-pand-vrijwel-volledig-verwoest~a4274f0e/",
+          "publishedDate": "Fri, 11 Dec 2026 03:23:00 GMT",
+          "description": "In een bedrijfspand aan de Lorentzstraat in Alkmaar woedde vrijdagochtend een uitslaande brand. Het ingezette NL-alert is ingetrokken."
+        },
+        {
+          "title": "Brand op bedrijventerrein in Alkmaar onder controle",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/a/brand-op-bedrijventerrein-in-alkmaar-onder-controle",
+          "publishedDate": "Fri, 11 Dec 2026 03:17:00 GMT",
+          "description": "De brand op een bedrijventerrein aan de Lorentzstraat in Alkmaar is onder controle. Ook het NL-Alert dat vrijdagochtend werd uitgestuurd, is ingetrokken. Volgens de veiligheidsregio zijn er bijna geen ..."
         },
         {
           "title": "Brand in Alkmaar: Woning uitgebrand en dieren gered",
@@ -674,13 +322,365 @@
           "url": "https://www.nhnieuws.nl/nieuws/366392/enorme-vuurzee-door-brand-in-alkmaar-n242-dicht-door-rook",
           "publishedDate": "Thu, 10 Dec 2026 23:12:00 GMT",
           "description": "Grote brand in bedrijfspand aan de Lorentzstraat Alkmaar. Zware rookhinder voor verkeer, wegen mogelijk afgesloten. Oorzaak nog onbekend. Volg het nieuws."
+        }
+      ]
+    },
+    {
+      "keyword": "tyson fury",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Anthony Joshua wint 'Battle of Britain' op punten van Tyson Fury",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2643435-anthony-joshua-wint-battle-of-britain-op-punten-van-tyson-fury",
+          "publishedDate": "Fri, 11 Dec 2026 20:00:00 GMT",
+          "description": "Het gevecht&#160;tussen de 38-jarige Fury en de 37-jarige Joshua was live te zien op Netflix en leverde beide boksers vele tientallen miljoenen op."
         },
         {
-          "title": "Liveblog brand Alkmaar: brand onder controle, meerdere panden volledig verwoest",
-          "source": "NH Nieuws",
-          "url": "https://www.nhnieuws.nl/nieuws/366393/liveblog-brand-alkmaar-brand-onder-controle-meerdere-panden-volledig-verwoest",
-          "publishedDate": "Thu, 10 Dec 2026 16:20:00 GMT",
-          "description": "Grote brand in bedrijfspand aan Lorentzstraat Alkmaar. Zware rook, N242 afgesloten en NL-alert verstuurd. Volg de laatste ontwikkelingen in ons liveblog."
+          "title": "Joshua verslaat Fury op punten in langverwachte ‘Battle of Britain’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/sport/joshua-verslaat-fury-op-punten-in-langverwachte-battle-of-britain~a75a0d3b9/",
+          "publishedDate": "Fri, 11 Dec 2026 06:35:00 GMT",
+          "description": "Vuurwerk werd het niet, maar na een tactisch boksgevecht over twaalf ronden werd Anthony Joshua door de jury als winnaar aangewezen in het gevecht met Tyson Fury. Zo kroonde hij zich tot de bokskoning ..."
+        },
+        {
+          "title": "Tyson Fury kan niets inbrengen tegen fitte Anthony Joshua en gaat kansloos ten onder",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/vechtsport/nieuws/tyson-fury-kan-niets-inbrengen-tegen-fitte-anthony-joshua-en-gaat-kansloos-ten-onder-2026121122571909233/",
+          "publishedDate": "Fri, 11 Dec 2026 19:55:00 GMT",
+          "description": "Anthony Joshua heeft het boksgevecht met Tyson Fury gewonnen. Hoewel de twee zwaargewichten de volledige twaalf ronden uitvochten, had The Gipsy King weinig in te brengen tegen de wat fitter ogende Jo ..."
+        },
+        {
+          "title": "TV-gids Tyson Fury vs Anthony Joshua: waar en hoe laat kijk je live naar het gevecht tussen de boksiconen",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/vechtsport/nieuws/tv-gids-tyson-fury-vs-anthony-joshua-waar-en-hoe-laat-kijk-je-live-naar-het-gevecht-tussen-de-boksiconen-2026121010182329099/",
+          "publishedDate": "Fri, 11 Dec 2026 16:29:00 GMT",
+          "description": "Het langverwachte gevecht tussen Tyson Fury en Anthony Joshua gaat vrijdag eindelijk plaatsvinden. Het duel tussen de boksiconen is wereldwijd live te volgen. Lees hier waar en hoe laat je moet inscha ..."
+        },
+        {
+          "title": "&quot;Moge de beste kreupele winnen&quot;: de voorspelling van Alex Agnew voor clash tussen Fury en Joshua",
+          "source": "sporza",
+          "url": "https://sporza.be/nl/2026/12/11/-moge-de-beste-kreupele-winnen-de-voorspelling-van-alex-agnew-voor-clash-tussen-fury-en-joshua~1796978937804/",
+          "publishedDate": "Fri, 11 Dec 2026 11:24:00 GMT",
+          "description": "&quot;Tyson Fury is ook al vaak neergegaan, maar hij staat altijd weer recht. Tegen Deontay Wilder ging hij in de 12e ronde zwaar neer. Iedereen dacht: het is een knock-out, ook Wilder was al aan het ..."
+        },
+        {
+          "title": "Tyson Fury vs Anthony Joshua kijken: zo volg je het gevecht live",
+          "source": "Squawka",
+          "url": "https://www.squawka.com/nl/nieuws/boksen/tyson-fury-vs-anthony-joshua-kijken-zo-volg-je-het-gevecht-live/",
+          "publishedDate": "Fri, 11 Dec 2026 07:01:00 GMT",
+          "description": "Tyson Fury vs Anthony Joshua live kijken? Volg de hoofdkaart op Netflix vanaf 00.00 uur of kies &#233;&#233;n van deze gratis kijkopties."
+        },
+        {
+          "title": "Joshua wint langverwacht Brits boksduel van Fury",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/sport/joshua-wint-langverwacht-brits-boksduel-van-fury",
+          "publishedDate": "Fri, 11 Dec 2026 06:32:00 GMT",
+          "description": "Anthony Joshua wint het langverwachte Britse boksduel met Tyson Fury op punten en verovert de vacante WBA-wereldtitel. Lees hoe de zwaargewichten geschiedenis schrijven."
+        },
+        {
+          "title": "De opmerkelijke bokskampioen Tyson 'Gypsy King' Fury",
+          "source": "NPO Radio 1",
+          "url": "https://www.nporadio1.nl/fragmenten/nos-met-het-oog-op-morgen/01a26209-1e5e-7268-9ac3-301148dcc449/2026-12-10-de-opmerkelijke-bokskampioen-tyson-gypsy-king-fury",
+          "publishedDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+          "description": "Tyson 'Gypsy King' Fury is een van de opmerkelijkste bokskampioenen van zijn generatie. Een buitenbeentje dat wereldkampioen in het zwaargewicht werd, maar daarna in een crisis raakte door een ..."
+        },
+        {
+          "title": "Eentje voor nachtbrakers: Anthony Joshua en Tyson Fury betreden pas rond 2u30 vannacht de ring voor langverwachte clash",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/meer-sport/eentje-voor-nachtbrakers-anthony-joshua-en-tyson-fury-betreden-pas-rond-2u30-vannacht-de-ring-voor-langverwachte-clash~a2168dc8b/",
+          "publishedDate": "Thu, 10 Dec 2026 10:36:00 GMT",
+          "description": "Heel Groot-Brittanni&#235; snakte er al jaren naar, maar vrijdagnacht is het eindelijk zover. Dan nemen boksiconen Tyson Fury en Anthony Joshua het tegen elkaar op in de langverwachte ‘Battle of Britain’."
+        },
+        {
+          "title": "&quot;Het laatste drankje uit het vat&quot;: bokskamp tussen Fury en Joshua, waar jaren naar werd gesnakt, komt (te?) laat",
+          "source": "sporza",
+          "url": "https://sporza.be/nl/2026/12/10/-het-laatste-drankje-uit-het-vat-bokskamp-tussen-fury-en-joshua-waar-jaren-naar-werd-gesnakt-komt-te-laat~1796887187022/",
+          "publishedDate": "Thu, 10 Dec 2026 06:56:00 GMT",
+          "description": "Te laat? &quot;Het is zoals het laatste drankje uit het vat&quot;, omschreef ex-bokser Derek Chisora, die drie keer van Tyson Fury verloor. Zelfs voor Fury's vader John hoefde het gevecht er niet meer te komen."
+        }
+      ]
+    },
+    {
+      "keyword": "dinxperlo",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Chr. Heurns Mannenkoor geeft kerstconcert in Dinxperlo",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/aalten/chr-heurns-mannenkoor-geeft-kerstconcert-in-dinxperlo~aa7f730f/",
+          "publishedDate": "Fri, 11 Dec 2026 03:49:00 GMT",
+          "description": "Het Chr. Heurns Mannenkoor geeft een kerstconcert in de Dorpskerk in Dinxperlo. Maandag 21 december begint het concert om 19.30 uur."
+        },
+        {
+          "title": "Politie doet 'zorgwekkende ontdekking' bij controle in Dinxperlo",
+          "source": "Omroep Gelderland",
+          "url": "https://www.gld.nl/nieuws/8557177/politie-doet-zorgwekkende-ontdekking-bij-controle-in-dinxperlo",
+          "publishedDate": "Thu, 10 Dec 2026 21:27:00 GMT",
+          "description": "De politie heeft deze week in Dinxperlo een gevangen beschermde vogel, verboden wapens en een grote hoeveelheid illegaal gif gevonden bij een controle. Ook werden meerdere middelen gevonden waarmee vo ..."
+        },
+        {
+          "title": "24 containers worden afgevoerd na brand bij afvalverwerker in Dinxperlo",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/aalten/24-containers-worden-afgevoerd-na-brand-bij-afvalverwerker-in-dinxperlo~a7344750/",
+          "publishedDate": "Thu, 10 Dec 2026 09:24:00 GMT",
+          "description": "Een twintigtal containers vol snoei- en houtafval wordt weggehaald in Dinxperlo. Dat gebeurt aan de Helmkamp, bij de voormalige afvalverwerker Complexie. Dat terrein is op last van de Omgevingsdienst ..."
+        },
+        {
+          "title": "Alles gaat mis tijdens inhaalactie: auto eindigt in sloot",
+          "source": "Omroep Gelderland",
+          "url": "https://www.gld.nl/nieuws/8556422/alles-gaat-mis-tijdens-inhaalactie-auto-eindigt-in-sloot",
+          "publishedDate": "Wed, 09 Dec 2026 03:47:00 GMT",
+          "description": "Een automobilist is op de Terborgseweg in Dinxperlo in een sloot beland nadat er in korte tijd meerdere dingen misgingen. Volgens een 112-verslaggever die ter plaatse is, heeft het ongeval voor een fl ..."
+        },
+        {
+          "title": "‘Dinxperlo’ is zondag de trotse gastheer van NK Survival jeugd",
+          "source": "Achterhoek Nieuws",
+          "url": "https://www.achterhoeknieuws.nl/nieuws/sport/566592/dinxperlo-is-zondag-de-trotse-gastheer-van-nk-survival-jeugd",
+          "publishedDate": "Mon, 07 Dec 2026 08:57:00 GMT",
+          "description": "DINXPERLO/DEHEURNE Acht kilometer hardlopen met onderweg om en nabij de veertig hindernissen. Welkom bij de Dinxperloop, de survival die komende zondag tussen Dinxperlo en De Heurne wordt gehouden."
+        },
+        {
+          "title": "Aalten en Dinxperlo kleuren oranje tegen geweld tegen vrouwen",
+          "source": "Achterhoek Nieuws",
+          "url": "https://www.achterhoeknieuws.nl/nieuws/maatschappij/566450/aalten-en-dinxperlo-kleuren-oranje-tegen-geweld-tegen-vrouwen",
+          "publishedDate": "Fri, 04 Dec 2026 07:51:00 GMT",
+          "description": "AALTEN/DINXPERLO – In het kader van de wereldwijde campagne Orange the World heeft Soroptimist Club Achterhoek samen met gemeente Aalten de afgelopen periode op verschillende manieren aandacht.."
+        },
+        {
+          "title": "DINXPERLO/SUDERWICK — Locatie voor gezamenlijke brandweerkazerne Dinxperlo-Suderwick officieel vastgesteld",
+          "source": "Streekgids",
+          "url": "https://streekgids.nl/locatie-voor-gezamenlijke-brandweerkazerne-dinxperlo-suderwick-officieel-vastgesteld/",
+          "publishedDate": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "description": "Gemeenten Aalten en Bocholt kiezen locatie voor gezamenlijke brandweerkazerne in Suderwick, een belangrijke stap in grensoverschrijdende samenwerking."
+        },
+        {
+          "title": "Mannenkoor Con Spirito geeft traditioneel kerstconcert in Dinxperlo",
+          "source": "1achterhoek",
+          "url": "https://1achterhoek.nl/mannenkoor-con-spirito-geeft-traditioneel-kerstconcert-in-dinxperlo/",
+          "publishedDate": "Sun, 29 Nov 2026 16:00:00 GMT",
+          "description": "DINXPERLO - Mannenkoor Con Spirito Dinxperlo geeft op zondag 20 december het traditionele kerstconcert in de Dorpskerk aan de Markt in Dinxperlo. Con Spirito - Foto: Con Spirito Het ..."
+        },
+        {
+          "title": "DINXPERLO/SUDERWICK — Locatie voor gezamenlijke brandweerkazerne Dinxperlo-Suderwick officieel vastgesteld",
+          "source": "streekgids",
+          "url": "https://streekgids.nl/category/dinxperlo/",
+          "publishedDate": "Sun, 22 Nov 2026 16:00:00 GMT",
+          "description": "Gemeenten Aalten en Bocholt kiezen locatie voor gezamenlijke brandweerkazerne in Suderwick, een belangrijke stap in grensoverschrijdende samenwerking. Op 30 oktober kunnen 40- tot 70-jarigen in ..."
+        },
+        {
+          "title": "De Marke 11, 7091 RB Dinxperlo",
+          "source": "funda",
+          "url": "https://www.funda.nl/en/detail/koop/verkocht/dinxperlo/huis-de-marke-11/17240175/",
+          "publishedDate": "Sun, 27 Sep 2026 17:00:00 GMT",
+          "description": "Ruime en luxe twee-onder-&#233;&#233;n-kapwoning met vier slaapkamers, royale overkapping en energielabel A Op een aantrekkelijke locatie in een moderne woonwijk aan de rand van Dinxperlo staat deze ruime en ..."
+        }
+      ]
+    },
+    {
+      "keyword": "microsoft lek",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Waarschuwing: hackers misbruiken ernstig lek in Microsoft-software voor bedrijven",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2643247-waarschuwing-hackers-misbruiken-ernstig-lek-in-microsoft-software-voor-bedrijven",
+          "publishedDate": "Thu, 10 Dec 2026 13:17:00 GMT",
+          "description": "Het lek zit in Microsoft .NET en Windows HTTP.sys, software die bedrijven en andere organisaties gebruiken om websites, online applicaties en digitale diensten te laten draaien."
+        },
+        {
+          "title": "Microsoft-lek legt Rotterdamse shortseaterminal plat",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/microsoft-lek-legt-rotterdamse-shortseaterminal-plat-90656538",
+          "publishedDate": "Fri, 11 Dec 2026 07:40:00 GMT",
+          "description": "Door een lek bij Microsoft moest Rotterdam Shortsea Terminals (RST) vandaag met spoed zijn netwerk bijwerken. De terminal in de Waalhaven lag daardoor tussen 09:30 en 15:30 uur plat."
+        },
+        {
+          "title": "Spoedupdate na Microsoft-lek legt Rotterdamse containerterminal urenlang plat",
+          "source": "Rijnmond",
+          "url": "https://www.rijnmond.nl/nieuws/2296428/spoedupdate-na-microsoft-lek-legt-rotterdamse-containerterminal-urenlang-plat",
+          "publishedDate": "Fri, 11 Dec 2026 05:31:00 GMT",
+          "description": "Vrijdag is het altijd spitsuur bij Rotterdam Shortsea Terminals (RST). Maar de 1500 vrachtwagens die lading brengen en halen in de Rotterdamse Waalhaven moeten vandaag geduld hebben. Door een lek bij ..."
+        },
+        {
+          "title": "Kort: NCSC maant tot actie na misbruik Microsoft-lek, HP isoleert ai-agents (en meer)",
+          "source": "Computable.nl",
+          "url": "https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/",
+          "publishedDate": "Fri, 11 Dec 2026 04:30:00 GMT",
+          "description": "NCSC spoort bedrijven aan na misbruik Microsoft-lek, HP maakt schaduw-ai zichtbaar en isoleert ai-agents, Brabant House of Cyber helpt fabrikanten met productbeveiliging, Ignite Group breidt dienstver ..."
+        },
+        {
+          "title": "NCSC: kritiek lek in Microsoft .NET Framework wordt actief misbruikt",
+          "source": "Tweakers",
+          "url": "https://tweakers.net/nieuws/255516/ncsc-kritiek-lek-in-microsoft-net-framework-wordt-actief-misbruikt.html",
+          "publishedDate": "Fri, 11 Dec 2026 03:38:00 GMT",
+          "description": "Hackers maken actief misbruik van een kwetsbaarheid in Microsofts .NET Framework. Dat meldt het Nederlandse Nationaal Cyber Security Centrum. Het NCSC ziet 'op grote schaal' scanverkeer. Systeembeheer ..."
+        },
+        {
+          "title": "Microsoft komt met noodpatch voor actief misbruikt IIS-lek",
+          "source": "Security.NL",
+          "url": "https://www.security.nl/posting/965362/Microsoft+komt+met+noodpatch+voor+actief+misbruikt+IIS-lek",
+          "publishedDate": "Fri, 11 Dec 2026 00:54:00 GMT",
+          "description": "Microsoft heeft een noodpatch uitgebracht voor een kritieke kwetsbaarheid in Microsoft Internet Information Services (IIS) waar aanvallers actief misbruik van maken. Via het beveiligingslek ( CVE-2026 ..."
+        },
+        {
+          "title": "AI Update week 50",
+          "source": "mspbusiness",
+          "url": "https://mspbusiness.com/algemeen/ai-update-week-50/",
+          "publishedDate": "Fri, 11 Dec 2026 00:11:00 GMT",
+          "description": "AI Update week 50: AI vindt kritiek .NET-lek, Dynamics 365-agents naar verbruik, ARTEX treft 290 organisaties en Google rolt Gemini-agent uit."
+        },
+        {
+          "title": "Hackers misbruiken ernstig lek in Microsoft-software, NCSC waarschuwt",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/hackers-misbruiken-ernstig-lek-in-microsoft-software-ncsc-waarschuwt-90636587",
+          "publishedDate": "Thu, 10 Dec 2026 15:43:00 GMT",
+          "description": "Hackers proberen op grote schaal misbruik te maken van een ernstig beveiligingslek in software van Microsoft. Het Nationaal Cyber Security Centrum ( NCSC) waarschuwt organisaties voor de kwetsbaarheid ..."
+        },
+        {
+          "title": "Aanvallers misbruiken Microsoft .NET-lek",
+          "source": "Dutch IT Channel",
+          "url": "https://www.dutchitchannel.nl/news/767229/aanvallers-misbruiken-microsoft-net-lek",
+          "publishedDate": "Thu, 10 Dec 2026 11:34:00 GMT",
+          "description": "Het Nationaal Cyber Security Centrum (NCSC) heeft zijn waarschuwing voor een ernstig beveiligingslek in Microsoft .NET Framework verder aangescherpt. Sinds de eerste melding op 9 december is er groots ..."
+        },
+        {
+          "title": "Kritiek .NET-lek NemesIIS al misbruikt: patch servers nu",
+          "source": "techzine",
+          "url": "https://www.techzine.be/nieuws/security/84123/kritiek-net-lek-nemesiis-al-misbruikt-patch-servers-nu/",
+          "publishedDate": "Thu, 10 Dec 2026 09:35:00 GMT",
+          "description": "Kritieke kwetsbaarheid in .NET Framework (CVE-2026-142748) wordt al misbruikt tegen IIS-servers. NCSC roept op direct te patchen."
+        }
+      ]
+    },
+    {
+      "keyword": "volvo cars",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Volvo in de problemen: directie roept personeel bijeen vanwege ‘kritieke situatie’",
+          "source": "AutoWeek",
+          "url": "https://www.autoweek.nl/autonieuws/artikel/volvo-in-de-problemen-directie-roept-personeel-bijeen-vanwege-kritieke-situatie/",
+          "publishedDate": "Fri, 11 Dec 2026 12:29:00 GMT",
+          "description": "Volvo Cars verkeert in een ‘kritieke’ situatie en heeft het personeel opgeroepen voor een bijeenkomst op maandag. Dat schrijft de Zweedse krant G&#246;teborgs-Posten vrijdag op basis van een interne e-mail ..."
+        },
+        {
+          "title": "Grote onrust bij Volvo Cars: topman noemt situatie kritiek",
+          "source": "bkan",
+          "url": "https://www.bkan.nl/grote-onrust-bij-volvo-cars-topman-noemt-situatie-kritiek/",
+          "publishedDate": "Fri, 11 Dec 2026 11:39:00 GMT",
+          "description": "Het aandeel Volvo Cars verloor vrijdag ongeveer 5 procent. Sinds het begin van het jaar is de beurswaarde met circa 70 procent gedaald."
+        },
+        {
+          "title": "Volvo Cars-CEO zaait onrust met alarmerende e-mail",
+          "source": "De Tijd",
+          "url": "https://www.tijd.be/ondernemen/auto/volvo-cars-ceo-zaait-onrust-met-alarmerende-e-mail/10709218.html",
+          "publishedDate": "Fri, 11 Dec 2026 10:04:00 GMT",
+          "description": "De koers van het aandeel Volvo Cars ging vrijdag op de beurs van Stockholm volledig onderuit nadat een alarmerende mail van vertrekkend CEO H&#229;kan Samuelsson was uitgelekt. Hij stelt dat de situatie bi ..."
+        },
+        {
+          "title": "Volvo Cars rasar efter VD:ns krismejl",
+          "source": "Aff&#228;rsv&#228;rlden",
+          "url": "https://www.affarsvarlden.se/artikel/volvo-cars-rasar-efter-vd-ns-krismejl",
+          "publishedDate": "Fri, 11 Dec 2026 05:41:00 GMT",
+          "description": "Volvo Cars VD H&#229;kan Samuelsson varnar de anst&#228;llda f&#246;r att bolagets finansiella st&#228;llning f&#246;rs&#228;mras ytterligare, skriver GP. Alla on&#246;diga utgifter ska ..."
+        },
+        {
+          "title": "Brussels Motor Show 2027: opnieuw geen Volvo op het autosalon",
+          "source": "AutoGids on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/brussels-motor-show-2027-opnieuw-geen-volvo-op-het-autosalon/ar-AA2jl0sJ",
+          "publishedDate": "Fri, 11 Dec 2026 00:30:03 GMT",
+          "description": "Samenvatting Volvo x Autosalon (2027) Volvo past opnieuw voor de Brussels Motor Show Geen eigen salonstand voor de nieuwe Volvo EX60 EX60 maakt wel kans op de titel van Car of the Year 2027 1. Volvo p ..."
+        },
+        {
+          "title": "Totale waarde: Volvo Cars",
+          "source": "nl.marketscreener",
+          "url": "https://nl.marketscreener.com/koers/aandeel/VOLVO-CARS-128506374/",
+          "publishedDate": "Thu, 10 Dec 2026 10:00:00 GMT",
+          "description": "Marktkapitalisatie 27,93 mld. 2,67 mld. 2,48 mld. 2,31 mld. 2,07 mld. 3,85 mld. 248 mld. 4,1 mld. 11,09 mld. 137 mld. 10,04 mld. 9,82 mld. 432 mld. k/w-verhouding 2026 * ..."
+        },
+        {
+          "title": "Brussels Motor Show 2027: Lynk &amp; Co debuteert op het autosalon",
+          "source": "AutoGids on MSN",
+          "url": "https://www.msn.com/nl-be/auto/algemeen/brussels-motor-show-2027-lynk-co-debuteert-op-het-autosalon/ar-AA2jhVX7",
+          "publishedDate": "Thu, 10 Dec 2026 07:00:01 GMT",
+          "description": "Samenvatting Lynk &amp; Co x Autosalon (2027) Eerste deelname van Lynk &amp; Co aan het Autosalon van Brussel Het volledige Europese modellengamma in paleis 12 Nieuwe Europese distributiestrategie via Volvo C ..."
+        },
+        {
+          "title": "Volvo Cars schrapt wereldwijd 2.500 jobs na zware kwartaalverliezen: gevolgen voor Gentse fabriek nog onduidelijk",
+          "source": "HLN",
+          "url": "https://www.hln.be/gent/volvo-cars-schrapt-wereldwijd-2-500-jobs-na-zware-kwartaalverliezen-gevolgen-voor-gentse-fabriek-nog-onduidelijk~ac0b409e/",
+          "publishedDate": "Fri, 23 Oct 2026 03:05:00 GMT",
+          "description": "Volvo Cars schrapt wereldwijd 2.500 banen om kosten te besparen na een nettoverlies van ruim een half miljard euro in het derde kwartaal. Het merendeel van de ontslagen valt in Zweden. Of de ..."
+        },
+        {
+          "title": "Volvo Cars schrapt wereldwijd 2.500 jobs om kosten te drukken, fabriek in Gent onderzoekt impact",
+          "source": "vrt",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/10/23/volvo-schrapt-2500-jobs-zweden/",
+          "publishedDate": "Fri, 23 Oct 2026 00:13:00 GMT",
+          "description": "Autobouwer Volvo Cars schrapt wereldwijd 2.500 jobs om de kosten te drukken. Het grootste deel van de ontslagen valt in Zweden, waar 2.000 banen verdwijnen. Waar de overige 500 worden geschrapt, is ..."
+        },
+        {
+          "title": "Volvo gaat na maanden onrust investeren in Gentse autofabriek en krijgt steunpakket van 119 miljoen euro",
+          "source": "HLN",
+          "url": "https://www.hln.be/binnenland/volvo-gaat-na-maanden-onrust-investeren-in-gentse-autofabriek-en-krijgt-steunpakket-van-119-miljoen-euro~a9e0db42/",
+          "publishedDate": "Wed, 15 Jul 2026 15:36:00 GMT",
+          "description": "Volvo Cars wil fors investeren in zijn fabriek in Gent en krijgt daarvoor steun van de Vlaamse en federale regering. De Vlaamse overheid voorziet tot 119 miljoen euro aan steunmaatregelen om de ..."
+        }
+      ]
+    },
+    {
+      "keyword": "verstoten aapje punch",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Verstoten aapje Punch dat wereldberoemd werd overleden in Japanse dierentuin",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/dieren/6419514/verstoten-aapje-punch-dat-wereldberoemd-werd-overleden-in-japanse-dierentuin.html",
+          "publishedDate": "Fri, 11 Dec 2026 02:01:00 GMT",
+          "description": "Het wereldberoemde aapje Punch is overleden in een Japanse dierentuin. Punch werd eerder dit jaar een internetsensatie omdat hij was verstoten, waarna een knuffelaap zijn steun en toeverlaat werd."
+        },
+        {
+          "title": "Wereldberoemd aapje Punch, bekend van zijn orang-oetanknuffel, dood",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2643298-wereldberoemd-aapje-punch-bekend-van-zijn-orang-oetanknuffel-dood",
+          "publishedDate": "Fri, 11 Dec 2026 01:21:00 GMT",
+          "description": "Het door zijn moeder verstoten aapje veroverde harten over de hele wereld toen liefde zocht bij een knuffelorang-oetan."
+        },
+        {
+          "title": "Aapje Punch, dat met zijn knuffel de wereld veroverde, is overleden",
+          "source": "RTL Nieuws &amp; Entertainment on MSN",
+          "url": "https://www.msn.com/nl-nl/news/other/aapje-punch-dat-met-zijn-knuffel-de-wereld-veroverde-is-overleden/ar-AA2jkY5Z",
+          "publishedDate": "Fri, 11 Dec 2026 00:59:31 GMT",
+          "description": "Punch is op 1-jarige leeftijd overleden. Het aapje werd wereldberoemd nadat hij door soortgenoten werd verstoten en van zijn verzorgers een knuffel kreeg. Dat laat de dierentuin weten."
+        },
+        {
+          "title": "Wereldberoemd aapje Punch overleden na besmetting met zeldzame darminfectie",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/buitenland/wereldberoemd-aapje-punch-overleden-na-besmetting-met-zeldzame-darminfectie~a3ea4bcc/",
+          "publishedDate": "Fri, 11 Dec 2026 05:53:00 GMT",
+          "description": "Het wereldberoemde aapje Punch, dat begin dit jaar miljoenen mensen ontroerde nadat hij door zijn moeder was verstoten en troost vond bij een knuffel, is overleden. Dat heeft de burgemeester van de Ja ..."
+        },
+        {
+          "title": "Aapje Punch is overleden aan infectie in Japanse zoo",
+          "source": "VRT on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/aapje-punch-is-overleden-aan-infectie-in-japanse-zoo/ar-AA2jkrid",
+          "publishedDate": "Fri, 11 Dec 2026 00:54:07 GMT",
+          "description": "Aapje Punch is overleden in de Ichikawa-dierentuin in Japan. Dat meldt de burgemeester van Ichikawa in een video. Het aapje bleek ziek te zijn en werd behandeld, maar dat mocht niet baten. Hij overlee ..."
+        },
+        {
+          "title": "Happy end voor verstoten aapje Punch en zijn pluchen vriendje",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/buitenland/happy-end-voor-verstoten-aapje-punch-en-zijn-pluchen-vriendje~a953b609f/",
+          "publishedDate": "Tue, 17 Feb 2026 21:00:00 GMT",
+          "description": "Het verhaal van het verstoten baby-aapje Punch krijgt een happy end. De kleine makaak uit een Japanse dierentuin vertederde menig kijker dankzij filmpjes waarin hij zijn knuffel overal mee naartoe ..."
+        },
+        {
+          "title": "Verstoten baby-aapje Punch uit Japan verovert harten met zijn pluchen vriendje",
+          "source": "bd.nl",
+          "url": "https://www.bd.nl/buitenland/verstoten-baby-aapje-punch-uit-japan-verovert-harten-met-zijn-pluchen-vriendje~a2c1d4d7/",
+          "publishedDate": "Tue, 17 Feb 2026 07:52:00 GMT",
+          "description": "Het baby-aapje Punch zorgt voor hartverwarmende en tegelijk treurige beelden in een dierentuin in Tokio, Japan. Het jonge dier werd verstoten en sleurt nu zijn knuffel overal achter zich aan. De zes ..."
         }
       ]
     }
