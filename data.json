@@ -1,231 +1,119 @@
 {
-  "fetchedAt": "2026-12-17T20:14:40.984Z",
+  "fetchedAt": "2026-12-17T23:44:13.266Z",
   "trends": [
+    {
+      "keyword": "ajax - getafe",
+      "trafficLabel": "100K+",
+      "articles": [
+        {
+          "title": "Ajax 'laat het zelf liggen' tegen Getafe: 'Hoe klote en jammer dat ook voor ze is'",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/ajax-laat-het-zelf-liggen-tegen-getafe-hoe-klote-en-jammer-dat-ook-voor-ze-is",
+          "publishedDate": "Thu, 17 Dec 2026 15:14:00 GMT",
+          "description": "Jaap Stam vindt dat Ajax zichzelf tekort heeft gedaan in het Conference League-duel met Getafe. De Amsterdammers stonden na vier minuten met tien man, maar domineerden een groot gedeelte van de wedstr"
+        },
+        {
+          "title": "Bijzondere beelden: Ajax-fans gaan massaal tekeer tegen Getafe-verdediger Abdel Abqar",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-fans-tekeer-abdel-abqar-getafe-conference-league",
+          "publishedDate": "Thu, 17 Dec 2026 13:47:00 GMT",
+          "description": "De vroege wissel van Getafe-speler Abqar zorgt voor felle reacties en groot leedvermaak bij de Ajax-aanhang in de Johan Cruijff ArenA."
+        }
+      ]
+    },
     {
       "keyword": "excelsior 31 - nec",
       "trafficLabel": "50K+",
       "articles": [
         {
-          "title": "KNVB-beker | Amateurs Excelsior'31 weer naast NEC in spektakelstuk",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420253/knvb-beker-amateurs-excelsior31-weer-naast-nec-in-spektakelstuk.html",
-          "publishedDate": "Thu, 17 Dec 2026 09:27:00 GMT",
-          "description": "Welkom in dit liveblog! Hier houden we je op de hoogte van de wedstrijd tussen NEC en Excelsior'31 in de tweede ronde van de KNVB-beker. Veel plezier!"
-        },
-        {
-          "title": "Ajax met Ter Stegen tegen Getafe • NEC wint met moeite van amateurs Excelsior'31",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2644382-nec-komt-gelijk-tegen-amateurs-excelsior-31-later-ajax-en-twente-europees-in-actie",
-          "publishedDate": "Thu, 17 Dec 2026 09:00:00 GMT",
-          "description": "Dick Schreuder zit vanavond niet op de bank bij NEC, dat het dan in het Overijsselse Rijssen opneemt tegen Excelsior'31 in de tweede ronde van de KNVB-beker. De hoofdtrainer van de Nijmegenaren heeft ..."
-        },
-        {
-          "title": "NEC komt met de schrik vrij en verslaat amateurs Excelsior ’31 na spektakelstuk",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/nec-komt-met-de-schrik-vrij-en-verslaat-amateurs-excelsior-31-na-spektakelstuk~a8e1bb82/",
-          "publishedDate": "Wed, 16 Dec 2026 22:40:00 GMT",
-          "description": "Het kostte NEC de nodige moeite maar de ploeg uit Nijmegen heeft de volgende ronde van de KNVB-beker bereikt. In een spektakelstuk van 90 minuten trokken de ze aan het langste einde tegen de amateurs ..."
-        },
-        {
-          "title": "Stuntploeg Excelsior'31 moet na spektakelstuk onderspit delven tegen NEC",
-          "source": "Oost",
-          "url": "https://www.oost.nl/sport/3732040/stuntploeg-excelsior31-moet-na-spektakelstuk-onderspit-delven-tegen-nec",
-          "publishedDate": "Thu, 17 Dec 2026 11:37:00 GMT",
-          "description": "Het geweldige bekertoernooi van Excelsior'31 zit erop. De ploeg uit Rijssen wist er na de stunt tegen ADO Den Haag ook tegen NEC een echte wedstrijd van te maken, maar de derdedivisionist moest na een ..."
-        },
-        {
-          "title": "NEC komt defensieve flaters te boven in bekerspektakel tegen Excelsior '31",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/nec-komt-defensieve-flaters-te-boven-in-bekerspektakel-tegen-excelsior-31/ar-AA2jO0ZM",
-          "publishedDate": "Thu, 17 Dec 2026 11:36:35 GMT",
-          "description": "NEC heeft zich niet zonder slag of stoot geplaatst voor de achtste finale van de Eurojackpot KNVB Beker. Derdedivisionist Excelsior '31 bood lange tijd partij, maar uiteindelijk maakte Clement Bischof ..."
-        },
-        {
-          "title": "NEC heeft grote moeite met Excelsior '31, maar bekert verder dankzij geweldige goal Bisschof",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/nec-heeft-grote-moeite-met-excelsior-31-maar-bekert-verder-dankzij-geweldige-goal-bisschof/blt56e4623bb70aea16",
-          "publishedDate": "Thu, 17 Dec 2026 11:36:00 GMT",
-          "description": "NEC heeft donderdagavond een zwaarbevochten overwinning op derdedivisionist Excelsior '31 geboekt. De Nijmegenaren wonnen mede dankzij een geweldige solo van Clement Bisschof met 3-4 en bekeren verder ..."
-        },
-        {
-          "title": "NEC ontsnapt aan enorme bekerstunt van Excelsior '31 na knotsgek duel in Rijssen",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/nec-ontsnapt-aan-enorme-bekerstunt-van-excelsior-31-na-knotsgek-duel-in-rijssen/ar-AA2jNww7",
-          "publishedDate": "Thu, 17 Dec 2026 11:34:27 GMT",
-          "description": "NEC heeft ternauwernood een blamage voorkomen tegen Excelsior '31 in de KNVB Beker. De Nijmegenaren hadden het bijzonder lastig tegen de amateurploeg, maar wisten uiteindelijk alsnog de overwinning ov ..."
-        },
-        {
-          "title": "Excelsior'31-voetballer Shaquile Woudstra geknipt voor bekerduel tegen NEC",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/excelsior-31-voetballer-shaquile-woudstra-geknipt-voor-90817710",
-          "publishedDate": "Thu, 17 Dec 2026 03:01:00 GMT",
-          "description": "Shaquile Woudstra van Excelsior'31 trapt met een verse kapper en zelfvertrouwen af op de KNVB Beker tegen NEC. Het duel op de Koerbelt is volledig uitverkocht."
-        },
-        {
-          "title": "TERUGLEZEN | Excelsior’31 maakt indruk, maar verliest na spektakelstuk van NEC (3-4) • ‘Compliment voor het hele team’",
-          "source": "Tubantia",
-          "url": "https://www.tubantia.nl/amateurvoetbal/teruglezen-excelsior31-maakt-indruk-maar-verliest-na-spektakelstuk-van-nec-3-4-compliment-voor-het-hele-team~abf7f7bf/",
-          "publishedDate": "Wed, 16 Dec 2026 22:44:00 GMT",
-          "description": "Een fantastische afsluiter van het jaar voor Excelsior’31. De amateurclub speelt donderdagavond in de KNVB Beker tegen NEC. We volgen de ontwikkelingen vanuit Rijssen in dit liveblog."
-        },
-        {
-          "title": "NEC buigt achterstand in bekerduel met Excelsior '31 om in zege",
-          "source": "ZeelandNet",
-          "url": "https://www.zeelandnet.nl/nieuws/nec-buigt-achterstand-in-bekerduel-met-excelsior-31-om-in-zege",
-          "publishedDate": "Wed, 16 Dec 2026 22:42:00 GMT",
-          "description": "RIJSSEN (ANP) - NEC is door naar de achtste finales van de KNVB-beker. Het elftal uit Nijmegen boog donderdag een 2-1-achterstand om en was in Rijssen met 4-3 t ..."
-        }
-      ]
-    },
-    {
-      "keyword": "ajax - getafe",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Ajax met tien door rode kaart Tolu • Twente en Ajax jagen op topachtklassering",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2644382-ajax-met-tien-door-rode-kaart-tolu-twente-en-ajax-jagen-op-topachtklassering",
-          "publishedDate": "Thu, 17 Dec 2026 09:00:00 GMT",
-          "description": "In dit liveblog volgen we de wedstrijden van Ajax en Twente in de Conference League en het duel van NEC op bezoek bij Excelsior'31 in de KNVB-beker."
-        },
-        {
-          "title": "Ajax met Ter Stegen tegen Getafe • NEC wint met moeite van amateurs Excelsior'31",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2644382-nec-komt-gelijk-tegen-amateurs-excelsior-31-later-ajax-en-twente-europees-in-actie",
-          "publishedDate": "Thu, 17 Dec 2026 09:00:00 GMT",
-          "description": "Dick Schreuder zit vanavond niet op de bank bij NEC, dat het dan in het Overijsselse Rijssen opneemt tegen Excelsior'31 in de tweede ronde van de KNVB-beker. De hoofdtrainer van de Nijmegenaren heeft ..."
-        },
-        {
-          "title": "Live Ajax-Getafe | Tolu krijgt razendsnel rood na slaande beweging: Ajax met man minder tegen Getafe",
-          "source": "Het Parool",
-          "url": "https://www.parool.nl/ajax/live-ajax-getafe-tolu-krijgt-razendsnel-rood-na-slaande-beweging-ajax-met-man-minder-tegen-getafe~b49ddd089/",
-          "publishedDate": "Thu, 17 Dec 2026 07:43:00 GMT",
-          "description": "Ajax neemt het in de laatste speelronde van de competitiefase van de Conference League op tegen Getafe. De Amsterdammers staan tiende. Bij een plek in de top acht ontloopt Ajax de tussenronde. Volg he ..."
-        },
-        {
-          "title": "Getafe-coach wordt voor pikant duel met Ajax nu ook gehaat door zijn eigen club",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6419927/getafe-coach-wordt-voor-pikant-duel-met-ajax-nu-ook-gehaat-door-zijn-eigen-club.html",
-          "publishedDate": "Thu, 17 Dec 2026 04:27:00 GMT",
-          "description": "Getafe-trainer Jos&#233; Bordal&#225;s moest zich regelmatig verdedigen tegen kritiek op zijn defensieve speelstijl en het toneelspel van zijn spelers. Maar richting het pikante weerzien van donderdag met Ajax ..."
-        },
-        {
-          "title": "Live 21.00 uur | Ajax - Getafe (0-0)",
-          "source": "Ajax Showtime on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/live-2100-uur-ajax-getafe-0-0/ar-AA2jK6u4",
-          "publishedDate": "Thu, 17 Dec 2026 11:55:00 GMT",
-          "description": "Dit is het livetopic voor de ontmoeting tussen Ajax en Getafe in de Conference League. Het is voor beide ploegen een belangrijke wedstrijd, want waar Ajax gaat voor een klassering in de top acht en ho ..."
-        },
-        {
-          "title": "Sam van Royen meldt 'slecht nieuws' rond Ajax - Getafe: 'Echt slecht nieuws'",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/sam-van-royen-meldt-slecht-nieuws-rond-ajax-getafe-echt-slecht-nieuws/blt04809f2ecd6efbce",
-          "publishedDate": "Thu, 17 Dec 2026 11:44:00 GMT",
-          "description": "Sam van Royen voorziet een bijzonder taaie avond voor Ajax tegen Getafe. De verslaggever ziet dat de Spanjaarden ondanks hun noodzaak om te winnen met een uiterst defensieve opstelling aan de aftrap v ..."
-        },
-        {
-          "title": "M&#237;chel voert vlak voor duel met Getafe wijziging door in opstelling Ajax",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/michel-voert-vlak-voor-duel-met-getafe-wijziging-door-in-opstelling-ajax/bltf86d34c2156015c5",
-          "publishedDate": "Thu, 17 Dec 2026 11:42:00 GMT",
-          "description": "Een late wijziging bij Ajax. Niet Dies Janse, maar Aaron Bouwman verschijnt aan de aftrap van het Conference League-duel met Getafe."
-        },
-        {
-          "title": "Ter Stegen keert terug bij Ajax tegen Getafe, Bouwman vervangt Janse",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/ter-stegen-keert-terug-bij-ajax-in-conference-league-duel-met-getafe/ar-AA2jO4NB",
-          "publishedDate": "Thu, 17 Dec 2026 11:38:47 GMT",
-          "description": "M&#237;chel heeft zijn opstelling bekendgemaakt voor het laatste duel van Ajax in de competitiefase van de Conference League. Marc ter Stegen is hersteld van zijn blessure en keert tegen Getafe terug in de ..."
-        },
-        {
-          "title": "Ryan Babel waarschuwt Ajax voor Getafe: 'Nodig theater...'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-getafe-waarschuwing-theater-ryan-babel-conference-league",
-          "publishedDate": "Thu, 17 Dec 2026 05:35:00 GMT",
-          "description": "‘Zeker in Madrid bespeelden ze de scheidsrechter’: Ryan Babel waarschuwt Ajax voor het theater van angstgegner Getafe in de Conference League."
-        },
-        {
-          "title": "Ajax speelt voor oplaadtijd: goal tegen Getafe kan 100x de inzet opleveren!",
+          "title": "Trots overheerst bij Excelsior '31: 'Had een hero&#239;sche avond kunnen worden'",
           "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/ajax-speelt-voor-oplaadtijd-goal-tegen-getafe-kan-100x-de-inzet-opleveren",
-          "publishedDate": "Thu, 17 Dec 2026 02:00:00 GMT",
-          "description": "ADVERTORIAL – De competitiefase van de Conference League eindigt voor Ajax donderdagavond met een thuiswedstrijd tegen Getafe. In de Johan Cruijff Arena staat nog veel op het spel, voor Ajax gaat het ..."
+          "url": "https://www.vi.nl/nieuws/trots-overheerst-bij-excelsior-31-had-een-heroische-avond-kunnen-worden",
+          "publishedDate": "Thu, 17 Dec 2026 12:45:00 GMT",
+          "description": "Excelsior '31 heeft donderdag met opgeheven hoofd het KNVB-bekertoernooi verlaten. De Derdedivisionist uit Rijssen was na de uitschakeling van ADO Den Haag dicht bij een nieuwe stunt, maar NEC was net"
+        },
+        {
+          "title": "NEC knoeit erop los in bekerduel tegen Excelsior'31 en staat halverwege achter",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/nec-knoeit-erop-los-in-bekerduel-tegen-excelsior-31-en-90834349",
+          "publishedDate": "Wed, 16 Dec 2026 22:36:00 GMT",
+          "description": "NEC is erop gebrand om na de winterstop op drie fronten mee te blijven strijden. Een overwinning vanavond in het bekertoernooi is dan noodzakelijk. NEC speelt uit bij Excelsior'31 in Rijssen."
         }
       ]
     },
     {
-      "keyword": "lelystad",
+      "keyword": "conference league",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Ook in 2027 geen Dodenherdenking bij nieuwe monument in Lelystad",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/ook-in-2027-geen-dodenherdenking-bij-nieuwe-monument-in-90830922",
-          "publishedDate": "Thu, 17 Dec 2026 10:24:00 GMT",
-          "description": "De nieuwe herdenkingsplek aan het Zilverpark in Lelystad is ook bij de eerstvolgende Dodenherdenking op 4 mei niet klaar."
+          "title": "Ajax naar tussenronde Conference League: Getafe draait het helemaal om, slaande Tolu krijgt vroeg rood",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/voetbal/ajax-naar-tussenronde-conference-league-getafe-draait-het-helemaal-om-slaande-tolu-krijgt-vroeg-rood~a49ddd089/",
+          "publishedDate": "Thu, 17 Dec 2026 15:42:00 GMT",
+          "description": "Ajax is, net als bijna zeven jaar geleden, heel lelijk in de val van Getafe gelopen. Door een wereldgoal van Aaron Bouwman leek het een vroege rode kaart van Tolu boven te komen, maar door late tegeng ..."
         },
         {
-          "title": "Stroomnet in Lelystad is rond etenstijd 59 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/lelystad/stroomnet-in-lelystad-is-rond-etenstijd-59-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a375748d2/",
-          "publishedDate": "Thu, 17 Dec 2026 09:34:00 GMT",
-          "description": "Inwoners van de gemeente Lelystad gebruiken tussen 18.00 en 19.00 uur de meeste stroom. Tijdens die avondspits gaat er in een woonbuurt op het drukste moment 59 procent meer stroom door de kabels dan ..."
+          "title": "FC Twente profiteert van misstap Ajax en slaat tussenronde over in de Conference League",
+          "source": "Voetbalzone",
+          "url": "https://www.voetbalzone.nl/nieuws/fc-twente-profiteert-van-misstap-ajax-en-slaat-tussenronde-over-in-de-conference-league/blt7d1c5f961e7ea94e",
+          "publishedDate": "Thu, 17 Dec 2026 15:42:00 GMT",
+          "description": "FC Twente is er op miraculeuze wijze in geslaagd zich bij de beste acht ploegen in de competitiefase van de Conference League te voegen. Doordat Ajax laat ten onder ging tegen Getafe, was een nipte ..."
         },
         {
-          "title": "Ov-ambassadeurs geven gratis reisadvies in Lelystad",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/lelystad/ov-ambassadeurs-geven-gratis-reisadvies-in-lelystad~a85e4563/",
-          "publishedDate": "Thu, 17 Dec 2026 08:34:00 GMT",
-          "description": "De ov-ambassadeurs geven in Lelystad gratis advies over reizen met bus en trein in de wintermaanden. Dinsdag 5 januari is er een inloopspreekuur in FlevoMeer Bibliotheek en donderdag 28 januari in wij ..."
+          "title": "Dit zijn de mogelijke tegenstanders van Ajax in de tussenronde van de Conference League",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/dit-zijn-de-mogelijke-tegenstanders-van-ajax-in-de-tussenronde-van-de-conference-league-2026121722343907873/",
+          "publishedDate": "Thu, 17 Dec 2026 15:35:00 GMT",
+          "description": "Ajax verloor donderdagavond met 1-2 van Getafe in de Johan Cruijff ArenA. Daardoor liep de ploeg rechtstreekse plaatsing voor de achtste finales van de Conference League mis. Ze zullen eerst de tussen ..."
         },
         {
-          "title": "Vernielingen bij basisscholen Lelystad zorgen voor frustratie",
-          "source": "Nationale Onderwijsgids",
-          "url": "https://www.nationaleonderwijsgids.nl/basisonderwijs/vernielingen-bij-basisscholen-lelystad-zorgen-voor-frustratie/",
-          "publishedDate": "Thu, 17 Dec 2026 05:47:00 GMT",
-          "description": "Basisscholen De Windroos en De Boeier in Lelystad zijn getroffen door vernielingen. Bij beide scholen zijn meerdere ramen ingegooid. Dat meldt Omroep Flevoland. Volgens De ..."
+          "title": "Op naar een Belgisch duel in de Conference League? STVV en AA Gent treffen elkaar mogelijk in achtste finales",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/voetbal/op-naar-een-belgisch-duel-in-de-conference-league-stvv-en-aa-gent-treffen-elkaar-mogelijk-in-achtste-finales~aba19ea8/",
+          "publishedDate": "Thu, 17 Dec 2026 15:27:00 GMT",
+          "description": "Krijgen we een Belgisch onderonsje in de Conference League? Als de loting in januari wat meezit, zou het zomaar kunnen dat STVV en AA Gent in de achtste finales tegenover elkaar staan."
         },
         {
-          "title": "Deadline Lelystad Airport van tafel: besluit opnieuw vertraagd",
-          "source": "Up in the Sky",
-          "url": "https://www.upinthesky.nl/2026/12/17/deadline-lelystad-airport-van-tafel-besluit-opnieuw-vertraagd/",
-          "publishedDate": "Thu, 17 Dec 2026 02:00:00 GMT",
-          "description": "Het kabinet hoeft voorlopig nog geen beslissing te nemen over de natuurvergunning van Lelystad Airport. De Raad van State heeft natuurminister Jaimi van ..."
+          "title": "FC Twente kent mogelijke tegenstanders in achtste finales Conference League",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/fc-twente-kent-mogelijke-tegenstanders-in-achtste-finales-conference-league/ar-AA2jOKRP",
+          "publishedDate": "Thu, 17 Dec 2026 15:21:15 GMT",
+          "description": "FC Twente kent de mogelijke tegenstanders in de achtste finales van de Conference League. De club uit Enschede verzekerde zich dankzij een overwinning op Kairat Almaty van een plek in de top acht en o ..."
         },
         {
-          "title": "Vernielingen bij basisscholen De Windroos en De Boeier in Lelystad",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/vernielingen-bij-basisscholen-de-windroos-en-de-boeier-in-90812273",
-          "publishedDate": "Wed, 16 Dec 2026 23:00:00 GMT",
-          "description": "Bij twee Lelystadse basisscholen zijn ramen ingegooid en bakstenen door ruiten gegooid. Directeur Van Bruinessen meldt dat er mensen binnen waren tijdens hetincident."
+          "title": "Conference League 2026/2027: FC Twente wint van Kairat en grijpt rechtstreeks ticket voor achtste finales Conference League",
+          "source": "Eurosport",
+          "url": "https://www.eurosport.nl/voetbal/uefa-conference-league/2026-2027/conference-league-20262027-fc-twente-wint-van-kairat-en-grijpt-rechtstreeks-ticket-voor-achtste-finales-conference-league_sto23365727/story.shtml",
+          "publishedDate": "Thu, 17 Dec 2026 15:21:00 GMT",
+          "description": "FC Twente heeft zich op de valreep rechtstreeks geplaatst voor de achtste finales van de Conference League. Het won met 1-0 van Kairat Almaty."
         },
         {
-          "title": "T-6 Texan en OV-10 Bronco te zien tijdens “Twilight Thunder” op Lelystad Airport",
-          "source": "Up in the Sky",
-          "url": "https://www.upinthesky.nl/2026/12/13/t-6-texan-en-ov-10-bronco-te-zien-tijdens-twilight-thunder-op-lelystad-airport/",
-          "publishedDate": "Sun, 13 Dec 2026 00:59:00 GMT",
-          "description": "Op zaterdag 19 december vindt onder de noemer Twilight Thunder op Lelystad Airport een uniek luchtvaartevenement plaats. ‘Historische vliegtuigen zullen ..."
+          "title": "Teruglezen | Zo verliep de Conference League-ontknoping met Ajax en FC Twente",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/live-conference-league-fc-twente-en-tiental-van-ajax-verdedigen-voorsprong",
+          "publishedDate": "Thu, 17 Dec 2026 15:02:00 GMT",
+          "description": "Ajax speelt in de afsluitende speelronde van de Conference League tegen Getafe en FC Twente treft Kairat Almaty. Scharen de Nederlandse deelnemers zich bij de top-8 en plaatsen zij zich rechtstreeks v ..."
         },
         {
-          "title": "Prestatieafspraken in Lelystad, meer woningen en verduurzaming",
-          "source": "Bouw en Uitvoering",
-          "url": "https://bouwenuitvoering.nl/actueel/prestatieafspraken-lelystad-2027-centrada/",
-          "publishedDate": "Fri, 11 Dec 2026 07:34:00 GMT",
-          "description": "Prestatieafspraken Lelystad 2027 getekend: Centrada bouwt meer woningen en verduurzaamt 1.200 huurwoningen. Lees wat er verandert."
+          "title": "Tiental van Ajax in slotfase geklopt door Getafe, FC Twente naar achtste finale in Conference League",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/buitenlands-voetbal/nieuws/tiental-van-ajax-in-slotfase-geklopt-door-getafe-fc-twente-naar-achtste-finale-in-conference-league-2026121716424826609/",
+          "publishedDate": "Thu, 17 Dec 2026 14:50:00 GMT",
+          "description": "Ajax en FC Twente hebben donderdagavond de laatste speelronde in de competitiefase van de Conference League gespeeld. FC Twente gaat ten koste van de Amsterdammers rechtstreeks door naar de achtste fi ..."
         },
         {
-          "title": "Vanaf vrijdag negen dagen geen treinen tussen Zwolle en Lelystad: dit moet je weten",
-          "source": "RTV Focus Zwolle",
-          "url": "https://www.rtvfocuszwolle.nl/geen-treinen-zwolle-lelystad-december-2026/",
-          "publishedDate": "Wed, 09 Dec 2026 23:45:00 GMT",
-          "description": "Vanaf vrijdag 11 december rijden er negen dagen geen treinen tussen Zwolle en Lelystad. Dit zijn de vervangende bussen en omreisroutes."
+          "title": "Hoeveel miljoen verdienden Ajax en FC Twente tot nu toe in de Conference League?",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/hoeveel-miljoen-verdienden-ajax-en-fc-twente-tot-nu-toe-in-de-conference-league/ar-AA2jOUTA",
+          "publishedDate": "Thu, 17 Dec 2026 14:43:47 GMT",
+          "description": "Ajax en FC Twente zijn doorgedrongen tot de knock-outfase van de Conference League. De Tukkers mogen de tussenronde zelfs overslaan. Levert dat financieel nu veel op? Een overzicht."
         },
         {
-          "title": "Drie aanhoudingen bij ondermijningsacties Lelystad",
-          "source": "politie.nl",
-          "url": "https://www.politie.nl/nieuws/2026/december/10/drie-aanhoudingen-bij-ondermijningsacties-lelystad.html",
-          "publishedDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-          "description": "In Lelystad zijn tijdens ondermijningsacties drie verdachten aangehouden in verband met de handel in verdovende middelen. Het gaat om zowel soft- als harddrugs. Het betreft aanhoudingen tijdens lossta ..."
+          "title": "Lees terug: gefrustreerd Ajax kukelt uit top-8 Conference League na verlies tegen Getafe",
+          "source": "NH Nieuws",
+          "url": "https://www.nhnieuws.nl/nieuws/366633/lees-terug-gefrustreerd-ajax-kukelt-uit-top-8-conference-league-na-verlies-tegen-getafe",
+          "publishedDate": "Thu, 17 Dec 2026 14:26:00 GMT",
+          "description": "Ajax - Getafe in de Conference League: bij winst is een plek bij de laatste 8 zeker en slaat Ajax de tussenronde over. Volg alles in ons liveblog."
         }
       ]
     },
@@ -246,6 +134,13 @@
           "url": "https://www.ad.nl/economie/strengere-eisen-voor-thuisbatterij-wie-ze-negeert-is-niet-verzekerd-als-er-brand-uitbreekt~a3e1b45b/",
           "publishedDate": "Thu, 10 Dec 2026 08:26:00 GMT",
           "description": "Verzekeraars stellen strenge aanvullende eisen aan thuisbatterijen. Voor exemplaren die meer dan 800 watt terugleveren, is een eigen groep in de meterkast vereist. Wie de nieuwe eisen negeert, is niet ..."
+        },
+        {
+          "title": "EcoFlow Stream AC 5000, per stuk Review",
+          "source": "Tweakers",
+          "url": "https://tweakers.net/productreview/375468/ecoflow-stream-ac-5000-per-stuk.html",
+          "publishedDate": "Thu, 17 Dec 2026 08:04:00 GMT",
+          "description": "De installatie viel me erg mee: de app vond de batterij via Bluetooth, de lokale modus was snel ingesteld en de offici&#235;le Home Assistant-integratie kan meer dan beloofd. Het belangrijkste aandachtspun ..."
         },
         {
           "title": "Duizenden huishoudens dreigen verzekering tegen brand te verliezen door dit apparaat",
@@ -276,13 +171,6 @@
           "description": "Voetbalvereniging Sparta Nijkerk nam zaterdag 12 december een batterij in gebruik op het eigen sportcomplex. Het bestuur stond daar stil bij, samen met de leverancier, vrijwilligers en sponsoren. Met."
         },
         {
-          "title": "Wethouder verdedigt batterij van 3 ton voor nieuw Hanze College in Oosterhout: ‘Aankoop voordeliger dan huur of lease’",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/brabant/wethouder-verdedigt-batterij-van-3-ton-voor-nieuw-hanze-college-in-oosterhout-aankoop-voordeliger-dan-huur-of-lease~a81c81e8/",
-          "publishedDate": "Fri, 11 Dec 2026 04:03:00 GMT",
-          "description": "Is er een ‘batterijpakket’ nodig voor het nieuwe Hanze College in Oosterhout? Zijn er andere alternatieven, vroeg raadslid Mirjam de Wit (LOeS) in de raadsvergadering over een extra bouwkrediet voor d ..."
-        },
-        {
           "title": "Nieuwe batterij voor je e-bike kost honderden euro's: zo stel je vervanging langer uit",
           "source": "Redactie24",
           "url": "https://www.redactie24.be/wielrennen/nieuwe-batterij-voor-je-e-bike-kost-honderden-euros-zo-stel-je-vervanging-langer-uit-195551",
@@ -297,87 +185,87 @@
           "description": "Wie regelmatig lange trainingen met een Apple Watch bijhoudt, weet waarschijnlijk dat dit heel wat batterij kan kosten. Vooral het voortdurend registreren van je hartslag en gps-locatie vraagt energie ..."
         },
         {
-          "title": "Waarom je jouw EV-batterij niet telkens tot 100% moet opladen",
-          "source": "autoscout24",
-          "url": "https://www.autoscout24.nl/informeren/autonieuws/waarom-je-jouw-ev-batterij-niet-telkens-tot-100-moet-opladen/",
-          "publishedDate": "Mon, 09 Sep 2024 17:00:00 GMT",
-          "description": "Als je thuis een laadpunt hebt, moet je oppassen dat het geen automatisme wordt om na elke elektrische autorit in te pluggen. Want EV-batterijen houden er niet van om lange tijd (bijna) vol te zitten."
+          "title": "Zo ver rijdt je EV nog met een lege batterij",
+          "source": "Autofans",
+          "url": "https://autofans.be/nl/nieuws/tech/59070-zo-ver-rijdt-je-ev-nog-met-een-lege-batterij",
+          "publishedDate": "Tue, 23 Sep 2025 07:31:00 GMT",
+          "description": "Heel wat benzine- en dieselrijders hebben het al gedaan: blijven rijden wanneer de meter op 0 staat. Want er zit ‘nog wel wat in de leidingen’, toch? Maar geldt hetzelfde bij een EV?"
         }
       ]
     },
     {
-      "keyword": "servië",
+      "keyword": "real ávila - real madrid",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Verwoeste Servische explosievenfabriek had een sleutelrol in de Europese defensie-industrie. Munitie maken wordt lastiger en duurder",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/16/verwoeste-servische-explosievenfabriek-had-een-sleutelrol-in-de-europese-defensie-industrie-munitie-maken-wordt-lastiger-en-duurder-a4943925",
-          "publishedDate": "Wed, 16 Dec 2026 06:13:00 GMT",
-          "description": "Gevolgen explosie Servi&#235;: De ontplofte explosievenfabriek in Servi&#235; produceerde als een van de weinige in Europa TNT, een essentieel element voor munitie. Nu de fabriek verwoest is, zal het gebrek aan ..."
+          "title": "Denzel Dumfries maakt eerste goal voor Real Madrid en draagt bij aan zuinige bekerzege op vierdeklasser",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/voetbal/denzel-dumfries-maakt-eerste-goal-voor-real-madrid-en-draagt-bij-aan-zuinige-bekerzege-op-vierdeklasser~a786afd8/",
+          "publishedDate": "Thu, 17 Dec 2026 01:52:00 GMT",
+          "description": "Het ging niet vanzelf, maar Real Madrid is een ronde verder gekomen in de Spaanse beker. Tegen Real &#193;vila, een club die uitkomt op het vierde niveau van Spanje, eindigde het in 1-3 voor de Koninklijke ..."
         },
         {
-          "title": "Ramp bij munitiefabriek Servi&#235; slaat gat in productie explosieven die cruciaal zijn voor Europese herbewapening",
-          "source": "Het Parool",
-          "url": "https://www.parool.nl/wereld/ramp-bij-munitiefabriek-servie-slaat-gat-in-productie-explosieven-die-cruciaal-zijn-voor-europese-herbewapening~bf5b972e/",
-          "publishedDate": "Tue, 15 Dec 2026 18:59:00 GMT",
-          "description": "De explosies bij een munitiefabriek in Servi&#235; hebben een slag toegebracht aan de fabricage van militaire explosieven die cruciaal zijn voor de Europese herbewapening."
+          "title": "Denzel Dumfries maakt eerste goal voor Real Madrid bij simpele bekerzege",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6420290/denzel-dumfries-maakt-eerste-goal-voor-real-madrid-bij-simpele-bekerzege.html",
+          "publishedDate": "Thu, 17 Dec 2026 01:49:00 GMT",
+          "description": "Denzel Dumfries heeft donderdag voor het eerst gescoord voor Real Madrid. De Nederlander opende de score bij de 1-3-bekerzege op Real &#193;vila CF."
         },
         {
-          "title": "Meer explosieven in fabriek dan toegestaan, zegt directeur na grote ramp in Servi&#235;",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/buitenland/meer-explosieven-in-fabriek-dan-toegestaan-zegt-directeur-na-grote-ramp-in-servie~b0130e76/",
-          "publishedDate": "Tue, 15 Dec 2026 13:16:00 GMT",
-          "description": "De explosievenfabriek die dit weekend in Servi&#235; ontplofte, voldeed niet aan de eisen. Dat zegt directeur Stanoje Biocanin dinsdag. Hij zou het ministerie van Defensie al langer om een verhuizing van d ..."
+          "title": "Dumfries schiet met links eerste goal voor Real Madrid binnen in bekerduel",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/video/productie/dumfries-met-zijn-eerste-voor-real-madrid-15404249",
+          "publishedDate": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "description": "De rechtsback begon in de basis bij Real Madrid in het bekerduel met Real &#193;vila. De Cope del Rey kijk je bij Ziggo Sport!"
         },
         {
-          "title": "Servi&#235;rs rouwen en doneren bloed en goederen na ramp met explosievenfabriek: ‘Ik kreeg een glimlach op mijn gezicht door de enorme solidariteit’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/15/serviers-rouwen-en-doneren-bloed-en-goederen-na-ramp-met-explosievenfabriek-ik-kreeg-een-glimlach-op-mijn-gezicht-door-de-enorme-solidariteit-a4943821",
-          "publishedDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "description": "Ramp explosievenfabriek Servi&#235;: Servi&#235; is in nationale rouw na de dodelijke explosies bij een springstoffenfabriek in het plaatsje Baric, nabij Belgrado. Op grote schaal worden hulpgoederen, geld en b ..."
+          "title": "Dumfries draagt met eerste treffer voor Real bij aan bekerzege",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/dumfries-draagt-met-eerste-treffer-voor-real-bij-aan-bekerzege/ar-AA2jO1hi",
+          "publishedDate": "Thu, 17 Dec 2026 14:18:13 GMT",
+          "description": "Denzel Dumfries heeft donderdagavond zijn eerste doelpunt gemaakt in het shirt van Real Madrid. De Oranje-international was in het Copa del Rey-duel met Real &#193;vila al na vijf minuten trefzeker voor de ..."
         },
         {
-          "title": "Explosie munitiefabriek brengt oud zeer boven in Servi&#235;: verkiezingswinnaar Studentenlijst onder druk",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/explosie-munitiefabriek-brengt-oud-zeer-boven-in-servie-verkiezingswinnaar-studentenlijst-onder-druk~b60314d4/",
-          "publishedDate": "Mon, 14 Dec 2026 13:32:00 GMT",
-          "description": "De reusachtige explosies in Servi&#235; zetten grote druk op de progressieve Studentenlijst, die in oktober de verkiezingen won. Terwijl die partij treuzelt bij het vormen van een regering, pakt het oude r ..."
+          "title": "Dumfries betaalt vertrouwen direct terug en maakt zijn eerste voor Real Madrid",
+          "source": "Voetbalzone on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/dumfries-betaalt-vertrouwen-direct-terug-en-maakt-zijn-eerste-voor-real-madrid/ar-AA2jOvjT",
+          "publishedDate": "Thu, 17 Dec 2026 13:57:54 GMT",
+          "description": "Real Madrid heeft donderdag uitstekende zaken gedaan. De ploeg van Jos&#233; Mourinho won met 1-3 van vierde divisionist Real &#193;vila. Denzel Dumfries scoorde namens de bezoekers. Bij Real Madrid mocht Dumfr ..."
         },
         {
-          "title": "Inwoners verwoest dorp Servi&#235; kort naar huis, gebied nog niet veilig",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2643815-inwoners-verwoest-dorp-servie-kort-naar-huis-gebied-nog-niet-veilig",
-          "publishedDate": "Mon, 14 Dec 2026 05:56:00 GMT",
-          "description": "De inwoners mogen vanmiddag onder begeleiding kort naar huis om wat spullen te halen, maar moeten weer vertrekken vanwege het gevaar."
+          "title": "Praat mee op VP: Real &#193;vila – Real Madrid",
+          "source": "Voetbalprimeur",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2171277/praat-mee-op-vp-real-avila-real-madrid.html",
+          "publishedDate": "Thu, 17 Dec 2026 11:51:00 GMT",
+          "description": "Real Madrid begint donderdagavond aan het Spaanse bekertoernooi met een uitwedstrijd tegen Real &#193;vila. De wedstrijd begint om 21.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur ..."
         },
         {
-          "title": "Von der Leyen: 60 miljoen euro voor wederopbouw Servi&#235;",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/artikel/von-der-leyen-60-miljoen-euro-voor-wederopbouw-servie",
-          "publishedDate": "Thu, 17 Dec 2026 09:24:00 GMT",
-          "description": "De Europese Commissie stelt 60 miljoen euro beschikbaar aan Servi&#235; voor herstel en wederopbouw na de explosie in een munitiefabriek in het dorp Barič, afgelopen zaterdag. Dat heeft voorzitter Ursula v ..."
+          "title": "TODOS LOS GOLES: Real &#193;vila vs Real Madrid | Copa del Rey",
+          "source": "beIN SPORTS",
+          "url": "https://www.beinsports.com/es-us/football/copa-del-rey/articles/todos-los-goles-real-%C3%A1vila-vs-real-madrid-copa-del-rey-2026-12-17",
+          "publishedDate": "Thu, 17 Dec 2026 11:03:00 GMT",
+          "description": "El Real Madrid comenz&#243; con el pie derecho su participaci&#243;n en la Copa del Rey. Los dirigidos por Jos&#233; Mourinho superaron por 3-1 a un combativo Real &#193;vila en el Estadio Municipal Adolfo Su&#225;rez. Aunque ..."
         },
         {
-          "title": "Europese steun voor Servi&#235; na explosie in wapenfabriek",
-          "source": "NPO Radio 1",
-          "url": "https://www.nporadio1.nl/fragmenten/nos-met-het-oog-op-morgen/01a280b8-6020-7148-a051-b120b16b9ba7/2026-12-16-europese-steun-voor-servie-na-explosie-in-wapenfabriek",
-          "publishedDate": "Wed, 16 Dec 2026 15:01:00 GMT",
-          "description": "De voorzitter van de Europese Commissie, Ursula von der Leyen, gaat naar Servi&#235;. Ze bezoekt het land morgen. Na de enorme explosie van afgelopen zaterdag vroeg Servi&#235; de EU officieel om hulp."
+          "title": "Copa del Rey: waar kun je Real &#193;vila - Real Madrid kijken? Tv-zender, livestream en aftraptijd",
+          "source": "news.bet365",
+          "url": "https://news.bet365.nl/nl-nl/article/copa-del-rey-waar-kun-je-real-avila-real-madrid-kijken-tv-zender-livestream-en-aftraptijd/2026121711170464246",
+          "publishedDate": "Thu, 17 Dec 2026 03:17:00 GMT",
+          "description": "De aftrap van Real &#193;vila - Real Madrid staat vanavond gepland voor 21.00 uur. De wedstrijd wordt gespeeld in het Estadio Municipal Adolfo Su&#225;rez in &#193;vila, dat plaats biedt aan ongeveer 6.000 ..."
         },
         {
-          "title": "Brussel brengt hulp aan Servi&#235; in kaart na explosie",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/buitenland/brussel-brengt-hulp-aan-servie-in-kaart-na-explosie",
-          "publishedDate": "Wed, 16 Dec 2026 05:24:00 GMT",
-          "description": "Na een explosie in een munitiefabriek in Servi&#235; vielen zeker veertien doden en honderden gewonden. Brussel co&#246;rdineert hulp en stuurt steunverleners."
+          "title": "Real &#193;vila vs Real Madrid voorspelling, tips en odds | Copa del Rey",
+          "source": "Eurosport",
+          "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/real-avila-vs-real-madrid-voorspelling-tips-en-odds-17-12-26/",
+          "publishedDate": "Tue, 15 Dec 2026 10:43:00 GMT",
+          "description": "Real Madrid won drie van de laatste vijf wedstrijden, speelde &#233;&#233;n keer gelijk en verloor &#233;&#233;n keer, een 2-1 nederlaag thuis tegen Alav&#233;s op 28 november. Daarna volgden zeges op Real Sociedad (4-0) en ..."
         },
         {
-          "title": "Servi&#235; vraagt Europese Unie om hulp na explosie munitiefabriek",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/buitenland/servie-vraagt-europese-unie-om-hulp-na-explosie-munitiefabriek",
-          "publishedDate": "Tue, 15 Dec 2026 02:50:00 GMT",
-          "description": "Na de explosie in een Servische munitiefabriek, met 14 doden en ruim 1700 gewonden, is EU-hulp ingeschakeld. De oorzaak is nog onbekend."
+          "title": "Spaanse vierdeklasser viert feest na loting tegen Real Madrid",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/video/productie/spaanse-vierdeklasser-viert-feest-na-loting-tegen-real-madrid-15242098",
+          "publishedDate": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "description": "De Spaanse derdeklasser Real &#193;vila beleeft een waar bekersprookje, met als ultieme beloning een droomaffiche tegen Real Madrid. Tijdens de loting is het nagelbijten, maar zodra hun tegenstander bekend ..."
         }
       ]
     },
@@ -458,234 +346,6 @@
       ]
     },
     {
-      "keyword": "alexander merkx",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Caravanverkoper Alexander Merkx uit Hapert verliest meteen op WK darts en kan terug naar huis",
-          "source": "ED.nl",
-          "url": "https://www.ed.nl/sport-regio/caravanverkoper-alexander-merkx-uit-hapert-verliest-meteen-op-wk-darts-en-kan-terug-naar-huis~ac79e2ec/",
-          "publishedDate": "Tue, 15 Dec 2026 09:20:00 GMT",
-          "description": "Vaste podiumklant Aniek van Alphen jaagt op dat ene grote succes dat haar toekomt: ‘Ik ben goed, niet op mijn allerbest, maar wel gewoon supergoed’ Bikkelhard, gedreven en zelfbewust leert Tim Verbaan ..."
-        },
-        {
-          "title": "Teruglezen WK darts | Searle wint bijzondere thriller tegen Sykes",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/darts/6419940/teruglezen-wk-darts-searle-wint-bijzondere-thriller-tegen-sykes.html",
-          "publishedDate": "Tue, 15 Dec 2026 04:42:00 GMT",
-          "description": "Welkom in dit liveblog! Hier houden we je op de hoogte van de vijfde speeldag van het WK darts. Veel plezier! Justin Hood schreef vorig jaar bijna dartsgeschiedenis. De Engelsman zorgde er in zijn par ..."
-        },
-        {
-          "title": "Engelsman stunt en schakelt Jonny Clayton uit, 17-jarig talent brengt publiek in extase met zege bij debuut",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/darts/engelsman-stunt-en-schakelt-jonny-clayton-uit-17-jarig-talent-brengt-publiek-in-extase-met-zege-bij-debuut~aef7bc0f/",
-          "publishedDate": "Mon, 14 Dec 2026 16:32:00 GMT",
-          "description": "De eerste sensatie op het WK darts: Jonny Clayton, de nummer 5 van de wereld, is uitgeschakeld in de eerste ronde. De Welshman verloor dinsdagavond van de Engelsman Joe Hunt, 84ste op de wereldranglij ..."
-        },
-        {
-          "title": "Nederlandse darter (32) krijgt stortvloed aan haatberichten na uitschakeling op WK: 'Je ziet eruit als 60'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/darts/nieuws/nederlandse-darter-32-krijgt-stortvloed-aan-haatberichten-na-uitschakeling-op-wk-je-ziet-eruit-als-60-2026121617530262719/",
-          "publishedDate": "Wed, 16 Dec 2026 11:29:00 GMT",
-          "description": "Alexander Merkx vloog dinsdag al in de eerste ronde uit het WK darts, maar daar bleef het niet bij. De Nederlander kreeg na zijn nederlaag een stortvloed aan nare berichten over zich heen. Zelf besloo ..."
-        },
-        {
-          "title": "Brabantse darter krijgt haatreacties van gokkers na vroege exit: ‘30 jaar? Je ziet eruit als 60! Ga een andere sport doen’",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/regiosport/brabantse-darter-krijgt-haatreacties-van-gokkers-na-vroege-exit-30-jaar-je-ziet-eruit-als-60-ga-een-andere-sport-doen~ae11e8d02/",
-          "publishedDate": "Wed, 16 Dec 2026 09:00:00 GMT",
-          "description": "Voor darter Alexander Merkx uit Hapert zat het WK darts er al snel op. In de eerste ronde werd hij met 3-0 geklopt door Alan Soutar. En dat vond niet alleen de Brabantse darter zelf heel vervelend. Vi ..."
-        },
-        {
-          "title": "Alexander Merkx verliest drie keer beslissende leg en ligt uit WK darts",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/alexander-merkx-uitgeschakeld-wk-darts-alan-soutar",
-          "publishedDate": "Tue, 15 Dec 2026 19:56:00 GMT",
-          "description": "Alexander Merkx is dinsdagmiddag uitgeschakeld in de eerste ronde van het WK darts in Londen. De enige Nederlander die dinsdag in actie kwam, verloor met ..."
-        },
-        {
-          "title": "Voormalig halve finalist ontsnapt in knotsgek duel op WK darts na stortvloed aan gemiste matchdarts",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/darts/nieuws/voormalig-halve-finalist-ontsnapt-in-knotsgek-duel-op-wk-darts-na-stortvloed-aan-gemiste-matchdarts-2026121415473774241/",
-          "publishedDate": "Tue, 15 Dec 2026 09:28:00 GMT",
-          "description": "Op de vijfde dag van het WK darts speelde Nederlander Alexander Merkx. De 31-jarige darter nam het in de eerste ronde op tegen de ervaren Schot Alan Soutar, hij ging kansloos onderuit. Ook voormalig m ..."
-        },
-        {
-          "title": "dinsdag om 16:35 • Aangepast gisteren (16 december) om 07:25",
-          "source": "Omroep Brabant",
-          "url": "https://www.omroepbrabant.nl/nieuws/6039070/alexander-merkx-doet-niet-onder-voor-alan-soutar-maar-verliest-op-wk-darts",
-          "publishedDate": "Tue, 15 Dec 2026 07:35:00 GMT",
-          "description": "Alexander Merkx is er niet in geslaagd om de tweede ronde van het WK darts in Londen te bereiken. De 32-jarige darter uit Hapert verloor in Alexandra Palace met 3-0 van de Schot Alan Soutar."
-        },
-        {
-          "title": "Programma WK darts dinsdag 15 december, Alexander Merkx kan duel met Gerwyn Price verdienen",
-          "source": "Dartfreakz",
-          "url": "https://www.dartfreakz.nl/pdc2/programma-wk-darts-dinsdag-15-december-alexander-merkx-kan-duel-met-gerwyn-price-verdienen",
-          "publishedDate": "Mon, 14 Dec 2026 22:59:00 GMT",
-          "description": "Alexander Merkx speelt dinsdag tegen Alan Soutar op het WK darts. Bekijk de speelvolgorde, de aanvangstijden en waar je beide sessies live volgt."
-        },
-        {
-          "title": "WK darts 2027 dag 5: tv-gids, programma, odds van wedstrijden eerste ronde op dinsdag 15 december",
-          "source": "news.bet365",
-          "url": "https://news.bet365.nl/nl-nl/article/wk-darts-2027-dag-5-tv-gids-programma-odds-van-wedstrijden-eerste-ronde-op-dinsdag-15-december/2026120914455665539",
-          "publishedDate": "Wed, 09 Dec 2026 07:00:00 GMT",
-          "description": "Het WK darts 2027 is op dinsdag 15 december aangekomen op de vijfde dag. Daarin staan weer aardig wat wedstrijden op het programma, maar voor een landgenoot hebben we een vergrootglas nodig. Toch ..."
-        }
-      ]
-    },
-    {
-      "keyword": "benzine",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Europa stemt voor: toch benzine- en dieselauto’s na 2035",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/auto/europa-stemt-voor-toch-benzine-en-dieselautos-na-2035~ad881bb9/",
-          "publishedDate": "Wed, 16 Dec 2026 02:44:00 GMT",
-          "description": "Het Europees Parlement wil af van het strenge verbod op nieuwe benzine- en dieselauto's vanaf 2035. Een meerderheid stemde dinsdag v&#243;&#243;r versoepeling van de regels, waardoor de verbrandingsmotor mogeli ..."
-        },
-        {
-          "title": "Elektrisch of benzine? Dit is het goedkoopst bij nieuw en tweedehands",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/auto/elektrisch-of-benzine-dit-is-het-goedkoopst-bij-nieuw-en-tweedehands~a8cf9175e/",
-          "publishedDate": "Fri, 04 Dec 2026 01:57:00 GMT",
-          "description": "De elektrische auto is aan een flinke opmars bezig, maar het Nederlandse wagenpark bestaat nog altijd voor het grootste gedeelte uit benzineauto’s. Als je alle vaste lasten van een EV en een benzineau ..."
-        },
-        {
-          "title": "Benzine en diesel opnieuw fors goedkoper op Cura&#231;ao",
-          "source": "Curacao.nu",
-          "url": "https://www.curacao.nu/nieuws/economie/100004/benzine-en-diesel-opnieuw-fors-goedkoper-op-curacao",
-          "publishedDate": "Thu, 17 Dec 2026 09:27:00 GMT",
-          "description": "WILLEMSTAD – Automobilisten op Cura&#231;ao gaan het nieuwe jaar in met aanzienlijk lagere brandstofprijzen. Vanaf dinsdag 29 december daalt de prijs van benzine met bijna 28 cent per liter naar ruim 2,2.."
-        },
-        {
-          "title": "Benzine tanken opnieuw goedkoper, prijs zakt naar laagste niveau sinds maart",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/economie/benzine-tanken-opnieuw-goedkoper-prijs-zakt-naar-laagste-niveau-sinds-maart~a634e96a/",
-          "publishedDate": "Thu, 17 Dec 2026 02:02:00 GMT",
-          "description": "Benzine tanken wordt goedkoper. De offici&#235;le maximumprijs voor benzine 95 (E10) zakt vrijdag naar 1,77 euro per liter, een daling van 2,9 eurocent, meldt de FOD Economie. De benzineprijs komt zo op ..."
-        },
-        {
-          "title": "Benzine tanken wordt goedkoper",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/shorts/productie/benzine-tanken-wordt-goedkoper",
-          "publishedDate": "Wed, 16 Dec 2026 16:00:00 GMT",
-          "description": "Benzine wordt vanaf vrijdag goedkoper door dalende prijzen op de internationale markten. De maximumprijs voor benzine 95 zakt naar 1,77 euro per liter, het laagste niveau sinds half maart."
-        },
-        {
-          "title": "EU-parlement stemt voor: toch benzine- en dieselauto’s na 2035",
-          "source": "AutoWeek",
-          "url": "https://www.autoweek.nl/autonieuws/artikel/eu-parlement-stemt-voor-toch-benzine-en-dieselautos-na-2035/",
-          "publishedDate": "Tue, 15 Dec 2026 08:04:00 GMT",
-          "description": "Het Europees Parlement wil af van het strenge verbod op nieuwe benzine- en dieselauto's vanaf 2035. Een meerderheid stemde dinsdag v&#243;&#243;r versoepeling van de regels, waardoor de verbrandingsmotor mogeli ..."
-        },
-        {
-          "title": "2027 wordt laatste jaar van goedkope benzine en diesel",
-          "source": "eGear.be",
-          "url": "https://www.egear.be/benzine-2027/",
-          "publishedDate": "Mon, 14 Dec 2026 04:40:00 GMT",
-          "description": "Als je recent nog hebt getankt, heb je allicht niet het gevoel dat brandstof goedkoop is, maar door ETS2 komen er sterke prijsstijgingen aan ..."
-        },
-        {
-          "title": "De afgelopen negen maanden was benzine niet zo goedkoop als nu",
-          "source": "AutoWeek",
-          "url": "https://www.autoweek.nl/autonieuws/artikel/benzineprijs-op-laagste-niveau-in-negen-maanden/",
-          "publishedDate": "Mon, 14 Dec 2026 03:19:00 GMT",
-          "description": "Benzine is duur, maar is wel goedkoper dan het lang is geweest. De gemiddelde landelijke adviesprijs van een liter benzine ligt op het laagste niveau in negen maanden."
-        },
-        {
-          "title": "Tanken opnieuw goedkoper: prijzen benzine en diesel verder gedaald",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/infrastructuur/verkeer/artikelen/benzine-diesel-brandstofprijzen-tanken-goedkoper-olieprijzen",
-          "publishedDate": "Sat, 12 Dec 2026 01:58:00 GMT",
-          "description": "De adviesprijzen voor benzine en diesel aan de Nederlandse pomp zijn zaterdag verder gedaald. Door de dalende olieprijzen betalen automobilisten aanzienlijk minder voor een liter brandstof dan enkele ..."
-        },
-        {
-          "title": "Amerikaanse prijzen dalen in november door goedkopere benzine, maar boodschappen stijgen",
-          "source": "amigoearuba.com",
-          "url": "https://amigoearuba.com/amerikaanse-inflatie-november-2026-benzine-kerninflatie/",
-          "publishedDate": "Thu, 10 Dec 2026 07:28:00 GMT",
-          "description": "De consumentenprijzen in de Verenigde Staten zijn in november 2026 met 0,1 procent gedaald ten opzichte van oktober. Goedkopere benzine trok het ..."
-        }
-      ]
-    },
-    {
-      "keyword": "real ávila - real madrid",
-      "trafficLabel": "5K+",
-      "articles": [
-        {
-          "title": "Real &#193;vila - Real Madrid EN VIVO | Mbapp&#233; hoy en directo en Copa del Rey",
-          "source": "Marca",
-          "url": "https://www.marca.com/mx/futbol/real-avila-r-madrid/2026/12/17/01_0105_20261217_7101_186-directo.html",
-          "publishedDate": "Thu, 17 Dec 2026 12:04:00 GMT",
-          "description": "Real &#193;vila vs Real Madrid EN VIVO: Minuto a minuto del partido de los Merengues de Jos&#233; Mourinho hoy en los dieciseisavos de final de la Copa del Rey 2026-27; conoce cu&#225;ndo juegan, a qu&#233; hora comienza ..."
-        },
-        {
-          "title": "&#193;vila - Real Madrid, en directo",
-          "source": "RTVE",
-          "url": "https://www.rtve.es/deportes/20261217/avila-real-madrid-directo-hoy-partido-copa-rey-resumen-resultado-goles/17356498.shtml",
-          "publishedDate": "Thu, 17 Dec 2026 12:00:00 GMT",
-          "description": "Real &#193;vila y Real Madrid disputan este jueves en el Estadio Adolfo S&#250;arez la eliminatoria a partido &#250;nico de dieciseisavos de final de la Copa del Rey donde los blancos quieren evitar sorpresas ante ..."
-        },
-        {
-          "title": "Praat mee op VP: Real &#193;vila – Real Madrid",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2171277/praat-mee-op-vp-real-avila-real-madrid.html",
-          "publishedDate": "Thu, 17 Dec 2026 11:51:00 GMT",
-          "description": "Real Madrid begint donderdagavond aan het Spaanse bekertoernooi met een uitwedstrijd tegen Real &#193;vila. De wedstrijd begint om 21.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur ..."
-        },
-        {
-          "title": "Canal y horario del Real &#193;vila - Real Madrid: d&#243;nde ver por TV este partido de la Copa del Rey de f&#250;tbol",
-          "source": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/horarios/futbol/20261216/1004263988/horario-canal-ver-tv-avila-real-madrid-copa-rey.html",
-          "publishedDate": "Thu, 17 Dec 2026 11:03:00 GMT",
-          "description": "El conjunto blanco hace su debut contra el Real &#193;vila, de Segunda Federaci&#243;n, en los dieciseisavos de final de la Copa del Rey 26-27. El Real Madrid de Jos&#233; Mourinho ..."
-        },
-        {
-          "title": "Alineaciones confirmadas de &#193;vila y Real Madrid hoy, dieciseisavos de Copa del Rey",
-          "source": "ElDesmarque",
-          "url": "https://www.eldesmarque.com/futbol/copa-del-rey/20261217/alineaciones-confirmadas-avila-real-madrid-copa-rey_18_020998260.html",
-          "publishedDate": "Thu, 17 Dec 2026 10:52:00 GMT",
-          "description": "Real &#193;vila y Real Madrid se ven las caras este jueves en el duelo de dieciseisavos de la Copa del Rey . El Estadio Municipal Adolfo Su&#225;rez ser&#225; test ..."
-        },
-        {
-          "title": "Partido Real Madrid vs Real &#193;vila EN VIVO HOY por la Copa del Rey 2026 v&#237;a ESPN",
-          "source": "La Rep&#250;blica",
-          "url": "https://larepublica.pe/deportes/2026/12/17/real-madrid-vs-real-avila-en-vivo-por-la-copa-del-rey-via-espn-1021984",
-          "publishedDate": "Thu, 17 Dec 2026 06:23:00 GMT",
-          "description": "El equipo de Kylian Mbapp&#233; y Vin&#237;cus J&#250;nior debuta en el torneo ante un rival de la cuarta divisi&#243;n. Sigue la transmisi&#243;n del Real Madrid vs Real &#193;vila."
-        },
-        {
-          "title": "Real &#193;vila vs Real Madrid EN VIVO HOY: alineaciones, d&#243;nde ver y detalles | Copa del Rey 2026-27",
-          "source": "Extra",
-          "url": "https://www.extra.ec/noticia/deportes/real-avila-vs-real-madrid-vivo-hoy-alineaciones-ver-detalles-copa-rey-2026-27-171168.html",
-          "publishedDate": "Thu, 17 Dec 2026 06:14:00 GMT",
-          "description": "Real &#193;vila busca dar el golpe ante Real Madrid por los dieciseisavos de final de la Copa del Rey. Conoce los horarios y d&#243;nde ver el partido EN VIVO ..."
-        },
-        {
-          "title": "Real &#193;vila vs Real Madrid: Ver EN VIVO y GRATIS el resultado de la transmisi&#243;n de la COPA DEL REY 2026; marcador online y por internet",
-          "source": "TV Azteca",
-          "url": "https://www.tvazteca.com/aztecadeportes/futbol-internacional/real-avila-vs-real-madrid-ver-en-vivo-y-gratis-el-resultado-de-la-transmision-de-la-copa-del-rey-2026-marcador-online-y-por-internet/",
-          "publishedDate": "Thu, 17 Dec 2026 05:39:00 GMT",
-          "description": "El Real Madrid se meter&#225; a la cancha del Real &#193;vila en punto de las 14:00 horas, tiempo del centro de M&#233;xico, para este duelo en el que se juega su pase a los Octavos de Final de la Copa del Rey, un ..."
-        },
-        {
-          "title": "D&#243;nde mirar Real &#193;vila contra Real Madrid EN VIVO hoy por Copa del Rey: canales y alineaciones",
-          "source": "DEPORTES TELEVICENTRO",
-          "url": "https://www.deportestvc.com/futbol-internacional/donde-mirar-real-avila-contra-real-madrid-en-vivo-hoy-por-copa-del-rey-canales-alineaciones-2026-12-17",
-          "publishedDate": "Thu, 17 Dec 2026 04:45:00 GMT",
-          "description": "Real &#193;vila contra Real Madrid en vivo por el pase a octavos de la Copa del Rey. Revisa a qu&#233; hora juegan, el canal de TV y las bajas del equipo de Mourinho."
-        },
-        {
-          "title": "Real &#193;vila vs Real Madrid EN VIVO: hora y d&#243;nde ver el partido de Copa del Rey",
-          "source": "Televicentro",
-          "url": "https://www.televicentro.com/real-avila-vs-real-madrid-en-vivo-hora-y-donde-ver-el-partido-de-copa-del-rey-2026-12-17",
-          "publishedDate": "Thu, 17 Dec 2026 04:05:00 GMT",
-          "description": "Real Madrid visita al Real &#193;vila por la Copa del Rey. Conozca el horario en Honduras y d&#243;nde ver el partido en televisi&#243;n y por internet."
-        }
-      ]
-    },
-    {
       "keyword": "hypotheekfraude",
       "trafficLabel": "5K+",
       "articles": [
@@ -758,6 +418,234 @@
           "url": "https://www.standaard.be/economie/makelaar-uit-westerlo-betrokken-bij-hypotheekfraude-in-nederland/46667587.html",
           "publishedDate": "Fri, 02 Jul 2010 00:17:00 GMT",
           "description": "Aan het hoofd van de hypotheekfraude stond een 69-jarige man uit Bilthoven. Met valse stukken had hij bij de vier banken hypotheken afgenomen op panden en kavels. Het ging om drie onroerend ..."
+        }
+      ]
+    },
+    {
+      "keyword": "munitie",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Oekra&#239;ne meldt opnieuw vondst van nucleair materiaal in Russische munitie, waarschuwt voor langetermijngevolgen voor mensen en milieu",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/17/oekraine-meldt-opnieuw-vondst-van-nucleair-materiaal-in-russische-munitie-waarschuwt-voor-langetermijngevolgen-voor-mensen-en-milieu-a4944027",
+          "publishedDate": "Thu, 17 Dec 2026 06:27:00 GMT",
+          "description": "Oorlog in Oekra&#239;ne: Oekra&#239;ne heeft opnieuw uranium aangetroffen in brokstukken van Russische wapens en alarmeert de rest van Europa. Zwak radioactief materiaal zal „het land en de mensen voor jaren bl ..."
+        },
+        {
+          "title": "Verwoeste Servische explosievenfabriek had een sleutelrol in de Europese defensie-industrie. Munitie maken wordt lastiger en duurder",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/16/verwoeste-servische-explosievenfabriek-had-een-sleutelrol-in-de-europese-defensie-industrie-munitie-maken-wordt-lastiger-en-duurder-a4943925",
+          "publishedDate": "Wed, 16 Dec 2026 06:13:00 GMT",
+          "description": "Gevolgen explosie Servi&#235;: De ontplofte explosievenfabriek in Servi&#235; produceerde als een van de weinige in Europa TNT, een essentieel element voor munitie. Nu de fabriek verwoest is, zal het gebrek aan ..."
+        },
+        {
+          "title": "Vraagtekens na gigantische explosie in Servische munitiefabriek: corruptie, incompetentie of toch sabotage?",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/vraagtekens-na-gigantische-explosie-in-servische-munitiefabriek-corruptie-incompetentie-of-toch-sabotage~b874ecc6/",
+          "publishedDate": "Sun, 13 Dec 2026 13:17:00 GMT",
+          "description": "Baric smeult nog, nadat zaterdagochtend een gigantische explosie in een munitiefabriek delen van het Servische dorp wegvaagde. Bewoners halen paspoorten of katten op, sommigen met verband op hun gezic ..."
+        },
+        {
+          "title": "En weer treft een ramp de Servische munitiefabrikant Prva Iskra. Wat speelt er bij deze fabriek?",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/en-weer-treft-een-ramp-de-servische-munitiefabrikant-prva-iskra-wat-speelt-er-bij-deze-fabriek~b3909ac7/",
+          "publishedDate": "Sat, 12 Dec 2026 12:20:00 GMT",
+          "description": "Prva Iskra, de Servische wapenfabriek die zaterdag ontplofte, produceerde explosieven voor militair gebruik. Ze belandden onder meer bij het Oekra&#239;ense leger, tot woede van Rusland. Niet voor het eers ..."
+        },
+        {
+          "title": "Twee mannen aangehouden in onderzoek naar vuurwapens",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/17/11-twee-mannen-aangehouden-in-onderzoek-naar-vuurwapens.html",
+          "publishedDate": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "description": "De Eenheid Landelijke Opsporing en Interventies (LO) heeft op woensdag 16 december twee mannen aangehouden. Het gaat om mannen van 46 en 49 jaar uit Den Haag en Poeldijk. Zij worden verdacht van overt ..."
+        },
+        {
+          "title": "Francken wil wettelijke garanties voor ‘gebruik van lethale munitie en explosieve ladingen’ door Defensie in Belgi&#235;",
+          "source": "Knack",
+          "url": "https://www.knack.be/nieuws/belgie/politiek/francken-wil-wettelijke-garanties-voor-gebruik-van-lethale-munitie-en-explosieve-ladingen-door-defensie-in-belgie/",
+          "publishedDate": "Tue, 15 Dec 2026 11:05:00 GMT",
+          "description": "Francken deed vorig jaar een bestelling van een 'counter drone'-pakket. Dat ging hij dinsdag bekijken in Lombardsijde en hij zag dat het vruchten afwerpt."
+        },
+        {
+          "title": "Ontplofte Servische fabriek produceerde mogelijk munitie voor Oekra&#239;ne",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/ontplofte-servische-fabriek-produceerde-mogelijk-munitie-90705725",
+          "publishedDate": "Sun, 13 Dec 2026 09:38:00 GMT",
+          "description": "De enorme ontploffing verwoeste gisteren de munitiefabriek en huizen in de Servische plaats Baric. Er vielen honderden slachtoffers."
+        },
+        {
+          "title": "Geen pang-pang-geluiden meer roepen: minister Francken wil voor 2,3 miljard (!) euro aan munitie kopen",
+          "source": "HLN",
+          "url": "https://www.hln.be/nieuws/geen-pang-pang-geluiden-meer-roepen-minister-francken-wil-voor-2-3-miljard-euro-aan-munitie-kopen~a870d281/",
+          "publishedDate": "Wed, 09 Jul 2025 10:26:00 GMT",
+          "description": "Minister van Defensie Theo Francken (N-VA) trekt volgende week naar de federale regering met een munitieplan van 2,3 miljard euro. Dat heeft hij woensdag verklaard in de Kamer. “Het wordt de grootste ..."
+        },
+        {
+          "title": "Militair tijdens oefening beschoten met scherpe munitie: OM eist werkstraffen tegen drie collega-militairen",
+          "source": "om",
+          "url": "https://www.om.nl/actueel/nieuws/2023/11/20/militair-tijdens-oefening-beschoten-met-scherpe-munitie-om-eist-werkstraffen-tegen-drie-collega-militairen",
+          "publishedDate": "Mon, 20 Nov 2023 07:28:00 GMT",
+          "description": "‘’Militairen bewegen zich in het zogenaamde hoger geweldssegment. Zij beschikken over wapens die bij gebruik potentieel dodelijk zijn. Ze zijn getraind in het veilig omgaan met wapens en zijn daarbij ..."
+        },
+        {
+          "title": "Gezamenlijke aankoop EU van munitie en raketten voor Oekra&#239;ne: Raad akkoord over € 1 miljard aan steun uit Europese Vredes&#173;faciliteit",
+          "source": "consilium.europa",
+          "url": "https://www.consilium.europa.eu/nl/press/press-releases/2023/05/05/eu-joint-procurement-of-ammunition-and-missiles-for-ukraine-council-agrees-1-billion-support-under-the-european-peace-facility/",
+          "publishedDate": "Fri, 05 May 2023 09:40:00 GMT",
+          "description": "De Raad heeft besloten Oekra&#239;ne met € 1 miljard uit de Europese Vredes&#173;faciliteit te helpen zijn capaciteiten en veerkracht verder te vergroten, zodat het zijn onafhankelijkheid, soevereiniteit en ..."
+        }
+      ]
+    },
+    {
+      "keyword": "delft",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Stroomnet in Delft is rond etenstijd 52 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/delft/stroomnet-in-delft-is-rond-etenstijd-52-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a4da56c2/",
+          "publishedDate": "Thu, 17 Dec 2026 09:34:00 GMT",
+          "description": "Inwoners van de gemeente Delft gebruiken tussen 18.00 en 19.00 uur de meeste stroom. Tijdens die avondspits gaat er in een woonbuurt op het drukste moment 52 procent meer stroom door de kabels dan gem ..."
+        },
+        {
+          "title": "Snelweg afgesloten na ongeval tussen meerdere voertuigen op A13 in Delft",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/112-nieuws-delft/snelweg-afgesloten-na-ongeval-tussen-meerdere-voertuigen-op-a13-in-delft~ae0438b8/",
+          "publishedDate": "Thu, 17 Dec 2026 02:30:00 GMT",
+          "description": "De politie, brandweer en ambulancepersoneel zijn aanwezig om hulp te verlenen. Wat er precies is gebeurd en of er gewonden zijn, is nog niet bekend. Een auto is aan de voorzijde flink ingedeukt en wor ..."
+        },
+        {
+          "title": "TU Delft slachtoffer van ‘gerichte’ hack, universiteit vermoedt statelijke actor",
+          "source": "BNR Nieuwsradio",
+          "url": "https://www.bnr.nl/nieuws/nieuws-politiek/10617603/tu-delft-slachtoffer-van-gerichte-hack-universiteit-vermoedt-statelijke-actor",
+          "publishedDate": "Thu, 17 Dec 2026 12:44:00 GMT",
+          "description": "De hack vond al in oktober plaats, maar uit veiligheidsoverwegingen is het incident nu pas naar buiten gebracht."
+        },
+        {
+          "title": "Weekendtips: deze dingen doe je in Delft (18 - 20 dec)",
+          "source": "indebuurt",
+          "url": "https://indebuurt.nl/delft/doen/uittips/weekendtips-deze-dingen-doe-je-in-delft-18-20-dec~a0f911c3/",
+          "publishedDate": "Thu, 17 Dec 2026 03:00:00 GMT",
+          "description": "Het laatste weekend voor Kerstmis staat voor de deur. Shop je laatste cadeaus voor onder de boom, ren mee met de Delft Light Run of ga op de foto met een Dickensduo. Dit zijn onze uittips in Delft!"
+        },
+        {
+          "title": "Opvallende test in Delft: complete wijk wordt afgekoppeld van stroomnet",
+          "source": "Tubantia",
+          "url": "https://www.tubantia.nl/economie/opvallende-test-in-delft-complete-wijk-wordt-afgekoppeld-van-stroomnet~afe32f77/",
+          "publishedDate": "Thu, 17 Dec 2026 01:52:00 GMT",
+          "description": "In Delft wordt in juni een opvallende test gedaan: een complete wijk wordt door netbeheerder Stedin afgekoppeld van het stroomnet. Door de inzet van thuisbatterijen en zonnepanelen wordt geprobeerd om ..."
+        },
+        {
+          "title": "Stedin en gemeente Delft starten proef voor stroom bij storing",
+          "source": "Welingelichte Kringen",
+          "url": "https://www.welingelichtekringen.nl/economie/stedin-en-gemeente-delft-starten-proef-voor-stroom-bij-storing",
+          "publishedDate": "Wed, 16 Dec 2026 14:57:00 GMT",
+          "description": "DELFT (ANP) - Netbeheerder Stedin en de gemeente Delft gaan een experiment doen waarbij er tijdens een stroomstoring toch elektriciteit beschikbaar is. Het onderzoek wordt gedaan in een buurt met zo'n ..."
+        },
+        {
+          "title": "Na 25 jaar sluit Dutch Dream Slaapcomfort de deuren in Delft",
+          "source": "Wonen360",
+          "url": "https://www.wonen360.nl/article/9902261/na-25-jaar-sluit-dutch-dream-slaapcomfort-de-deuren-in-delft/",
+          "publishedDate": "Mon, 14 Dec 2026 02:59:00 GMT",
+          "description": "Beddenspecialist Dutch Dream Slaapcomfort stopt met de vestiging in Delft. Het bedrijf was een kwart eeuw in de stad actief, eerst aan de Leeuwensteijn en later aan de Schieweg."
+        },
+        {
+          "title": "Nieuwsoverzicht: Delft krijgt een Light Run en binnenkijken bij een D&amp;D-winkel",
+          "source": "indebuurt",
+          "url": "https://indebuurt.nl/delft/nieuws/nieuwsoverzicht-delft-krijgt-een-light-run-en-binnenkijken-bij-een-dend-winkel~aaac2a68/",
+          "publishedDate": "Sun, 13 Dec 2026 09:30:00 GMT",
+          "description": "Het was de week van Lichtjesavond, een winkel vol dobbelstenen voor Dungeons &amp; Dragons en een winkelverhuizing in De Hoven. Niet alles gelezen? Dit zijn de verhalen van indebuurt nog eens op een rij!"
+        },
+        {
+          "title": "Lichtjesavond 2026 in Delft: dit moet je weten",
+          "source": "omroepdelft",
+          "url": "https://www.omroepdelft.nl/delft/binnenstad/lichtjesavond-2026-in-delft-dit-moet-je-weten/",
+          "publishedDate": "Tue, 08 Dec 2026 09:43:00 GMT",
+          "description": "Een van de drukste avonden van Delft komt er weer aan: Lichtjesavond. Dinsdag 8 december is het weer zover. In de binnenstad kunnen bezoekers zich vergapen ..."
+        },
+        {
+          "title": "Dit zijn wij",
+          "source": "delft",
+          "url": "https://www.delft.nl/dit-zijn-wij",
+          "publishedDate": "Fri, 16 Aug 2019 13:24:00 GMT",
+          "description": "De gemeentesecretaris van Delft is Hans Goossensen. Hij is algemeen directeur van de gemeente Delft en de eerste beleidsadviseur van het college van burgemeester en wethouders. De gemeentesecretaris ..."
+        }
+      ]
+    },
+    {
+      "keyword": "bondgenoten",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Teaux Bae vertelt Dennis over transitie in De Bondgenoten: 'Mijn grootste angst en trots tegelijk'",
+          "source": "RTL Nieuws &amp; Entertainment on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/teaux-bae-vertelt-dennis-over-transitie-in-de-bondgenoten-mijn-grootste-angst-en-trots-tegelijk/ar-AA2jNDZC",
+          "publishedDate": "Thu, 17 Dec 2026 11:43:19 GMT",
+          "description": "Een emotioneel moment in 'De Bondgenoten'. Nadat Dennis de felbegeerde ton heeft gewonnen, moet hij afscheid nemen van Teaux Bae. Voordat hij de loods definitief verlaat, besluit zij iets persoonlijks ..."
+        },
+        {
+          "title": "De Bondgenoten-deelnemer Diederik ontkent mishandeling van ex-partner Anouk",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/media/6420061/de-bondgenoten-deelnemer-diederik-ontkent-mishandeling-van-ex-partner-anouk.html",
+          "publishedDate": "Wed, 16 Dec 2026 05:29:00 GMT",
+          "description": "Diederik, bekend van het realityprogramma De Bondgenoten, ontkent dat hij zijn ex-partner Anouk heeft mishandeld. De realityster laat woensdag via Instagram Stories weten zich nadrukkelijk te distanti ..."
+        },
+        {
+          "title": "Anouk uit De Bondgenoten doet aangifte tegen ex Diederik wegens mishandeling",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/media/6420019/anouk-uit-de-bondgenoten-doet-aangifte-tegen-ex-diederik-wegens-mishandeling.html",
+          "publishedDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "description": "Anouk, bekend van het realityprogramma De Bondgenoten, heeft aangifte gedaan tegen haar ex-partner Diederik. De realityster beschuldigt haar voormalige medekandidaat van fysieke en mentale mishandelin ..."
+        },
+        {
+          "title": "Bondgenoten-deelneemster maakt bekend: 'Ik ben geboren in het verkeerde lichaam'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/tv/reality/artikelen/bondgenoten-deelneemster-teaux-bae-transgender-jongen",
+          "publishedDate": "Thu, 17 Dec 2026 11:40:00 GMT",
+          "description": "In De Bondgenoten heeft deelneemster Teaux Bae een heftige onthulling gedaan. Ze is geboren als jongen, 'in het verkeerde lichaam', noemt ze het zelf."
+        },
+        {
+          "title": "Dit zijn de nieuwe deelnemers van De Bondgenoten",
+          "source": "RTL Boulevard (NL) on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/dit-zijn-de-nieuwe-deelnemers-van-de-bondgenoten/ar-AA2jLAVA",
+          "publishedDate": "Thu, 17 Dec 2026 03:05:33 GMT",
+          "description": "De deuren van de loods van 'De Bondgenoten' zwaaien weer open voor vier nieuwe deelnemers: van een zingend paardenmeisje tot een sportieve dakdekker. Hoewel ze allemaal hun zinnen hebben gezet op de f ..."
+        },
+        {
+          "title": "Oud-deelnemers van De Bondgenoten reageren op de situatie rond Anouk en Diederik",
+          "source": "Cosmopolitan",
+          "url": "https://www.cosmopolitan.com/nl/entertainment/a74728870/oud-deelnemers-bondgenoten-reageren/",
+          "publishedDate": "Thu, 17 Dec 2026 02:52:00 GMT",
+          "description": "Dinsdagavond vertrok Anouk voor de tweede keer uit De Bondgenoten. Na een maand in de loods te hebben gezeten, wilde ze toch naar huis. Via Instagram deelde ze heftig nieuws. Ze vertelde namelijk dat ..."
+        },
+        {
+          "title": "D&#237;t zijn de kersverse kandidaten van een nieuwe cyclus van ‘De Bondgenoten’",
+          "source": "LINDA.nl",
+          "url": "https://www.linda.nl/entertainment/nieuwe-kandidaten-de-bondgenoten-cyclus-35~e7a4aa1",
+          "publishedDate": "Thu, 17 Dec 2026 01:00:00 GMT",
+          "description": "Het is een spel van komen en gaan. Zeven kersverse kandidaten staan klaar voor de loods van De Bondgenoten, allemaal om te strijden voor de felbegeerde ton."
+        },
+        {
+          "title": "De Bondgenoten verklapt winnaar &#233;n nieuwe bondjes",
+          "source": "LoveReality",
+          "url": "https://lovereality.nl/de-bondgenoten-verklapt-winnaar-en-nieuwe-bondjes/",
+          "publishedDate": "Wed, 16 Dec 2026 11:28:00 GMT",
+          "description": "De teaser van De Bondgenoten geeft ditmaal erg veel weg. Want we zien de resterende bewoners zitten op de bank. Daarbij ontbreken twee mensen die nu nog in de loos zijn &#233;n zien we ook nog eens hoe de ..."
+        },
+        {
+          "title": "De Bondgenoten-Diederik reageert op beschuldigingen ex Anouk: ‘Absoluut niet waar’",
+          "source": "Panorama",
+          "url": "https://panorama.nl/artikel/713109/de-bondgenoten-diederik-ontkent-beschuldigingen-anouk",
+          "publishedDate": "Wed, 16 Dec 2026 06:01:00 GMT",
+          "description": "Diederik uit De Bondgenoten reageert op de beschuldigingen van mishandeling door zijn ex-vriendin Anouk. Hij ontkent de aantijgingen stellig."
+        },
+        {
+          "title": "Teaux Bae heeft pikant gelukscadeau voor De Bondgenoten-finalist Dennis: 'Wil je mijn stringetje?'",
+          "source": "vandaaginside",
+          "url": "https://www.vandaaginside.nl/media/tv-programmas/artikelen/teaux-bae-heeft-pikant-gelukscadeau-voor-de-bondgenoten-finalist-dennis-wil",
+          "publishedDate": "Wed, 16 Dec 2026 01:48:00 GMT",
+          "description": "In aanloop naar de finale van De Bondgenoten heeft Teaux Bae een opmerkelijk cadeau voor Dennis bedacht. Waar zijn tegenstander Dylan een knuffel van ex-deelneemster Sigourney heeft gekregen om hem ge ..."
         }
       ]
     }
