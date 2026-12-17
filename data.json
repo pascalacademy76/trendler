@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-16T22:50:45.863Z",
+  "fetchedAt": "2026-12-17T02:56:57.600Z",
   "trends": [
     {
       "keyword": "gvvv - feyenoord",
       "trafficLabel": "100K+",
       "articles": [
         {
+          "title": "Ongeloof bij GVVV-spits na megakans tegen Feyenoord: 'Dat moet een goal zijn'",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/ongeloof-bij-gvvv-spits-na-megakans-tegen-feyenoord-dat-moet-een-goal-zijn/ar-AA2jIovO?ocid=BingNewsVerp",
+          "publishedDate": "Wed, 16 Dec 2026 14:20:38 GMT",
+          "description": "GVVV ging weliswaar met 0-3 onderuit tegen Feyenoord, maar de amateurs uit Veenendaal kregen bij een 0-0 stand een enorme kans op de openingstreffer. Quincy Veenhof zag zijn kopbal op de lat belanden,"
+        },
+        {
           "title": "GVVV weerde zich kranig tegen Feyenoord: 'Dat showboaten was misschien niet nodig'",
           "source": "Voetbal International on MSN",
           "url": "https://www.msn.com/nl-nl/sport/voetbal/gvvv-weerde-zich-kranig-tegen-feyenoord-dat-showboaten-was-misschien-niet-nodig/ar-AA2jIFio",
           "publishedDate": "Wed, 16 Dec 2026 13:12:01 GMT",
           "description": "GVVV is tevreden over de manier waarop het voor de dag kwam tegen Feyenoord. In de eerste helft hield de Tweededivisionist lang stand in de wedstrijd in de tweede ronde van de Eurojackpot KNVB Beker ,"
-        },
-        {
-          "title": "Om deze reden ontbreekt veelbesproken Luciano Valente bij Feyenoord tegen GVVV: 'Ik kreeg vanmorgen een appje'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/om-deze-reden-ontbreekt-veelbesproken-luciano-valente-bij-feyenoord-tegen-gvvv-ik-kreeg-vanmorgen-een-appje-2026121614372532074/",
-          "publishedDate": "Wed, 16 Dec 2026 10:23:00 GMT",
-          "description": "Feyenoord hoopt een horrorscenario van elf wedstrijden zonder zege eindelijk te doorbreken. Dat moeten de Rotterdammers zonder Luciano Valente &#233;n Anis Hadj Moussa doen. Interim-trainer Sipke Hulshoff"
         }
       ]
     },
@@ -26,226 +26,94 @@
       "trafficLabel": "50K+",
       "articles": [
         {
-          "title": "PSV heeft aan opleving van zes minuten genoeg tegen Vitesse, derby tegen stadsgenoot in volgende ronde",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/psv-heeft-aan-opleving-van-zes-minuten-genoeg-tegen-vitesse-derby-tegen-stadsgenoot-in-volgende-ronde~a842fd25/",
-          "publishedDate": "Wed, 16 Dec 2026 14:50:00 GMT",
-          "description": "PSV heeft zonder problemen de achtste finales van de Eurojackpot KNVB-beker bereikt. De ploeg van Peter Bosz was in eigen huis met 3-0 te sterk voor Vitesse. In de volgende ronde wacht een clash met s ..."
-        },
-        {
-          "title": "PSV wint van Vitesse in KNVB-beker dankzij drie goals in zes minuten",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420134/psv-wint-van-vitesse-in-knvb-beker-dankzij-drie-goals-in-zes-minuten.html",
-          "publishedDate": "Wed, 16 Dec 2026 14:48:00 GMT",
-          "description": "PSV heeft woensdag een ruime zege geboekt op Vitesse in de KNVB-beker. De ploeg van trainer Peter Bosz kwam laat op stoom en won uiteindelijk door drie goals in zes minuten: 3-0."
-        },
-        {
-          "title": "PSV-B veel te sterk voor Vitesse, nu wacht Lichtstad-derby • Feyenoord treft Ajax",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2644214-lammers-breekt-ban-voor-psv-tegen-vitesse-tweeling-de-wit-redt-az-in-zeeuwse-hoek",
-          "publishedDate": "Wed, 16 Dec 2026 11:45:00 GMT",
-          "description": "Er is een kwartier gespeeld in Eindhoven, waar ook de veredelde B-ploeg van PSV de lakens uitdeelt tegen een afwachtend Vitesse. PSV heeft vrijwel voortdurend de bal en kreeg ook kansjes via Ryan ..."
-        },
-        {
-          "title": "Teruglezen | PSV niet uitgelaten na zakelijke bekerzege op Vitesse",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420101/teruglezen-psv-niet-uitgelaten-na-zakelijke-bekerzege-op-vitesse.html",
-          "publishedDate": "Wed, 16 Dec 2026 07:45:00 GMT",
-          "description": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden GVVV-Feyenoord, Hoek-AZ en PSV-Vitesse in de tweede ronde van de KNVB-beker. Veel plezier!"
-        },
-        {
-          "title": "PSV geeft zes minuten gas na waarschuwing van Vitesse en bekert simpel door",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-vitesse-knvb-beker-zege-sam-lammers-verslag",
-          "publishedDate": "Wed, 16 Dec 2026 14:50:00 GMT",
-          "description": "Een stroeve eerste helft, een redding van Nick Olij en plotseling drie goals in zeven minuten: PSV rekent na rust keihard af met Vitesse in de beker."
-        },
-        {
-          "title": "Experimenteel spitsenduo gidst PSV naar comfortabele bekerzege op Vitesse",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/psv/experimenteel-spitsenduo-gidst-psv-naar-comfortabele-bekerzege-op-vitesse~aab49212/",
-          "publishedDate": "Wed, 16 Dec 2026 14:48:00 GMT",
-          "description": "Na een povere eerste helft beleefde PSV alsnog een comfortabele bekeravond door Vitesse met 3-0 te verslaan. Diverse spelers kregen de kans vanaf de aftrap, waarbij met name het experiment met twee sp ..."
-        },
-        {
-          "title": "Tevreden gezichten bij PSV na bekerzege op Vitesse: 'Geen makkelijke wedstrijd'",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/tevreden-gezichten-bij-psv-na-bekerzege-op-vitesse-geen-makkelijke-wedstrijd",
-          "publishedDate": "Wed, 16 Dec 2026 14:25:00 GMT",
-          "description": "PSV bekerde woensdag een ronde verder ten koste van Vitesse. Na afloop waren gelegenheidsaanvoerder Filip Kostic en man of the match Sam Lammers dik tevreden. Het was bij vlagen nog best moeizaam tege ..."
-        },
-        {
-          "title": "PSV verslaat Vitesse met 3-0 en bereikt achtste finale KNVB Beker",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/psv-verslaat-vitesse-met-3-0-en-bereikt-achtste-finale-knvb-90806389",
-          "publishedDate": "Wed, 16 Dec 2026 14:15:00 GMT",
-          "description": "PSV won met 3-0 van Vitesse dankzij doelpunten van Sam Lammers en Ricardo Pepi, waardoor de ploeg van Peter Bosz een plek afdwingt in de achtste finale van de KNVB Beker, waarin ze op 12 januari het o ..."
-        },
-        {
-          "title": "PSV legt Vitesse na rust over de knie: lichtstadderby in volgende bekerronde",
+          "title": "Praat mee op VP: PSV op rozen tegen Vitesse na snelle treffers in tweede helft",
           "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/psv-legt-vitesse-na-rust-over-de-knie-lichtstadderby-in-volgende-bekerronde/ar-AA2jI3JB",
-          "publishedDate": "Wed, 16 Dec 2026 13:49:17 GMT",
-          "description": "PSV heeft woensdagavond vrij gemakkelijk afgerekend met Vitesse in de KNVB Beker. De Arnhemmers haalden de rust nog met 0-0, maar zwichtten uiteindelijk voor de landskampioen (3-0). PSV gaat in de vol ..."
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/praat-mee-op-vp-psv-op-rozen-tegen-vitesse-na-snelle-treffers-in-tweede-helft/ar-AA2jImVP?ocid=BingNewsVerp",
+          "publishedDate": "Wed, 16 Dec 2026 13:19:30 GMT",
+          "description": "PSV ontvangt woensdagavond Vitesse in de tweede ronde van de KNVB Beker. De wedstrijd begint om 21.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
         },
         {
-          "title": "PSV rekent in zes minuten af met Vitesse en mag zich opmaken voor stadsderby",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/psv-rekent-in-zes-minuten-af-met-vitesse-en-mag-zich-opmaken-voor-stadsderby",
-          "publishedDate": "Wed, 16 Dec 2026 13:49:00 GMT",
-          "description": "PSV mag zich melden in de achtste finale van de Eurojackpot KNVB Beker. De koploper van de Eredivisie was woensdag een maatje te groot voor Vitesse en liep in de tweede helft uit naar een comfortabele ..."
+          "title": "Vitesse verliest met 3-0 van PSV in Eindhoven, Sellouf houdt vertrouwen",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/vitesse-verliest-met-3-0-van-psv-in-eindhoven-sellouf-90808895",
+          "publishedDate": "Wed, 16 Dec 2026 05:07:00 GMT",
+          "description": "Vitesse leed zondagavond een 3-0 nederlaag tegen PSV in het Philips Stadion. Ondanks de nederlaag behoudt verdediger Ayman Sellouf het vertrouwen in de club."
         }
       ]
     },
     {
-      "keyword": "hoek - az",
-      "trafficLabel": "20K+",
+      "keyword": "oekraïne",
+      "trafficLabel": "50K+",
       "articles": [
         {
-          "title": "Tweeling De Wit helpt AZ in KNVB-beker met late goal tegen amateurs Hoek",
+          "title": "Met drones voor de middellange afstand slaat Oekra&#239;ne toe achter het front",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/16/met-drones-voor-de-middellange-afstand-slaat-oekraine-toe-achter-het-front-a4943047",
+          "publishedDate": "Wed, 16 Dec 2026 12:13:00 GMT",
+          "description": "Oorlog in Oekra&#239;ne: Vanuit het donker lanceren Oekra&#239;ense militairen drones die de Russische slagkracht direct treffen."
+        },
+        {
+          "title": "Nederland betrokken bij oorlog Oekra&#239;ne: 'Kans op oorlog Rusland en Europa groter'",
           "source": "NOS",
-          "url": "https://nos.nl/artikel/2644265-tweeling-de-wit-helpt-az-in-knvb-beker-met-late-goal-tegen-amateurs-hoek",
-          "publishedDate": "Wed, 16 Dec 2026 13:09:00 GMT",
-          "description": "AZ worstelt lang met tweedeklasser Hoek. Een laat doelpunt van de tweeling Hessel en Tycho de Wit helpt de Alkmaarders langs de amateurs."
+          "url": "https://nos.nl/nieuwsuur/artikel/2644086-nederland-betrokken-bij-oorlog-oekraine-kans-op-oorlog-rusland-en-europa-groter",
+          "publishedDate": "Tue, 15 Dec 2026 13:32:00 GMT",
+          "description": "Nederland voert samen met andere landen in het geheim sabotageacties uit tegen Rusland, blijkt uit onderzoek van de Volkskrant. Ook al is er geen sprake van een offici&#235;le oorlogsverklaring."
         },
         {
-          "title": "Hoek-captain ziet 'gebrek aan respect' bij AZ en kraakt arbiter: 'Dat is jammer'",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/hoek-captain-ziet-gebrek-aan-respect-bij-az-en-kraakt-arbiter-dat-is-jammer/ar-AA2jI1RI",
-          "publishedDate": "Wed, 16 Dec 2026 14:24:09 GMT",
-          "description": "Hoek-aanvoerder Gertjan Martens is na de bekeruitschakeling tegen AZ kritisch op de arbitrage. De Belgische routinier vindt dat scheidsrechter Jeroen Manschot zijn ploeg tekort heeft gedaan door twee ..."
-        },
-        {
-          "title": "AZ rekent na moeizaam duel in slotfase af met amateurclub Hoek en bekert verder",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/voetbal/az-rekent-na-moeizaam-duel-in-slotfase-af-met-amateurclub-hoek-en-bekert-verder~a7a86f65/",
-          "publishedDate": "Wed, 16 Dec 2026 14:17:00 GMT",
-          "description": "Van harte ging het allerminst, maar AZ heeft zich woensdagavond verzekerd van de derde ronde van de Eurojackpot KNVB Beker. Op bezoek tweededivisionist Hoek viel door twee treffers in de slotfase pas ..."
-        },
-        {
-          "title": "LIVE: Hoek op weg naar een megastunt tegen AZ? Volg de tweede helft hier",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/live-hoek-op-weg-naar-een-megastunt-tegen-az-volg-de-90804089",
-          "publishedDate": "Wed, 16 Dec 2026 14:07:00 GMT",
-          "description": "Tussenstand Hoek-AZ 0-0 [20.00 uur] Luister naar de wedstrijd via Omroep Zeeland Radio De winnaar van de wedstrijd neemt het in januari op tegen FC Utrecht ..."
-        },
-        {
-          "title": "LIVE: Hoek geeft alles, maar verliest van AZ en is uitgeschakeld in beker",
-          "source": "Omroep Zeeland",
-          "url": "https://www.omroepzeeland.nl/sport/19031232/live-hoek-geeft-alles-maar-verliest-van-az-en-is-uitgeschakeld-in-beker",
-          "publishedDate": "Wed, 16 Dec 2026 13:42:00 GMT",
-          "description": "Hoek-AZ 1-3 Luister naar de wedstrijd via Omroep Zeeland Radio De winnaar van de wedstrijd neemt het in januari op tegen FC Utrecht ..."
-        },
-        {
-          "title": "Hoek-aanvoerder beklaagt zich over arbitrage en 'gebrek aan respect' bij AZ",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/hoek-aanvoerder-beklaagt-zich-over-arbitrage-en-gebrek-aan-respect-bij-az",
-          "publishedDate": "Wed, 16 Dec 2026 13:25:00 GMT",
-          "description": "Hoek hield zich woensdagavond lang staande tegen AZ, maar kon geen bekerstunt realiseren . Na afloop liep aanvoerder Gertjan Martens behoorlijk leeg voor de camera van ESPN. De Belgische routinier von ..."
-        },
-        {
-          "title": "Gebroeders De Wit en Kov&#225;cs zorgen voor bekeropluchting bij AZ tegen Hoek",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/gebroeders-de-wit-en-kovacs-zorgen-voor-bekeropluchting-bij-az-tegen-hoek",
-          "publishedDate": "Wed, 16 Dec 2026 12:54:00 GMT",
-          "description": "AZ heeft woensdagavond met de nodige moeite afgerekend met HSV Hoek. De Zeeuws-Vlamingen gaven voor rust werkelijk niets weg tegen de Alkmaarse Eredivisionist, maar kwamen na rust toch op achterstand."
-        },
-        {
-          "title": "Woeste Hoek-trainer loopt helemaal leeg tegen Jeroen Manschot: ‘Rot op, verschrikkelijk ben je!’",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/woeste-hoek-trainer-loopt-helemaal-leeg-tegen-jeroen-manschot-rot-op-verschrikkelijk-ben-je",
-          "publishedDate": "Wed, 16 Dec 2026 01:21:00 GMT",
-          "description": "Jeroen Manschot heeft zich de woede van Hoek-trainer G&#233;rard de Nooijer op de hals gehaald tijdens het bekerduel met AZ. De arbiter gaf in de slotfase een strafschop aan de Alkmaarders, waarna De Nooij ..."
-        },
-        {
-          "title": "AZ verslaat HSV Hoek met 3-1 en treft FC Utrecht in achtste finales",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/az-wonnen-met-1-3-van-hsv-hoek-en-plaatsen-zich-voor-derde-90805344",
-          "publishedDate": "Wed, 16 Dec 2026 01:14:00 GMT",
-          "description": "AZ overwonnee de Tweedeklasser HSV Hoek met 1-3 in Zeeland en plaatst zich zo voor de derde ronde van de Eurojackpot KNVB Beker, waar een duel met FC Utrecht staat te komen."
-        },
-        {
-          "title": "Hoek maakt het AZ knap lastig in bekerduel, maar megastunt blijft uit",
-          "source": "omroepzvl",
-          "url": "https://www.omroepzvl.nl/nieuws/hoek-maakt-het-az-knap-lastig-in-bekerduel-maar-megastunt-blijft-uit",
-          "publishedDate": "Wed, 16 Dec 2026 00:53:00 GMT",
-          "description": "Een megastunt hing lang boven sportpark Denoek, maar vlak voor tijd capituleerde Hoek toch nog tegen AZ: 1-3. Dat schrijft Omroep Zeeland. Twee penalty's en een klutsgoal zorgden er uiteindelijk voor ..."
-        }
-      ]
-    },
-    {
-      "keyword": "johnny de mol",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Johnny de Mol annuleert voorstellingen na tegenvallende kaartverkoop",
+          "title": "Oekra&#239;ne en Rusland ruilen duizenden gevangenen, grootste ruil tot dusver",
           "source": "NU.nl",
-          "url": "https://www.nu.nl/cultuur-overig/6420060/johnny-de-mol-annuleert-voorstellingen-na-tegenvallende-kaartverkoop.html",
-          "publishedDate": "Wed, 16 Dec 2026 05:30:00 GMT",
-          "description": "Johnny de Mol heeft besloten drie voorstellingen van zijn theatertour Goed Dat Jij Bestaat te schrappen vanwege tegenvallende kaartverkoop. De presentator heeft het besluit met &quot;een beetje pijn in zij ..."
+          "url": "https://www.nu.nl/spanningen-oekraine/6419982/oekraine-en-rusland-ruilen-duizenden-gevangenen-grootste-ruil-tot-dusver.html",
+          "publishedDate": "Tue, 15 Dec 2026 11:12:00 GMT",
+          "description": "Oekra&#239;ne en Rusland zijn dinsdag begonnen met een gevangenenruil. Naar verwachting wordt het de grootste ruil sinds Rusland bijna vijf jaar geleden Oekra&#239;ne binnenviel. De Amerikaanse president Donald ..."
         },
         {
-          "title": "Johnny de Mol krijgt zalen niet vol en schrapt shows",
-          "source": "Ditjes en Datjes",
-          "url": "https://www.ditjesendatjes.nl/johnny-de-mol-krijgt-zalen-niet-vol-en-schrapt-shows",
-          "publishedDate": "Wed, 16 Dec 2026 08:42:00 GMT",
-          "description": "Een pijnlijke tegenvaller voor Johnny de Mol. De presentator is genoodzaakt drie voorstellingen van zijn theatershow te schrappen."
+          "title": "‘Nederlandse geheime diensten voeren in geheim netwerk sabotage uit tegen Rusland voor Oekra&#239;ne’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/nederland/nederlandse-geheime-diensten-voeren-in-geheim-netwerk-sabotage-uit-tegen-rusland-voor-oekraine~b009d6f2/",
+          "publishedDate": "Tue, 15 Dec 2026 08:26:00 GMT",
+          "description": "Noord-Europese geheime diensten, waaronder die van Nederland, gaan veel verder in de steun aan Oekra&#239;ne dan tot nu toe bekend was. De landen werken samen in een geheim netwerk dat inlichtingen deelt m ..."
         },
         {
-          "title": "Domper voor Johnny de Mol: theatershow loopt niet zoals gehoopt",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/domper-voor-johnny-de-mol-theatershow-loopt-niet-zoals-gehoopt/ar-AA2jGLCW",
-          "publishedDate": "Wed, 16 Dec 2026 07:50:34 GMT",
-          "description": "Het had een bijzonder theateravontuur moeten worden voor Johnny de Mol, maar amper anderhalve maand na de premi&#232;re van ..."
+          "title": "Rusland en Oekra&#239;ne beginnen aan grootste gevangenenruil sinds begin oorlog",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2644021-rusland-en-oekraine-beginnen-aan-grootste-gevangenenruil-sinds-begin-oorlog",
+          "publishedDate": "Tue, 15 Dec 2026 06:05:00 GMT",
+          "description": "Sinds de Russische invasie in Oekra&#239;ne in 2022 zijn volgens offici&#235;le cijfers van beide partijen meer dan 18.000 gevangenen teruggekeerd naar hun land."
         },
         {
-          "title": "Johnny de Mol kampt met lege zalen, weigert smoesjes: ‘Wel eerlijk’",
-          "source": "Mediacourant",
-          "url": "https://www.mediacourant.nl/2026/12/johnny-de-mol-kampt-met-lege-zalen-weigert-smoesjes-wel-eerlijk/",
-          "publishedDate": "Wed, 16 Dec 2026 06:30:00 GMT",
-          "description": "Johnny de Mol oogst lof met de manier waarop hij omgaat met zijn tegenvallende kaartverkoop. Hij komt bij het annuleren van drie theatervoorstellingen eens n&#237;&#233;t met een of ander doorzichtig showbizzsm ..."
+          "title": "Live: Oekra&#239;ne en klimaat ontbreken in slotverklaring, Brazili&#235; ondertekent niet",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/live-oekraine-en-klimaat-ontbreken-in-slotverklaring-brazilie-ondertekent-niet~bb2fbd20/",
+          "publishedDate": "Mon, 14 Dec 2026 13:03:00 GMT",
+          "description": "De Britse premier Andy Burnham is van plan de Russische president Vladimir Poetin op de G20-top aan te spreken over de oorlog in Oekra&#239;ne. Hij zal de zaal niet verlaten als Poetin op afstand deelneemt ..."
         },
         {
-          "title": "Johnny de Mol schrapt voorstellingen na tegenvallende kaartverkoop",
-          "source": "&amp;C (And See)",
-          "url": "https://www.andc.tv/entertainment/johnny-de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
-          "publishedDate": "Wed, 16 Dec 2026 06:00:00 GMT",
-          "description": "De theatertour van Johnny de Mol wordt iets korter dan gepland. De kaartverkoop voor zijn voorstelling Goed dat jij bestaat valt op een aantal plekken tegen. Daarom heeft de presentator besloten drie ..."
+          "title": "Live: Opnieuw honderden gevangenen uitgeruild tussen Oekra&#239;ne en Rusland, Witkoff en Kushner aanwezig",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/live-opnieuw-honderden-gevangenen-uitgeruild-tussen-oekraine-en-rusland-witkoff-en-kushner-aanwezig~bfd27ce1/",
+          "publishedDate": "Mon, 14 Dec 2026 07:50:00 GMT",
+          "description": "Vandaag werden de eerste duizend soldaten uitgewisseld, vijfhonderd per land. De Oekra&#239;ense president Volodymyr Zelensky bevestigt op sociale media dat de Oekra&#239;ense krijgsgevangenen onderweg naar ..."
         },
         {
-          "title": "De Mol schrapt voorstellingen na tegenvallende kaartverkoop",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
-          "publishedDate": "Wed, 16 Dec 2026 04:51:00 GMT",
-          "description": "Johnny de Mol annuleert shows in Almelo, Groningen en Den Helder wegens tegenvallende kaartverkoop. De rest van zijn tournee gaat gewoon door."
+          "title": "Rusland bevestigt staakt-het-vuren op 24 en 25 december, wanneer Oekra&#239;ne Kerst viert",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/14/rusland-bevestigt-staakt-het-vuren-op-24-en-25-december-wanneer-oekraine-kerst-viert-a4943775",
+          "publishedDate": "Mon, 14 Dec 2026 06:58:00 GMT",
+          "description": "Hoewel sterk de vraag is wat zo’n belofte waard is, aangezien Rusland eerdere bestanden herhaaldelijk heeft geschonden, belooft Moskou dat militairen Oekra&#239;ne op 24 december (kerstavond) en 25 decembe ..."
         },
         {
-          "title": "Johnny de Mol annuleert meerdere theatervoorstellingen: 'Pijn in mijn hart'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/johnny-de-mol-annuleert-meerdere-theatervoorstellingen-pijn-in-mijn-hart",
-          "publishedDate": "Wed, 16 Dec 2026 04:32:00 GMT",
-          "description": "Johnny de Mol annuleert met pijn in zijn hart drie theatervoorstellingen van 'Goed Dat Jij Bestaat' door tegenvallende kaartverkoop, maar de rest van de tour gaat door."
+          "title": "Liveblog Oekra&#239;ne | Zelensky bereid op te stappen als Rusland oorlog stopt",
+          "source": "BNR Nieuwsradio",
+          "url": "https://www.bnr.nl/nieuws/internationaal/10616958/liveblog-oekraine-poetin-ontkent-invasie-tijdens-g20-toespraak-en-krijgt-felle-kritiek-van-westerse-leiders",
+          "publishedDate": "Tue, 15 Dec 2026 18:22:00 GMT",
+          "description": "De Russische president Vladimir Poetin heeft voor het eerst sinds het begin van de oorlog in 2022 zijn G20-ambtgenoten toegesproken."
         },
         {
-          "title": "H&#237;erom schrapt Johnny de Mol verschillende theatershows",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/johnny-de-mol-theatershow-geannuleerd/",
-          "publishedDate": "Wed, 16 Dec 2026 04:12:00 GMT",
-          "description": "Een tegenvaller voor Johnny de Mol: drie geplande avonden van zijn persoonlijke theatershow Goed dat jij bestaat gaan niet door. De kaartverkoop in Almelo, Groningen en Den Helder kwam onvoldoende op ..."
-        },
-        {
-          "title": "Johnny de Mol en vrouw Anouk verwachten derde kind: 'We zijn heel dankbaar'",
+          "title": "Europese landen saboteren Rusland en zijn met commando's actief in Oekra&#239;ne",
           "source": "NU",
-          "url": "https://www.nu.nl/achterklap/6416702/johnny-de-mol-en-vrouw-anouk-verwachten-derde-kind-we-zijn-heel-dankbaar.html",
-          "publishedDate": "Mon, 16 Nov 2026 00:55:00 GMT",
-          "description": "Johnny de Mol en zijn vrouw Anouk de Mol-van Schie verwachten hun derde kind samen. De 47-jarige presentator en de 44-jarige zangeres krijgen een meisje. &quot;Afgelopen week was de twaalfwekenecho en toen ..."
-        },
-        {
-          "title": "Johnny de Mol wordt in Nederland definitief niet vervolgd voor mishandeling",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/show/johnny-de-mol-wordt-in-nederland-definitief-niet-vervolgd-voor-mishandeling~a31a5d79/",
-          "publishedDate": "Thu, 06 Feb 2025 06:42:00 GMT",
-          "description": "Johnny de Mol wordt in Nederland definitief niet vervolgd voor mishandeling van zijn ex-verloofde Shima Kaes. Dat bevestigen zijn advocaat Wout Morra en ook advocaat Wendy van Egmond, die Kaes in deze ..."
+          "url": "https://www.nu.nl/spanningen-oekraine/6419962/europese-landen-saboteren-rusland-en-zijn-met-commandos-actief-in-oekraine.html",
+          "publishedDate": "Tue, 15 Dec 2026 07:41:00 GMT",
+          "description": "Er zijn ook special forces van Legoland, en dus ook van Nederland, actief op Oekra&#239;ens grondgebied, blijkt uit het onderzoek. Het is niet duidelijk wat ze daar precies doen en welke relatie hun ..."
         }
       ]
     },
@@ -326,6 +194,82 @@
       ]
     },
     {
+      "keyword": "johnny de mol",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "Johnny de Mol annuleert voorstellingen na tegenvallende kaartverkoop",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/cultuur-overig/6420060/johnny-de-mol-annuleert-voorstellingen-na-tegenvallende-kaartverkoop.html",
+          "publishedDate": "Wed, 16 Dec 2026 05:30:00 GMT",
+          "description": "Johnny de Mol heeft besloten drie voorstellingen van zijn theatertour Goed Dat Jij Bestaat te schrappen vanwege tegenvallende kaartverkoop. De presentator heeft het besluit met &quot;een beetje pijn in zij ..."
+        },
+        {
+          "title": "Johnny de Mol krijgt zalen niet vol en schrapt shows",
+          "source": "Ditjes en Datjes",
+          "url": "https://www.ditjesendatjes.nl/johnny-de-mol-krijgt-zalen-niet-vol-en-schrapt-shows",
+          "publishedDate": "Wed, 16 Dec 2026 08:42:00 GMT",
+          "description": "Een pijnlijke tegenvaller voor Johnny de Mol. De presentator is genoodzaakt drie voorstellingen van zijn theatershow te schrappen."
+        },
+        {
+          "title": "Domper voor Johnny de Mol: theatershow loopt niet zoals gehoopt",
+          "source": "Startpagina on MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/domper-voor-johnny-de-mol-theatershow-loopt-niet-zoals-gehoopt/ar-AA2jGLCW",
+          "publishedDate": "Wed, 16 Dec 2026 07:50:34 GMT",
+          "description": "Het had een bijzonder theateravontuur moeten worden voor Johnny de Mol, maar amper anderhalve maand na de premi&#232;re van ..."
+        },
+        {
+          "title": "Johnny de Mol kampt met lege zalen, weigert smoesjes: ‘Wel eerlijk’",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/12/johnny-de-mol-kampt-met-lege-zalen-weigert-smoesjes-wel-eerlijk/",
+          "publishedDate": "Wed, 16 Dec 2026 06:30:00 GMT",
+          "description": "Johnny de Mol oogst lof met de manier waarop hij omgaat met zijn tegenvallende kaartverkoop. Hij komt bij het annuleren van drie theatervoorstellingen eens n&#237;&#233;t met een of ander doorzichtig showbizzsm ..."
+        },
+        {
+          "title": "Johnny de Mol schrapt voorstellingen na tegenvallende kaartverkoop",
+          "source": "&amp;C (And See)",
+          "url": "https://www.andc.tv/entertainment/johnny-de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
+          "publishedDate": "Wed, 16 Dec 2026 06:00:00 GMT",
+          "description": "De theatertour van Johnny de Mol wordt iets korter dan gepland. De kaartverkoop voor zijn voorstelling Goed dat jij bestaat valt op een aantal plekken tegen. Daarom heeft de presentator besloten drie ..."
+        },
+        {
+          "title": "De Mol schrapt voorstellingen na tegenvallende kaartverkoop",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
+          "publishedDate": "Wed, 16 Dec 2026 04:51:00 GMT",
+          "description": "Johnny de Mol annuleert shows in Almelo, Groningen en Den Helder wegens tegenvallende kaartverkoop. De rest van zijn tournee gaat gewoon door."
+        },
+        {
+          "title": "Johnny de Mol annuleert meerdere theatervoorstellingen: 'Pijn in mijn hart'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/johnny-de-mol-annuleert-meerdere-theatervoorstellingen-pijn-in-mijn-hart",
+          "publishedDate": "Wed, 16 Dec 2026 04:32:00 GMT",
+          "description": "Johnny de Mol annuleert met pijn in zijn hart drie theatervoorstellingen van 'Goed Dat Jij Bestaat' door tegenvallende kaartverkoop, maar de rest van de tour gaat door."
+        },
+        {
+          "title": "H&#237;erom schrapt Johnny de Mol verschillende theatershows",
+          "source": "Weekblad Party",
+          "url": "https://weekbladparty.nl/johnny-de-mol-theatershow-geannuleerd/",
+          "publishedDate": "Wed, 16 Dec 2026 04:12:00 GMT",
+          "description": "Een tegenvaller voor Johnny de Mol: drie geplande avonden van zijn persoonlijke theatershow Goed dat jij bestaat gaan niet door. De kaartverkoop in Almelo, Groningen en Den Helder kwam onvoldoende op ..."
+        },
+        {
+          "title": "Johnny de Mol en vrouw Anouk verwachten derde kind: 'We zijn heel dankbaar'",
+          "source": "NU",
+          "url": "https://www.nu.nl/achterklap/6416702/johnny-de-mol-en-vrouw-anouk-verwachten-derde-kind-we-zijn-heel-dankbaar.html",
+          "publishedDate": "Mon, 16 Nov 2026 00:55:00 GMT",
+          "description": "Johnny de Mol en zijn vrouw Anouk de Mol-van Schie verwachten hun derde kind samen. De 47-jarige presentator en de 44-jarige zangeres krijgen een meisje. &quot;Afgelopen week was de twaalfwekenecho en toen ..."
+        },
+        {
+          "title": "Aangifte tegen Johnny de Mol geseponeerd, juridisch adviseurs van ex-vriendin w&#233;l vervolgd",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/show/aangifte-tegen-johnny-de-mol-geseponeerd-juridisch-adviseurs-van-ex-vriendin-wel-vervolgd~a92e5741/",
+          "publishedDate": "Thu, 06 Oct 2022 08:48:00 GMT",
+          "description": "Het Openbaar Ministerie (OM) seponeert de aangifte van mishandeling en poging tot doodslag die zijn ex-partner Shima Kaes tegen Johnny de Mol heeft gedaan. Het onderzoek heeft niet geleid tot ..."
+        }
+      ]
+    },
+    {
       "keyword": "vodafoneziggo cyberaanval",
       "trafficLabel": "20K+",
       "articles": [
@@ -365,11 +309,11 @@
           "description": "Het lek is inmiddels gedicht en gemeld bij de Autoriteit Persoonsgegevens, zegt VodafoneZiggo in een verklaring."
         },
         {
-          "title": "De datalekken vliegen ons om de oren: wat gebeurt er als jouw gegevens op straat komen te liggen?",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/nieuws/binnenland/datalekken-vliegen-om-oren-gegevens-op-straat~8c2553e",
-          "publishedDate": "Wed, 16 Dec 2026 13:33:00 GMT",
-          "description": "De gegevens van ongeveer 148.000 klanten en werknemers van VodafoneZiggo zijn gelekt na een cyberaanval. Het is het zoveelste datalek in de afgelopen tijd."
+          "title": "Groot datalek bij VodafoneZiggo treft bijna 150.000 mensen",
+          "source": "GelreNieuws.nl",
+          "url": "https://www.gelrenieuws.nl/2026/12/groot-datalek-bij-vodafoneziggo-treft-bijna-150000-mensen.html",
+          "publishedDate": "Wed, 16 Dec 2026 11:59:00 GMT",
+          "description": "AMSTERDAM – Door een cyberaanval bij een externe leverancier van VodafoneZiggo zijn persoonsgegevens van ongeveer 148.000 klanten en medewerkers gelekt, ..."
         },
         {
           "title": "Gegevens klanten VodafoneZiggo gelekt: dit moet je weten (en doen)",
@@ -402,230 +346,98 @@
       ]
     },
     {
-      "keyword": "oekraïne rusland",
+      "keyword": "hoek - az",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Rusland en Oekra&#239;ne ruilden in 2026 nu al meer krijgsgevangenen dan ooit",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/rusland-en-oekraine-ruilden-in-2026-nu-al-meer-krijgsgevangenen-dan-ooit~bf9eef71/",
-          "publishedDate": "Wed, 16 Dec 2026 10:08:00 GMT",
-          "description": "In 2026 hebben Rusland en Oekra&#239;ne de meeste gevangenen sinds het begin van de oorlog geruild. Onder bemiddeling van de VS en de VAE worden steeds grotere aantallen gevangenen geruild."
-        },
-        {
-          "title": "Nederland betrokken bij oorlog Oekra&#239;ne: 'Kans op oorlog Rusland en Europa groter'",
-          "source": "NOS",
-          "url": "https://nos.nl/nieuwsuur/artikel/2644086-nederland-betrokken-bij-oorlog-oekraine-kans-op-oorlog-rusland-en-europa-groter",
-          "publishedDate": "Tue, 15 Dec 2026 13:32:00 GMT",
-          "description": "Nederland voert samen met andere landen in het geheim sabotageacties uit tegen Rusland, blijkt uit onderzoek van de Volkskrant. Ook al is er geen sprake van een offici&#235;le oorlogsverklaring."
-        },
-        {
-          "title": "Oekra&#239;ne en Rusland ruilen duizenden gevangenen, grootste ruil tot dusver",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/spanningen-oekraine/6419982/oekraine-en-rusland-ruilen-duizenden-gevangenen-grootste-ruil-tot-dusver.html",
-          "publishedDate": "Tue, 15 Dec 2026 11:12:00 GMT",
-          "description": "Oekra&#239;ne en Rusland zijn dinsdag begonnen met een gevangenenruil. Naar verwachting wordt het de grootste ruil sinds Rusland bijna vijf jaar geleden Oekra&#239;ne binnenviel. De Amerikaanse president Donald ..."
-        },
-        {
-          "title": "‘Nederland voert offensieve cyberaanvallen uit op Rusland’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894",
-          "publishedDate": "Tue, 15 Dec 2026 10:54:00 GMT",
-          "description": "Oorlog: De MIVD voert volgens de Volkskrant offensieve cyberoperaties uit tegen Rusland. Nederland bestrijdt met zes Noord-Europese landen Russische systemen die Oekra&#239;ne aanvallen. Het ministerie van ..."
-        },
-        {
-          "title": "Rusland en Oekra&#239;ne beginnen aan grootste gevangenenruil sinds begin oorlog",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2644021-rusland-en-oekraine-beginnen-aan-grootste-gevangenenruil-sinds-begin-oorlog",
-          "publishedDate": "Tue, 15 Dec 2026 06:05:00 GMT",
-          "description": "Sinds de Russische invasie in Oekra&#239;ne in 2022 zijn volgens offici&#235;le cijfers van beide partijen meer dan 18.000 gevangenen teruggekeerd naar hun land."
-        },
-        {
-          "title": "Live: Opnieuw honderden gevangenen uitgeruild tussen Oekra&#239;ne en Rusland, Witkoff en Kushner aanwezig",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/live-opnieuw-honderden-gevangenen-uitgeruild-tussen-oekraine-en-rusland-witkoff-en-kushner-aanwezig~bfd27ce1/",
-          "publishedDate": "Mon, 14 Dec 2026 07:50:00 GMT",
-          "description": "Vandaag werden de eerste duizend soldaten uitgewisseld, vijfhonderd per land. De Oekra&#239;ense president Volodymyr Zelensky bevestigt op sociale media dat de Oekra&#239;ense krijgsgevangenen onderweg naar ..."
-        },
-        {
-          "title": "Rusland bevestigt staakt-het-vuren op 24 en 25 december, wanneer Oekra&#239;ne Kerst viert",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/14/rusland-bevestigt-staakt-het-vuren-op-24-en-25-december-wanneer-oekraine-kerst-viert-a4943775",
-          "publishedDate": "Mon, 14 Dec 2026 06:58:00 GMT",
-          "description": "Hoewel sterk de vraag is wat zo’n belofte waard is, aangezien Rusland eerdere bestanden herhaaldelijk heeft geschonden, belooft Moskou dat militairen Oekra&#239;ne op 24 december (kerstavond) en 25 decembe ..."
-        },
-        {
-          "title": "Teruglezen G20 | Russische minister Lavrov haalt uit naar Merz: ‘Ik zal u het naziregime in Oekra&#239;ne eens laten zien’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/buitenland/teruglezen-g20-russische-minister-lavrov-haalt-uit-naar-merz-ik-zal-u-het-naziregime-in-oekraine-eens-laten-zien~a4ed454c/",
-          "publishedDate": "Mon, 14 Dec 2026 00:13:00 GMT",
-          "description": "De Russische minister van Buitenlandse Zaken Sergej Lavrov heeft uitgehaald naar de Duitse bondskanselier Friedrich Merz op de G20-top. Die laatste had eerder felle kritiek geuit op de bewering dat de ..."
-        },
-        {
-          "title": "Liveblog Oekra&#239;ne | Zelensky bereid op te stappen als Rusland oorlog stopt",
-          "source": "BNR Nieuwsradio",
-          "url": "https://www.bnr.nl/nieuws/internationaal/10616958/liveblog-oekraine-poetin-ontkent-invasie-tijdens-g20-toespraak-en-krijgt-felle-kritiek-van-westerse-leiders",
-          "publishedDate": "Tue, 15 Dec 2026 18:22:00 GMT",
-          "description": "De Russische president Vladimir Poetin heeft voor het eerst sinds het begin van de oorlog in 2022 zijn G20-ambtgenoten toegesproken."
-        },
-        {
-          "title": "Grootste ruil in bijna 5 jaar oorlog: Oekra&#239;ne en Rusland wisselen elk 1.002 krijgsgevangenen uit",
-          "source": "VRT",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/oekraine-rusland-gevangenenruil/",
-          "publishedDate": "Tue, 15 Dec 2026 05:48:00 GMT",
-          "description": "Oekra&#239;ne en Rusland zijn aan de grootste gevangenenruil sinds de start van de oorlog begonnen. Vandaag zouden ze elk 501 krijgsgevangenen moeten vrijlaten. Morgen komen daar nog eens aan beide kanten ..."
-        }
-      ]
-    },
-    {
-      "keyword": "liverpool - bournemouth",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Mogelijk zelfs zes Engelse clubs de Champions League in, bizar scenario blijft mogelijk voor Arne Slot",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/mogelijk-zelfs-zes-engelse-clubs-de-champions-league-in-bizar-scenario-blijft-mogelijk-voor-arne-slot~a6986c9e/",
-          "publishedDate": "Sun, 24 May 2026 08:31:00 GMT",
-          "description": "De kans bestaat dat Engeland volgend seizoen zes clubs afvaardigt in de Champions League. Dat is het geval als Liverpool vandaag op de slotdag nog over Aston Villa gaat op de ranglijst. Een play-off t ..."
-        },
-        {
-          "title": "Vorig seizoen enorm geflopt bij Ajax, nu schrijft hij geschiedenis bij Liverpool",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/james-mcconnell-liverpool-eerste-goal-bournemouth-ajax",
-          "publishedDate": "Wed, 16 Dec 2026 14:22:00 GMT",
-          "description": "Vorig seizoen nog geruisloos weggestuurd bij Ajax, nu de gevierde man op Anfield: James McConnell beleeft droomavond met eerste seniorgoal voor Liverpool!"
-        },
-        {
-          "title": "Liverpool wint in doelpuntrijk duel van Bournemouth en staat in halve finale beker",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/liverpool-wint-in-doelpuntrijk-duel-van-bournemouth-en-staat-in-halve-finale-beker/ar-AA2jIDes",
-          "publishedDate": "Wed, 16 Dec 2026 14:06:00 GMT",
-          "description": "Liverpool bekert verder na de overwinning op AFC Bournemouth in de League Cup: 4-2. Oud-Ajacied James McConnell scoorde nog voor The Reds."
-        },
-        {
-          "title": "Oud-Ajacied McConnell schittert tijdens feestavond voor Liverpool",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/oud-ajacied-mcconnell-schittert-tijdens-feestavond-voor-liverpool/ar-AA2jIbpL",
-          "publishedDate": "Wed, 16 Dec 2026 13:52:00 GMT",
-          "description": "Liverpool heeft zich met een 4-2 zege op Bournemouth van de halve finale van de League Cup verzekerd. Bij The Reds kreeg James McConnell weer de kans en die greep hij met beide handen: de voormalige h ..."
-        },
-        {
-          "title": "Liverpool vs Bournemouth: voorspelling, tips, en odds | Carabao Cup",
-          "source": "Eurosport",
-          "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/liverpool-vs-bournemouth-voorspelling-tips-en-odds-carabao-cup-16-12-26/",
-          "publishedDate": "Wed, 16 Dec 2026 13:00:00 GMT",
-          "description": "Liverpool bereikte de laatste acht met een 3-1 zege op Tottenham Hotspur in de derde ronde en versloeg Chelsea op Anfield na een 1-1 gelijkspel op 28 oktober met 6-5 na strafschoppen."
-        },
-        {
-          "title": "Liverpool strijdt met Bournemouth om plek in halve finale van de League Cup",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2170805/liverpool-strijdt-met-bournemouth-om-plek-in-halve-finale-van-de-league-cup.html",
-          "publishedDate": "Wed, 16 Dec 2026 03:00:00 GMT",
-          "description": "ADVERTORIAL - Woensdagavond staat er op Anfield een plek in de halve finale van de League Cup op het spel als Liverpool het opneemt tegen AFC Bournemouth. BetCity staat klaar met een welkomstactie voo ..."
-        },
-        {
-          "title": "Wembley komt dichtbij: Liverpool treft een van zijn favoriete tegenstanders",
+          "title": "Goes hekelt veld van HSV Hoek: 'Dit is niet normaal'",
           "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/wembley-komt-dichtbij-liverpool-treft-een-van-zijn-favoriete-tegenstanders",
-          "publishedDate": "Wed, 16 Dec 2026 01:00:00 GMT",
-          "description": "ADVERTORIAL – De Engelse voetbalkalender biedt voor verschillende teams ook deze midweek geen ruimte om even op adem te komen. Liverpool en AFC Bournemouth strijden woensdagavond op Anfield om een ple ..."
+          "url": "https://www.vi.nl/nieuws/goes-hekelt-veld-van-hsv-hoek-dit-is-niet-normaal",
+          "publishedDate": "Wed, 16 Dec 2026 13:53:00 GMT",
+          "description": "Wouter Goes heeft weinig plezier beleefd aan het spelen op het veld van HSV Hoek. De aanvoerder van AZ zag zijn ploeg ploeteren in Zeeland, maar uiteindelijk toch doorgaan in de Eurojackpot KNVB Beker"
         },
         {
-          "title": "Liverpool vs Bournemouth Voorspelling, Opstellingen &amp; Statistieken",
-          "source": "Squawka",
-          "url": "https://www.squawka.com/nl/nieuws/efl-cup/liverpool-bournemouth-voorspelling-opstellingen-statistieken/",
-          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "description": "Liverpool ontvangt Bournemouth in de EFL Cup. Bekijk onze voorspelling, drie wedtips, actuele odds, statistieken en de bet365-livestream."
-        },
-        {
-          "title": "Blessurezorgen bij Liverpool: 'Spelers moeten &#233;&#233;n maand vakantie krijgen'",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/blessurezorgen-bij-liverpool-spelers-moeten-%C3%A9%C3%A9n-maand-vakantie-krijgen/ar-AA2jC61Z",
-          "publishedDate": "Tue, 15 Dec 2026 09:51:48 GMT",
-          "description": "De winterstop komt eraan in enkele landen van Europa, zoals Nederland, maar in Engeland gaat het voetbal vrolijk door. Liverpool-manager Andoni Iraola had liever gezien dat zijn spelers een maand vrij ..."
-        },
-        {
-          "title": "Waar en hoe laat kijk je Liverpool tegen Bournemouth in de EFL Cup?",
-          "source": "VoetbalNieuws.nl",
-          "url": "https://www.voetbalnieuws.nl/nieuws/2170225/liverpool-bournemouth-live-kijken-waar-en-hoe-laat-vn.html",
-          "publishedDate": "Mon, 14 Dec 2026 08:50:00 GMT",
-          "description": "Waar kun je Liverpool - Bournemouth live kijken? Het duel in de kwartfinales van de EFL Cup begint woensdag 16 december om 21.00 uur en is te zien via Viaplay."
+          "title": "Yanillio de Nooijer zwaar geblesseerd tijdens Hoek-AZ, MRI donderdag",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/yanillio-de-nooijer-zwaar-geblesseerd-tijdens-hoek-az-mri-90809268",
+          "publishedDate": "Wed, 16 Dec 2026 05:37:00 GMT",
+          "description": "Yanillio de Nooijer liep tijdens Hoek-AZ een mogelijk zware knieblessure op. De MRI-scan donderdag geeft uitsluitsel over zijn kruisband."
         }
       ]
     },
     {
-      "keyword": "estland",
-      "trafficLabel": "10K+",
+      "keyword": "stroomuitval",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Voor onze potgrond wordt het hoogveen in Estland afgegraven. ‘De overheid ziet natuur enkel als grondstof’",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/duurzaamheid-economie/voor-onze-potgrond-wordt-het-hoogveen-in-estland-afgegraven-de-overheid-ziet-natuur-enkel-als-grondstof~b38ac6a8/",
-          "publishedDate": "Mon, 14 Dec 2026 14:00:00 GMT",
-          "description": "Potgrond in Nederlandse bouwmarkten en tuincentra bestaat voor een belangrijk deel uit turf. Estland voorziet maar wat graag in de Nederlandse vraag naar turf, alle schade aan zijn hoogveen ten spijt."
+          "title": "Duizenden zonder stroom in Overijssel na brand elektrakast, NL-Alert verstuurd",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2643278-duizenden-zonder-stroom-in-overijssel-na-brand-elektrakast-nl-alert-verstuurd",
+          "publishedDate": "Thu, 10 Dec 2026 22:47:00 GMT",
+          "description": "In Overijssel zitten zo'n 22.000 huishoudens sinds vannacht zonder stroom door een brand in een elektriciteitskast in Raalte. De brand is inmiddels geblust, maar de stroomproblemen duren nog uren. Ook ..."
         },
         {
-          "title": "Estland sluit grens met Rusland dag eerder dan gepland voor zes maanden",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/buitenland/6418340/estland-sluit-grens-met-rusland-dag-eerder-dan-gepland-voor-zes-maanden.html",
-          "publishedDate": "Mon, 30 Nov 2026 11:48:00 GMT",
-          "description": "Estland sluit alle grensovergangen met Rusland een dag eerder dan gepland. Aanleiding is nieuw bewijs voor een Russische sabotageopdracht. Het land kondigde eerder aan de grens vanaf 1 december voor z ..."
+          "title": "Stroomuitval na brand in elektriciteitskast op Coppelstockstraat in Amsterdam",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/112-nieuws-amsterdam/stroomuitval-na-brand-in-elektriciteitskast-op-coppelstockstraat-in-amsterdam~a34f7e65/",
+          "publishedDate": "Mon, 30 Nov 2026 11:55:00 GMT",
+          "description": "Meer dan 3000 huishoudens in Amsterdam-West zijn maandagavond getroffen door een stroomstoring. Deze is ontstaan na een brand in een elektriciteitskast aan de Coppelstockstraat in Amsterdam."
         },
         {
-          "title": "Estland wil met AI ‘de waarde van werk verdubbelen’. Het signaal aan bedrijven: ‘Ga proberen. We accepteren dat experimenten kunnen mislukken’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/11/25/estland-wil-met-ai-de-waarde-van-werk-verdubbelen-het-signaal-aan-bedrijven-ga-het-proberen-we-accepteren-dat-experimenten-kunnen-mislukken-a4942099",
-          "publishedDate": "Wed, 25 Nov 2026 02:57:00 GMT",
-          "description": "Minister van Economie &amp; Industrie Estland wil een gidsland zijn en stimuleert AI-gebruik bij bedrijven en in het onderwijs. Minister Liina Vahtras zegt: „Je m&#243;&#233;t er wel mee leren omgaan.” Maar grote ..."
+          "title": "Wat Nederland kan leren van MeshCore-initiatieven in orkaangebieden",
+          "source": "Spreekbuis.nl",
+          "url": "https://www.spreekbuis.nl/wat-nederland-kan-leren-van-meshcore-initiatieven-in-orkaangebieden/",
+          "publishedDate": "Wed, 16 Dec 2026 03:17:00 GMT",
+          "description": "In gebieden waar orkanen, overstromingen en andere natuurrampen regelmatig leiden tot langdurige stroomuitval, groeit de belangstelling voor onafhankelijke communicatienetwerken. In onder meer Puerto ..."
         },
         {
-          "title": "Estland gaat grens met Rusland sluiten",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5665274/estland-rusland-grenzen-sabotage",
-          "publishedDate": "Sun, 15 Nov 2026 09:27:00 GMT",
-          "description": "Estland sluit vanaf 1 december zijn grenzen met Rusland. De Estse minister van Buitenlandse Zaken, Margus Tsahkna, schrijft op X dat dit is besloten naar aanleiding van bewijs dat &quot;de Russische milita ..."
+          "title": "Kracht van de buurt groot tijdens Haagse proef met noodsteunpunten",
+          "source": "Voorburgs Dagblad",
+          "url": "https://voorburgsdagblad.nl/Den%20Haag%20&%20Regio/kracht-van-de-buurt-groot-tijdens-haagse-proef-met-noodsteunpunten",
+          "publishedDate": "Wed, 16 Dec 2026 03:02:00 GMT",
+          "description": "In geval van een noodsituatie, zoals langdurige stroomuitval, blijkt de kracht van Haagse buurtnetwerken groot. Tijdens praktijktesten met een tijdelijk noodsteunpunt in Den Haag kwamen bewoners snel ..."
         },
         {
-          "title": "Estland sluit grensovergangen met Rusland na brandstichting bij dronefabriek",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/spanningen-oekraine/6416656/estland-sluit-grensovergangen-met-rusland-na-brandstichting-bij-dronefabriek.html",
-          "publishedDate": "Sun, 15 Nov 2026 08:40:00 GMT",
-          "description": "Estland gaat alle grensovergangen met Rusland sluiten. De aankondiging volgt na een poging tot brandstichting bij een defensiebedrijf in Estland zaterdag. De grens sluit op 1 december."
+          "title": "Stroomstoring Raalte toont belang van burgercommunicatie tijdens crises",
+          "source": "Spreekbuis.nl",
+          "url": "https://www.spreekbuis.nl/stroomstoring-raalte-toont-belang-van-burgercommunicatie-tijdens-crises/",
+          "publishedDate": "Mon, 14 Dec 2026 11:29:00 GMT",
+          "description": "De langdurige stroomstoring in Raalte en omgeving, die voor sommige inwoners ruim 42 uur duurde, laat zien hoe belangrijk de rol van inwoners is tijdens een crisis. Wanneer elektriciteit, internet en ..."
         },
         {
-          "title": "Aan de oostgrens van Estland zien Duitse en Nederlandse generaals de Russische wachttorens: ‘Je moet de oorlog winnen voordat hij uitbreekt’",
-          "source": "Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/aan-de-oostgrens-van-estland-zien-duitse-en-nederlandse-generaals-de-russische-wachttorens-je-moet-de-oorlog-winnen-voordat-hij-uitbreekt~b375365e/",
-          "publishedDate": "Wed, 04 Nov 2026 21:00:00 GMT",
-          "description": "De Navo heeft haar strategie voor de oostflank van Europa aangepast. De vijand moet al direct aan de grens van Estland, Letland en Litouwen worden tegengehouden. Het hoofdkwartier van de Eerste ..."
+          "title": "Stroomuitval legt hiaten in noodpakket bloot: Caroline van Kampen studeert in Dorpshuus",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/studeren-in-het-buurthuis-powerbank-zat-nog-in-het-doosje-90680376",
+          "publishedDate": "Sat, 12 Dec 2026 05:41:00 GMT",
+          "description": "Een koude woning en geen stroom: de langdurige stroomuitval laat zien hoe lastig het is als je thuis nog niet op alles voorbereid bent."
         },
         {
-          "title": "Estland producent met recordmelkopbrengst per koe",
-          "source": "Prikkebord",
-          "url": "https://www.prikkebord.nl/topic/370832/",
-          "publishedDate": "Wed, 16 Dec 2026 03:25:00 GMT",
-          "description": "Nederland behoort tot de betere melkproducenten in Europa, maar Estland domineert met aanzienlijk hogere opbrengsten per koe. Met ruim 11.300 kilogram per dier tegen het Europese gemiddelde van 8.336 ..."
+          "title": "Stroomuitval belemmert bewoners van Heino",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/stroomuitval-belemmert-bewoners-van-heino-90678382",
+          "publishedDate": "Sat, 12 Dec 2026 03:56:00 GMT",
+          "description": "Een stroomuitval heeft het leven van inwoners van Heino verstoord, waardoor ze op de noodsteunpunten in het dorpshuis moeten wachten op warmte en een stopcontact, terwijl communicatie met de netbeheer ..."
         },
         {
-          "title": "Estland sluit grens met Rusland, dat openlijk dreigt met oorlog. Polen schiet Baltische staten te hulp",
-          "source": "Nederlands Dagblad",
-          "url": "https://www.nd.nl/nieuws/buitenland/1340826/estland-sluit-grens-met-rusland-dat-openlijk-dreigt-met-oorlog-polen-schiet-baltische-staten-te-hulp",
-          "publishedDate": "Tue, 01 Dec 2026 03:13:00 GMT",
-          "description": "De spanningen in en rondom de Baltische staten zijn verder toegenomen, nu Estland vanaf dinsdag de grens met Rusland dichthoudt. Niet alleen is het Kremlin woedend, maar Polen dreigt nu nadrukkelijk n ..."
+          "title": "Raalte vermoedt geen opzet stroomuitval, politie doet onderzoek",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/raalte-vermoedt-geen-opzet-stroomuitval-politie-doet-onderzoek-1",
+          "publishedDate": "Fri, 11 Dec 2026 11:57:00 GMT",
+          "description": "Er is volgens burgemeester Rob Zuidema en bestuurder van Enexis Han Slootweg geen reden om uit te gaan van opzet bij de stroomuitval in Raalte en omgeving. Toch doet de politie onderzoek bij de plek ..."
         },
         {
-          "title": "Belastingranglijst 2026: Estland het best, Frankrijk het slechtst, Nederland op plek 16",
-          "source": "Welingelichte Kringen",
-          "url": "https://www.welingelichtekringen.nl/economie/belastingranglijst-2026-estland-het-best-frankrijk-het-slechtst-nederland-op-plek-16",
-          "publishedDate": "Fri, 27 Nov 2026 07:48:00 GMT",
-          "description": "Wie de beste belastingen wil, moet naar de Baltische staten. Wie de slechtste wil vermijden, gaat niet naar Frankrijk. Dat blijkt uit de nieuwe International Tax Competitiveness Index 2026, die de bel ..."
+          "title": "Liveblog: stroomuitval in Raalte en omgeving",
+          "source": "vrijsselland.nl",
+          "url": "https://www.vrijsselland.nl/brand-in-elektrakast-aan-de-westdorplaan-in-raalte/",
+          "publishedDate": "Thu, 10 Dec 2026 19:39:00 GMT",
+          "description": "Sinds vrijdagochtend rond 04.00 uur is er sprake van langdurige stroomuitval in Raalte en omgeving als gevolg van een brand in een elektrakast aan de ..."
         },
         {
-          "title": "Estland sluit alle grensovergangen met Rusland na nieuwe poging tot brandstichting in dronefabriek",
-          "source": "VRT on MSN",
-          "url": "https://www.msn.com/nl-be/nieuws/other/estland-sluit-alle-grensovergangen-met-rusland-na-nieuwe-poging-tot-brandstichting-in-dronefabriek/ar-AA2hukVK",
-          "publishedDate": "Sun, 15 Nov 2026 09:03:11 GMT",
-          "description": "Estland heeft beslist om alle grensovergangen met buurland Rusland te sluiten na een nieuwe poging tot brandstichting bij een wapenfabrikant die drones levert aan Oekra&#239;ne. Volgens de regering in Tall ..."
+          "title": "Gemeente Maasdriel oefent met noodsteunpunten bij langdurige stroomuitval",
+          "source": "bd.nl",
+          "url": "https://www.bd.nl/maasdriel/gemeente-maasdriel-oefent-met-noodsteunpunten-bij-langdurige-stroomuitval~a7726289/",
+          "publishedDate": "Fri, 06 Nov 2026 03:36:00 GMT",
+          "description": "Noodsteunpunten zijn goed bereikbare plekken waar inwoners tijdens een langdurige stroomuitval informatie kunnen krijgen. Ook kunnen daar noodmeldingen worden gedaan om hulpdiensten te bereiken."
         }
       ]
     },
@@ -662,18 +474,18 @@
           "description": "[HOOFDDORP] De zaalhockeyers van MHC De Reigers hebben een succesvol speelweekeinde achter de rug in de Topklasse. De damesploeg boekte een overtuigende 8-3 overwinning op Terri&#235;rs en speelde vervol.."
         },
         {
-          "title": "Dode en drie gewonden bij ongeval Hoofddorp, GVB onderzoekt geluid trams",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/man-beschoten-in-zijn-huis-in-amsterdam-man-23-met-90789565",
-          "publishedDate": "Wed, 16 Dec 2026 05:17:00 GMT",
-          "description": "Grote brand verwoest magazijn en kantoor van Ome Piet Verhuur in Alkmaar. Eigenaar hoorde het nieuws op Gran Canaria. Verhuur weer mogelijk. Lees verder."
+          "title": "Dode en drie gewonden bij ernstig ongeval tussen busje en vrachtwagen in Hoofddorp",
+          "source": "Rodi.nl",
+          "url": "https://www.rodi.nl/haarlemmermeer/112-nieuws/515845/-update-dode-en-drie-gewonden-bij-ernstig-ongeval-tussen-busje-en-vrachtwagen-in-hoofddorp",
+          "publishedDate": "Wed, 16 Dec 2026 04:36:00 GMT",
+          "description": "HOOFDDORP – Bij een ernstig verkeersongeval op The Crossing in Hoofddorp is woensdag een persoon om het leven gekomen. Drie anderen raakten gewond."
         },
         {
-          "title": "Dode en drie gewonden bij botsing vrachtwagen en bestelbus",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/artikel/dode-en-drie-gewonden-bij-botsing-vrachtwagen-en-bestelbus",
-          "publishedDate": "Wed, 16 Dec 2026 05:02:00 GMT",
-          "description": "Bij een verkeersongeluk op de Circular Avenue in Hoofddorp is een persoon overleden. Dat laat de politie woensdag weten. Drie anderen die bij het ongeluk betrokken waren, zijn gewond. Hoe zij eraan to ..."
+          "title": "Dode en drie gewonden bij ongeval tussen busje en vrachtwagen in Hoofddorp",
+          "source": "haarlemmermeer.nieuws",
+          "url": "https://haarlemmermeer.nieuws.nl/112/dode-en-drie-gewonden-bij-ongeval-tussen-busje-en-vrachtwagen-in-hoofddorp",
+          "publishedDate": "Wed, 16 Dec 2026 04:31:00 GMT",
+          "description": "HOOFDDORP - Bij een ernstig verkeersongeval op The Crossing in Hoofddorp is woensdag een persoon om het leven gekomen. Drie anderen raakten gewond. Het ongeval gebeurde ter hoogte van de Circular Aven ..."
         },
         {
           "title": "Persoon gereanimeerd na ernstig ongeval in Hoofddorp: hulpdiensten rukken uit",
@@ -681,13 +493,6 @@
           "url": "https://www.rodi.nl/haarlemmermeer/112-nieuws/515843/persoon-gereanimeerd-na-ernstig-ongeval-in-hoofddorp-hulpdiensten-rukken-uit",
           "publishedDate": "Wed, 16 Dec 2026 04:14:00 GMT",
           "description": "HOOFDDORP – Op The Crossing in Hoofddorp heeft woensdag een ernstig ongeval plaatsgevonden. Meerdere hulpdiensten zijn met spoed opgeroepen om hulp te verlenen."
-        },
-        {
-          "title": "Bedrijf achter Fiat, Peugeot en Opel verhuisde naar Nederland. Nu loopt het grote risico’s",
-          "source": "Follow the Money",
-          "url": "https://www.ftm.nl/artikelen/bedrijf-achter-fiat-peugeot-en-opel-verhuisde-naar-nederland-nu-loopt-het-grote-risicos",
-          "publishedDate": "Wed, 16 Dec 2026 04:00:00 GMT",
-          "description": "Stellantis, het bedrijf achter automerken als Fiat, Chrysler, Peugeot en Opel, heeft grote risico’s genomen bij de fiscale verhuizing naar Hoofddorp in 2021. Dat blijkt uit onderzoek van de Universite ..."
         },
         {
           "title": "Man (56) overleden bij botsing tussen bestelbus en vrachtwagen in Hoofddorp",
@@ -702,6 +507,89 @@
           "url": "https://www.hardnieuws.nl/noord-holland/hoofddorp/dode-en-gewonden-bij-ongeval-tussen-twee-voertuigen-circular-avenue-hoofddorp-76640.html",
           "publishedDate": "Wed, 16 Dec 2026 02:15:00 GMT",
           "description": "HOOFDDORP - Woensdagochtend 16 december, rond 11.20 uur, heeft een ongeval met letsel plaatsgevonden aan de Circular Avenue in Hoofddorp. Bij de aanrijding ..."
+        },
+        {
+          "title": "Weinig energiek Hoofddorp speelt gelijk in Hoogland",
+          "source": "Het Amsterdamsche Voetbal",
+          "url": "https://www.hetamsterdamschevoetbal.nl/weinig-energiek-hoofddorp-speelt-gelijk-in-hoogland/",
+          "publishedDate": "Sun, 13 Dec 2026 11:57:00 GMT",
+          "description": "Weinig energiek Hoofddorp speelt gelijk in Hoogland. Vorig weekend versloeg Hoofddorp nog hoogvlieger HBC op eigen veld met 4-1 ..."
+        }
+      ]
+    },
+    {
+      "keyword": "liverpool - bournemouth",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Mogelijk zelfs zes Engelse clubs de Champions League in, bizar scenario blijft mogelijk voor Arne Slot",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/voetbal/mogelijk-zelfs-zes-engelse-clubs-de-champions-league-in-bizar-scenario-blijft-mogelijk-voor-arne-slot~a6986c9e/",
+          "publishedDate": "Sun, 24 May 2026 08:31:00 GMT",
+          "description": "De kans bestaat dat Engeland volgend seizoen zes clubs afvaardigt in de Champions League. Dat is het geval als Liverpool vandaag op de slotdag nog over Aston Villa gaat op de ranglijst. Een play-off t ..."
+        },
+        {
+          "title": "Liverpool naar halve finales na twee goals van Mu&#241;oz tegen Bournemouth",
+          "source": "voetbalfocus",
+          "url": "https://voetbalfocus.be/liverpool-bournemouth-munoz-halve-finales-league-cup/",
+          "publishedDate": "Wed, 16 Dec 2026 15:52:00 GMT",
+          "description": "De ploeg van Andoni Iraola gaf op Anfield een voorsprong van vier doelpunten deels uit handen, maar won met 4-2."
+        },
+        {
+          "title": "Vorig seizoen enorm geflopt bij Ajax, nu schrijft hij geschiedenis bij Liverpool",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/james-mcconnell-liverpool-eerste-goal-bournemouth-ajax",
+          "publishedDate": "Wed, 16 Dec 2026 14:22:00 GMT",
+          "description": "Vorig seizoen nog geruisloos weggestuurd bij Ajax, nu de gevierde man op Anfield: James McConnell beleeft droomavond met eerste seniorgoal voor Liverpool!"
+        },
+        {
+          "title": "Liverpool wint in doelpuntrijk duel van Bournemouth en staat in halve finale beker",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/liverpool-wint-in-doelpuntrijk-duel-van-bournemouth-en-staat-in-halve-finale-beker/ar-AA2jIDes",
+          "publishedDate": "Wed, 16 Dec 2026 14:06:00 GMT",
+          "description": "Liverpool bekert verder na de overwinning op AFC Bournemouth in de League Cup: 4-2. Oud-Ajacied James McConnell scoorde nog voor The Reds."
+        },
+        {
+          "title": "Oud-Ajacied McConnell schittert tijdens feestavond voor Liverpool",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/oud-ajacied-mcconnell-schittert-tijdens-feestavond-voor-liverpool/ar-AA2jIbpL",
+          "publishedDate": "Wed, 16 Dec 2026 13:52:00 GMT",
+          "description": "Liverpool heeft zich met een 4-2 zege op Bournemouth van de halve finale van de League Cup verzekerd. Bij The Reds kreeg James McConnell weer de kans en die greep hij met beide handen: de voormalige h ..."
+        },
+        {
+          "title": "Liverpool vs Bournemouth: voorspelling, tips, en odds | Carabao Cup",
+          "source": "Eurosport",
+          "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/liverpool-vs-bournemouth-voorspelling-tips-en-odds-carabao-cup-16-12-26/",
+          "publishedDate": "Wed, 16 Dec 2026 13:00:00 GMT",
+          "description": "Liverpool bereikte de laatste acht met een 3-1 zege op Tottenham Hotspur in de derde ronde en versloeg Chelsea op Anfield na een 1-1 gelijkspel op 28 oktober met 6-5 na strafschoppen."
+        },
+        {
+          "title": "Wembley komt dichtbij: Liverpool treft een van zijn favoriete tegenstanders",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/wembley-komt-dichtbij-liverpool-treft-een-van-zijn-favoriete-tegenstanders",
+          "publishedDate": "Wed, 16 Dec 2026 01:00:00 GMT",
+          "description": "ADVERTORIAL – De Engelse voetbalkalender biedt voor verschillende teams ook deze midweek geen ruimte om even op adem te komen. Liverpool en AFC Bournemouth strijden woensdagavond op Anfield om een ple ..."
+        },
+        {
+          "title": "Liverpool vs Bournemouth Voorspelling, Opstellingen &amp; Statistieken",
+          "source": "Squawka",
+          "url": "https://www.squawka.com/nl/nieuws/efl-cup/liverpool-bournemouth-voorspelling-opstellingen-statistieken/",
+          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "description": "Liverpool ontvangt Bournemouth in de EFL Cup. Bekijk onze voorspelling, drie wedtips, actuele odds, statistieken en de bet365-livestream."
+        },
+        {
+          "title": "Waar en hoe laat kijk je Liverpool tegen Bournemouth in de EFL Cup?",
+          "source": "VoetbalNieuws.nl",
+          "url": "https://www.voetbalnieuws.nl/nieuws/2170225/liverpool-bournemouth-live-kijken-waar-en-hoe-laat-vn.html",
+          "publishedDate": "Mon, 14 Dec 2026 08:50:00 GMT",
+          "description": "Waar kun je Liverpool - Bournemouth live kijken? Het duel in de kwartfinales van de EFL Cup begint woensdag 16 december om 21.00 uur en is te zien via Viaplay."
+        },
+        {
+          "title": "Liverpool pakt door twee late goals toch nog drie punten tegen Bournemouth: ‘Het was een emotionele avond’",
+          "source": "AD",
+          "url": "https://www.ad.nl/voetbal/liverpool-pakt-door-twee-late-goals-toch-nog-drie-punten-tegen-bournemouth-het-was-een-emotionele-avond~a6181b8f/",
+          "publishedDate": "Fri, 15 Aug 2025 01:13:00 GMT",
+          "description": "Liverpool is het nieuwe seizoen in de Premier League op spectaculaire wijze begonnen. De ploeg van Arne Slot leek in de eerste speelronde direct twee punten te gaan verspelen, maar in de 88ste minuut ..."
         }
       ]
     }
