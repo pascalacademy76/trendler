@@ -1,43 +1,155 @@
 {
-  "fetchedAt": "2026-12-17T09:15:32.984Z",
+  "fetchedAt": "2026-12-17T15:56:07.294Z",
   "trends": [
     {
-      "keyword": "gvvv - feyenoord",
-      "trafficLabel": "100K+",
+      "keyword": "griepgolf",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "GVVV-aanvoerder voorspelt mooie bekeravond: 'Gaan met 2-1 winnen van Feyenoord'",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2170683/gvvv-aanvoerder-mitch-willems-voorspelt-bekerzege-op-feyenoord.html",
-          "publishedDate": "Wed, 16 Dec 2026 15:49:00 GMT",
-          "description": "GVVV-aanvoerder Mitch Willems kijkt enorm uit naar de bekerontmoeting met Feyenoord van woensdagavond. De amateurclub uit Veenendaal is het laatste nieuws uit Rotterdam ook niet ontschoten en ruikt da"
+          "title": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/16/rivm-meldt-griepgolf-in-nederland-en-roept-op-tot-preventieve-maatregelen-als-afstand-houden-en-mondkapjes-a4943971",
+          "publishedDate": "Wed, 16 Dec 2026 10:56:00 GMT",
+          "description": "Luchtweginfecties: De golf van luchtweginfecties valt nu vroeger dan afgelopen jaar. Ook corona en het RS-virus zijn aan een opmars bezig."
         },
         {
-          "title": "TERUGLEZEN GVVV-FEYENOORD | Doelman amateurs: ‘Ik zal het shirt van de Feyenoord-keeper wel krijgen’ • Onze verslaggevers blikken terug",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/voetbal-de-vallei/teruglezen-gvvv-feyenoord-doelman-amateurs-ik-zal-het-shirt-van-de-feyenoord-keeper-wel-krijgen-onze-verslaggevers-blikken-terug~a897787f/",
-          "publishedDate": "Tue, 15 Dec 2026 16:15:00 GMT",
-          "description": "GVVV nam het woensdagavond in de tweede ronde van de KNVB-beker op tegen Feyenoord. De Veenendaalse amateurclub kon de profs uit Rotterdam bijna &#233;&#233;n helft bijbenen. Lees hier alles over de wedstrijd i"
+          "title": "Griepgolf in Nederland eerder begonnen dan in voorgaande jaren",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2644204-griepgolf-in-nederland-eerder-begonnen-dan-in-voorgaande-jaren",
+          "publishedDate": "Wed, 16 Dec 2026 08:53:00 GMT",
+          "description": "De griepgolf is in Nederland eerder begonnen dan in voorgaande jaren, meldt het Rijksinstituut voor Volksgezondheid en Milieu (RIVM). De afgelopen twee weken werd het griepvirus vaker teruggezien in ..."
+        },
+        {
+          "title": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/gezondheid/6420098/griepgolf-komt-deze-winter-vroeg-relatief-veel-mensen-met-klachten.html",
+          "publishedDate": "Wed, 16 Dec 2026 08:38:00 GMT",
+          "description": "De griepgolf is dit jaar eerder dan gebruikelijk begonnen. Het RIVM zag de afgelopen twee weken een golf van luchtweginfecties in Nederland die veroorzaakt zijn door het griepvirus. Dat zijn genoeg in ..."
+        },
+        {
+          "title": "Vroege griepgolf in Nederland: wat zeggen de cijfers van het RIVM?",
+          "source": "amigoearuba.com",
+          "url": "https://amigoearuba.com/vroege-griepgolf-nederland-rivm-december-2026/",
+          "publishedDate": "Thu, 17 Dec 2026 00:26:00 GMT",
+          "description": "Het RIVM vindt vaker griep in onderzochte monsters. De 20 procent geldt voor een steekproef, niet voor de hele bevolking."
+        },
+        {
+          "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren",
+          "source": "Skipr",
+          "url": "https://www.skipr.nl/nieuws/rivm-griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren/",
+          "publishedDate": "Wed, 16 Dec 2026 13:17:00 GMT",
+          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren, meldt het RIVM woensdag. Het instituut zag het influenzavirus, dat een griepinfectie veroorzaakt, de afgelopen twee weken ..."
+        },
+        {
+          "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/binnenland/griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren~a33c2f72/",
+          "publishedDate": "Wed, 16 Dec 2026 09:58:00 GMT",
+          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren, meldt het RIVM woensdag. Het instituut trof het influenzavirus, dat griep veroorzaakt, de afgelopen twee weken duidelijk ..."
+        },
+        {
+          "title": "Griepgolf in Nederland eerder begonnen, ook corona in omloop",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griepgolf-nederland-eerder-begonnen-rivm",
+          "publishedDate": "Wed, 16 Dec 2026 07:34:00 GMT",
+          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren. Het RIVM ziet het influenzavirus de afgelopen weken duidelijk vaker terug."
+        },
+        {
+          "title": "Waarom de zware griepgolf uitblijft en er ook niet komt: expert Radboudumc legt het uit",
+          "source": "Gelderlander",
+          "url": "https://www.gelderlander.nl/gezond/waarom-de-zware-griepgolf-uitblijft-en-er-ook-niet-komt-expert-radboudumc-legt-het-uit~a024e6d1/",
+          "publishedDate": "Thu, 29 Jan 2026 23:15:00 GMT",
+          "description": "Een flink hogere en ook vroege griepgolf en mogelijk duizenden extra griepdoden: de onheilstijdingen waren eind vorig jaar niet van de lucht. Maar het is eind januari en er is nog niet eens sprake van ..."
+        },
+        {
+          "title": "Griepgolf blijft maar aanhouden: vooral peuters en ouderen ziek",
+          "source": "Limburger",
+          "url": "https://www.limburger.nl/gezondheid/griepgolf-blijft-maar-aanhouden-vooral-peuters-en-ouderen-ziek/22006460.html",
+          "publishedDate": "Tue, 06 Mar 2018 08:01:00 GMT",
+          "description": "De griepepidemie in Nederland woekert onvermoeibaar voort. Per 100.000 Nederlanders meldden zich er 162 met griepklachten bij de huisarts. Dat is ongeveer net zoveel als vorige week (163), en ruim ..."
+        },
+        {
+          "title": "Griepgolf in Nederland zwelt weer aan",
+          "source": "Limburger",
+          "url": "https://www.limburger.nl/gezondheid/griepgolf-in-nederland-zwelt-weer-aan/22006834.html",
+          "publishedDate": "Tue, 27 Feb 2018 12:58:00 GMT",
+          "description": "Het aantal Nederlanders met griepachtige verschijnselen is weer toegenomen. De griepgolf in ons land duurt nu al elf weken, twee weken langer dan gemiddeld. Volgens gezondheidsinstituut Nivel gingen ..."
         }
       ]
     },
     {
-      "keyword": "psv - vitesse",
-      "trafficLabel": "50K+",
+      "keyword": "lelystad",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "PSV-B veel te sterk voor Vitesse, nu wacht Lichtstad-derby • Feyenoord treft Ajax",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2644214-psv-b-veel-te-sterk-voor-vitesse-nu-wacht-lichtstad-derby-feyenoord-treft-ajax",
-          "publishedDate": "Wed, 16 Dec 2026 12:50:00 GMT",
-          "description": "Feyenoord was volgens interim-trainer Sipke Hulshoff wel toe aan &quot;een stukje positiviteit&quot;. Dankzij de 0-3 zege op GVVV mogen de geplaagde fans zich verheugen op een heet bekerpotje met Ajax. In Amsterdam, dus dat wordt een heet potje op tv."
+          "title": "Vernielingen bij basisscholen Lelystad zorgen voor frustratie",
+          "source": "Nationale Onderwijsgids",
+          "url": "https://www.nationaleonderwijsgids.nl/basisonderwijs/vernielingen-bij-basisscholen-lelystad-zorgen-voor-frustratie/",
+          "publishedDate": "Thu, 17 Dec 2026 05:47:00 GMT",
+          "description": "Basisscholen De Windroos en De Boeier in Lelystad zijn getroffen door vernielingen. Bij beide scholen zijn meerdere ramen ingegooid. Dat meldt Omroep Flevoland. Volgens De ..."
         },
         {
-          "title": "Kranten zien geslaagd experiment bij PSV: 'Hij wees ze de weg tegen Vitesse'",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/kranten-zien-geslaagd-experiment-bij-psv-hij-wees-ze-de-weg-tegen-vitesse/ar-AA2jL8Oo",
-          "publishedDate": "Thu, 17 Dec 2026 00:05:00 GMT",
-          "description": "Sam Lammers was woensdagavond de grote uitblinker bij PSV tijdens de 3-0 bekerzege op Vitesse. Die conclusie wordt getrokken door de Nederlandse ochtendkranten. Er is ook kritiek op het optreden van d"
+          "title": "Lelystad had alleenstaande moeder met kleuter niet zomaar op straat mogen zetten",
+          "source": "De Stentor",
+          "url": "https://www.destentor.nl/lelystad/lelystad-had-alleenstaande-moeder-met-kleuter-niet-zomaar-op-straat-mogen-zetten~acbd9384/",
+          "publishedDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+          "description": "De burgemeester van Lelystad sloot begin 2025 de woning van een alleenstaande moeder en haar 3-jarige kind, zonder te vragen of zij vervangende woonruimte kon vinden. Dat mocht niet, vindt de hoogste ..."
+        },
+        {
+          "title": "Deadline Lelystad Airport van tafel: besluit opnieuw vertraagd",
+          "source": "Up in the Sky",
+          "url": "https://www.upinthesky.nl/2026/12/17/deadline-lelystad-airport-van-tafel-besluit-opnieuw-vertraagd/",
+          "publishedDate": "Thu, 17 Dec 2026 02:00:00 GMT",
+          "description": "Het kabinet hoeft voorlopig nog geen beslissing te nemen over de natuurvergunning van Lelystad Airport. De Raad van State heeft natuurminister Jaimi van ..."
+        },
+        {
+          "title": "Vernielingen bij basisscholen De Windroos en De Boeier in Lelystad",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/vernielingen-bij-basisscholen-de-windroos-en-de-boeier-in-90812273",
+          "publishedDate": "Wed, 16 Dec 2026 23:00:00 GMT",
+          "description": "Bij twee Lelystadse basisscholen zijn ramen ingegooid en bakstenen door ruiten gegooid. Directeur Van Bruinessen meldt dat er mensen binnen waren tijdens hetincident."
+        },
+        {
+          "title": "Ov-ambassadeurs geven gratis reisadvies in Lelystad",
+          "source": "De Stentor",
+          "url": "https://www.destentor.nl/lelystad/ov-ambassadeurs-geven-gratis-reisadvies-in-lelystad~a85e4563/",
+          "publishedDate": "Wed, 16 Dec 2026 18:34:00 GMT",
+          "description": "De ov-ambassadeurs geven in Lelystad gratis advies over reizen met bus en trein in de wintermaanden. Dinsdag 5 januari is er een inloopspreekuur in FlevoMeer Bibliotheek en donderdag 28 januari in wij ..."
+        },
+        {
+          "title": "PI Lelystad start pilot met minder bewakers voor beperkt risico-gedetineerden",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/pi-lelystad-start-pilot-met-minder-bewakers-voor-beperkt-90700885",
+          "publishedDate": "Sun, 13 Dec 2026 05:19:00 GMT",
+          "description": "Gedetineerden die aan strenge voorwaarden voldoen, krijgen in de gevangenis in Lelystad straks meer meer vrijheid bij dagelijkse activiteiten, het gebruik van recreatieruimtes en de voorbereiding op h ..."
+        },
+        {
+          "title": "T-6 Texan en OV-10 Bronco te zien tijdens “Twilight Thunder” op Lelystad Airport",
+          "source": "Up in the Sky",
+          "url": "https://www.upinthesky.nl/2026/12/13/t-6-texan-en-ov-10-bronco-te-zien-tijdens-twilight-thunder-op-lelystad-airport/",
+          "publishedDate": "Sun, 13 Dec 2026 00:59:00 GMT",
+          "description": "Op zaterdag 19 december vindt onder de noemer Twilight Thunder op Lelystad Airport een uniek luchtvaartevenement plaats. ‘Historische vliegtuigen zullen ..."
+        },
+        {
+          "title": "Prestatieafspraken in Lelystad, meer woningen en verduurzaming",
+          "source": "Bouw en Uitvoering",
+          "url": "https://bouwenuitvoering.nl/actueel/prestatieafspraken-lelystad-2027-centrada/",
+          "publishedDate": "Fri, 11 Dec 2026 07:34:00 GMT",
+          "description": "Prestatieafspraken Lelystad 2027 getekend: Centrada bouwt meer woningen en verduurzaamt 1.200 huurwoningen. Lees wat er verandert."
+        },
+        {
+          "title": "Vanaf vrijdag negen dagen geen treinen tussen Zwolle en Lelystad: dit moet je weten",
+          "source": "RTV Focus Zwolle",
+          "url": "https://www.rtvfocuszwolle.nl/geen-treinen-zwolle-lelystad-december-2026/",
+          "publishedDate": "Wed, 09 Dec 2026 23:45:00 GMT",
+          "description": "Vanaf vrijdag 11 december rijden er negen dagen geen treinen tussen Zwolle en Lelystad. Dit zijn de vervangende bussen en omreisroutes."
+        },
+        {
+          "title": "Drie aanhoudingen bij ondermijningsacties Lelystad",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/10/drie-aanhoudingen-bij-ondermijningsacties-lelystad.html",
+          "publishedDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "description": "In Lelystad zijn tijdens ondermijningsacties drie verdachten aangehouden in verband met de handel in verdovende middelen. Het gaat om zowel soft- als harddrugs. Het betreft aanhoudingen tijdens lossta ..."
         }
       ]
     },
@@ -81,11 +193,11 @@
           "description": "De coalitie van D66, VVD en CDA hadden dit bij de start van het kabinet afgesproken. Het is de bedoeling dat mensen minder suiker gaan eten."
         },
         {
-          "title": "Mensen met thuisbatterij kunnen vanaf 2027 dubbele belasting voorkomen",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/economie/mensen-met-thuisbatterij-kunnen-vanaf-2027-dubbele-belasting-voorkomen~ad270f81/",
-          "publishedDate": "Mon, 07 Dec 2026 08:40:00 GMT",
-          "description": "Mensen met een thuisbatterij kunnen vanaf 1 januari 2027 voorkomen dat ze dubbele belasting over de opgespaarde stroom moeten betalen. Dat maakt staatssecretaris Eerenberg van financi&#235;n bekend. Het pr ..."
+          "title": "Waarom stijgt de OZB-belasting zo hard?",
+          "source": "NPO Radio 1",
+          "url": "https://www.nporadio1.nl/fragmenten/eenvandaag/01a283e7-3e10-737c-8ea5-0d77f97c3c96/2026-12-17-waarom-stijgt-de-ozb-belasting-zo-hard",
+          "publishedDate": "Thu, 17 Dec 2026 04:01:00 GMT",
+          "description": "Huiseigenaren gaan volgend jaar in veel gemeenten meer OZB-belasting betalen. In Son en Breugel stijgt de onroerendezaakbelasting zelfs met maar liefst 42,5 procent. Hoe komt het dat gemeenten deze ..."
         },
         {
           "title": "Nederlandse tak Pfizer betaalt extra belasting, crypto-scams, en het probleem met Zwitserland",
@@ -118,534 +230,527 @@
       ]
     },
     {
-      "keyword": "johnny de mol",
+      "keyword": "merel westrik",
       "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Johnny de Mol annuleert voorstellingen na tegenvallende kaartverkoop",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/cultuur-overig/6420060/johnny-de-mol-annuleert-voorstellingen-na-tegenvallende-kaartverkoop.html",
-          "publishedDate": "Wed, 16 Dec 2026 05:30:00 GMT",
-          "description": "Johnny de Mol heeft besloten drie voorstellingen van zijn theatertour Goed Dat Jij Bestaat te schrappen vanwege tegenvallende kaartverkoop. De presentator heeft het besluit met &quot;een beetje pijn in zij ..."
+          "title": "Merel Westrik pakt het met bonuskinderen anders aan na eigen ervaring met stiefouders",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/boulevard/artikel/5671011/merel-westrik-geen-moeder-rol-opeisen-bonuskinderen",
+          "publishedDate": "Wed, 16 Dec 2026 13:50:00 GMT",
+          "description": "Merel Westrik (47) heeft een fijne jeugd gehad, maar door de scheiding van haar ouders weet ze ook hoe ingewikkeld het kan zijn om op te groeien met een samengesteld gezin. In 'Boerderij van Dorst' ve ..."
         },
         {
-          "title": "Foto’s: dit is de prachtige vrouw van Johnny de Mol",
-          "source": "MAN MAN on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/foto-s-dit-is-de-prachtige-vrouw-van-johnny-de-mol/ar-AA1JIvUj",
-          "publishedDate": "Wed, 16 Dec 2026 23:33:47 GMT",
-          "description": "Maak kennis met Anouk van Schie, de vrouw van Johnny de Mol. Hier lees je alles over haar carri&#232;re."
-        },
-        {
-          "title": "Johnny de Mol krijgt zalen niet vol en schrapt shows",
-          "source": "Ditjes en Datjes",
-          "url": "https://www.ditjesendatjes.nl/johnny-de-mol-krijgt-zalen-niet-vol-en-schrapt-shows",
-          "publishedDate": "Wed, 16 Dec 2026 08:42:00 GMT",
-          "description": "Een pijnlijke tegenvaller voor Johnny de Mol. De presentator is genoodzaakt drie voorstellingen van zijn theatershow te schrappen."
-        },
-        {
-          "title": "Domper voor Johnny de Mol: theatershow loopt niet zoals gehoopt",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/domper-voor-johnny-de-mol-theatershow-loopt-niet-zoals-gehoopt/ar-AA2jGLCW",
-          "publishedDate": "Wed, 16 Dec 2026 07:50:34 GMT",
-          "description": "Het had een bijzonder theateravontuur moeten worden voor Johnny de Mol, maar amper anderhalve maand na de premi&#232;re van ..."
-        },
-        {
-          "title": "Johnny de Mol kampt met lege zalen, weigert smoesjes: ‘Wel eerlijk’",
-          "source": "Mediacourant",
-          "url": "https://www.mediacourant.nl/2026/12/johnny-de-mol-kampt-met-lege-zalen-weigert-smoesjes-wel-eerlijk/",
-          "publishedDate": "Wed, 16 Dec 2026 06:30:00 GMT",
-          "description": "Johnny de Mol oogst lof met de manier waarop hij omgaat met zijn tegenvallende kaartverkoop. Hij komt bij het annuleren van drie theatervoorstellingen eens n&#237;&#233;t met een of ander doorzichtig showbizzsm ..."
-        },
-        {
-          "title": "Johnny de Mol schrapt voorstellingen na tegenvallende kaartverkoop",
-          "source": "&amp;C (And See)",
-          "url": "https://www.andc.tv/entertainment/johnny-de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
-          "publishedDate": "Wed, 16 Dec 2026 06:00:00 GMT",
-          "description": "De theatertour van Johnny de Mol wordt iets korter dan gepland. De kaartverkoop voor zijn voorstelling Goed dat jij bestaat valt op een aantal plekken tegen. Daarom heeft de presentator besloten drie ..."
-        },
-        {
-          "title": "De Mol schrapt voorstellingen na tegenvallende kaartverkoop",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/de-mol-schrapt-voorstellingen-na-tegenvallende-kaartverkoop",
-          "publishedDate": "Wed, 16 Dec 2026 04:51:00 GMT",
-          "description": "Johnny de Mol annuleert shows in Almelo, Groningen en Den Helder wegens tegenvallende kaartverkoop. De rest van zijn tournee gaat gewoon door."
-        },
-        {
-          "title": "Johnny de Mol annuleert meerdere theatervoorstellingen: 'Pijn in mijn hart'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/johnny-de-mol-annuleert-meerdere-theatervoorstellingen-pijn-in-mijn-hart",
-          "publishedDate": "Wed, 16 Dec 2026 04:32:00 GMT",
-          "description": "Johnny de Mol annuleert met pijn in zijn hart drie theatervoorstellingen van 'Goed Dat Jij Bestaat' door tegenvallende kaartverkoop, maar de rest van de tour gaat door."
-        },
-        {
-          "title": "H&#237;erom schrapt Johnny de Mol verschillende theatershows",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/johnny-de-mol-theatershow-geannuleerd/",
-          "publishedDate": "Wed, 16 Dec 2026 04:12:00 GMT",
-          "description": "Een tegenvaller voor Johnny de Mol: drie geplande avonden van zijn persoonlijke theatershow Goed dat jij bestaat gaan niet door. De kaartverkoop in Almelo, Groningen en Den Helder kwam onvoldoende op ..."
-        },
-        {
-          "title": "Johnny de Mol en vrouw Anouk verwachten derde kind: 'We zijn heel dankbaar'",
-          "source": "NU",
-          "url": "https://www.nu.nl/achterklap/6416702/johnny-de-mol-en-vrouw-anouk-verwachten-derde-kind-we-zijn-heel-dankbaar.html",
-          "publishedDate": "Mon, 16 Nov 2026 00:55:00 GMT",
-          "description": "Johnny de Mol en zijn vrouw Anouk de Mol-van Schie verwachten hun derde kind samen. De 47-jarige presentator en de 44-jarige zangeres krijgen een meisje. &quot;Afgelopen week was de twaalfwekenecho en toen ..."
-        }
-      ]
-    },
-    {
-      "keyword": "maarten van rossem",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Extra politiecontroles in straat Maarten van Rossem na doodsbedreigingen",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/achterklap/6420112/extra-politiecontroles-in-straat-maarten-van-rossem-na-doodsbedreigingen.html",
-          "publishedDate": "Wed, 16 Dec 2026 10:56:00 GMT",
-          "description": "Maarten van Rossem wordt met de dood bedreigd na uitspraken over Forum voor Democratie-leider Thierry Baudet. De politie heeft Van Rossem laten weten dat de beveiliging in zijn straat wordt opgeschroe ..."
-        },
-        {
-          "title": "Extra politiecontroles in straat Maarten van Rossem: hij wordt met de dood bedreigd na uitspraken over Baudet",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/extra-politiecontroles-in-straat-maarten-van-rossem-hij-wordt-met-de-dood-bedreigd-na-uitspraken-over-baudet~af0b54c2/",
-          "publishedDate": "Wed, 16 Dec 2026 09:59:00 GMT",
-          "description": "Historicus Maarten van Rossem is met de dood bedreigd na zijn recente uitspraken over politicus Thierry Baudet. In een fragment op Instagram vertelt hij hoe er twee agenten aan de deur kwamen om hem o ..."
-        },
-        {
-          "title": "Maarten van Rossem meldt doodsbedreigingen na uitspraken over Thierry Baudet",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/maarten-van-rossem-doodsbedreigingen-thierry-baudet",
-          "publishedDate": "Wed, 16 Dec 2026 20:20:00 GMT",
-          "description": "De politie gaat extra surveilleren in de straat van Maarten van Rossem in Utrecht. De historicus zegt met de dood te zijn bedreigd nadat hij in zijn ..."
-        },
-        {
-          "title": "Maarten van Rossem nu zelf met de dood bedreigd: hoe loopt de rel rond Baudet af?",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/maarten-van-rossem-nu-zelf-met-de-dood-bedreigd-hoe-loopt-de-rel-rond-baudet-af/ar-AA2jH3wi",
-          "publishedDate": "Wed, 16 Dec 2026 07:17:09 GMT",
-          "description": "Wat begon met een omstreden uitspraak in een podcast, heeft voor Maarten van Rossem een onverwachte wending gekregen. De historicus, tegen wie Forum voor Democratie aangifte wil doen wegens bedreiging ..."
-        },
-        {
-          "title": "Utrechtse historicus Maarten van Rossem meldt doodsbedreiging na ophef rond podcast",
-          "source": "De Utrechtse Internet Courant",
-          "url": "https://www.duic.nl/algemeen/algemeen/61799/utrechtse-historicus-maarten-van-rossem-meldt-doodsbedreiging-na-ophef-rond-podcast",
-          "publishedDate": "Wed, 16 Dec 2026 06:02:00 GMT",
-          "description": "De Utrechtse historicus Maarten van Rossem is naar eigen zeggen met de dood bedreigd. De politie gaat daarom extra surveilleren in de omgeving van zijn woning."
-        },
-        {
-          "title": "Maarten van Rossem reageert op ophef na 'doodschieten Baudet'-uitspraak: 'Ik bedoelde er niets bijzonders mee'",
-          "source": "nieuwrechts",
-          "url": "https://nieuwrechts.nl/115031-maarten-van-rossem-reageert-op-ophef-na-doodschieten-baudet-uitspraak-ik-bedoelde-er-niets-bijzonders-mee",
-          "publishedDate": "Tue, 15 Dec 2026 00:44:00 GMT",
-          "description": "Forum voor Democratie doet aangifte tegen historicus en tv-persoonlijkheid Maarten van Rossem. In zijn eigen podcast zei Van Rossem dat &quot;we misschien Thierry Baudet ook dood laten schieten&quot; als FVD zo ..."
-        },
-        {
-          "title": "Maarten van Rossem over FVD-aangifte: 'Het is volledig uit de context gehaald'",
-          "source": "RTV Utrecht",
-          "url": "https://www.rtvutrecht.nl/nieuws/4132448/maarten-van-rossem-over-fvd-aangifte-het-is-volledig-uit-de-context-gehaald",
-          "publishedDate": "Mon, 14 Dec 2026 09:46:00 GMT",
-          "description": "Forum voor Democratie (FVD) gaat aangifte doen tegen Utrechtse historicus Maarten van Rossem na uitspraken die hij heeft gedaan in zijn podcast. Daarin vergeleek van Rossem FVD met de NSB. &quot;Als dat zo ..."
-        },
-        {
-          "title": "Forum doet aangifte tegen Van Rossem na tirade over Baudet: 'Dan kunnen we die misschien ook dood laten schieten'",
-          "source": "Panorama",
-          "url": "https://panorama.nl/artikel/712889/forum-doet-aangifte-tegen-van-rossem-na-tirade-over-baudet-dan-kunnen-we-die-misschien-ook-dood-laten-schieten",
-          "publishedDate": "Mon, 14 Dec 2026 07:59:00 GMT",
-          "description": "Forum voor Democratie onderneemt stappen tegen Maarten van Rossem na uitspraken over Thierry Baudet die hij deed in zijn podcast."
-        },
-        {
-          "title": "FVD doet aangifte tegen Maarten van Rossem na podcastuitspraak over Thierry Baudet",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/fvd-doet-aangifte-tegen-maarten-van-rossem-na-podcastuitspraak-over-thierry-baudet-90711317",
-          "publishedDate": "Sun, 13 Dec 2026 15:40:00 GMT",
-          "description": "Het Forum voor Democratie heeft aangifte gedaan tegen historicus Maarten van Rossem na een opvatting in zijn podcast waarin hij FVD vergelijkt met de NSB en suggereert dat Thierry Baudet doodgeschoten ..."
-        },
-        {
-          "title": "Maarten van Rossem onderzoekt nalatenschap Pieter d'Hont en vraagt aandacht voor bedreigd RIVM-reli&#235;f",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/maarten-van-rossem-duikt-in-leven-en-nalatenschap-van-90705238",
-          "publishedDate": "Sun, 13 Dec 2026 09:11:00 GMT",
-          "description": "Beeldhouwer Pieter d'Hont staat bekend om zijn iconische standbeelden in Utrecht. historicus Maarten van Rossem onthult diens rijke oeuvre en waarschuwt voor verlies van een monumentaal reli&#235;f."
-        }
-      ]
-    },
-    {
-      "keyword": "wouter goes",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Go Ahead-spits Victor Edvardsen zegt sorry voor spandoek met Wouter Goes: ‘Was grappig bedoeld’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/go-ahead-spits-victor-edvardsen-zegt-sorry-voor-spandoek-met-wouter-goes-was-grappig-bedoeld~a65e5570/",
-          "publishedDate": "Thu, 24 Apr 2025 08:18:00 GMT",
-          "description": "De spelers van Go Ahead Eagles zijn woensdagavond op grootse wijze gehuldigd na het winnen van de KNVB-beker, de eerste in de clubhistorie. Tijdens de huldiging door Deventer toonde Eagles-spits Victo ..."
-        },
-        {
-          "title": "Wouter Goes: 'Dit is niet normaal'",
-          "source": "Voetbalzone on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/wouter-goes-baalt-flink-na-benauwde-bekerzege-az-dit-is-niet-normaal/ar-AA2jKbnA",
-          "publishedDate": "Wed, 16 Dec 2026 23:03:11 GMT",
-          "description": "Wouter Goes was bepaald niet gelukkig na afloop van HSV Hoek - AZ in de tweede ronde van de Eurojackpot KNVB Beker. De verdediger had geen goed woord over voor het kunstgrasveld op Sportpark Denoek."
-        },
-        {
-          "title": "Omstandigheden in Hoek vindt AZ'er Wouter Goes wel mooi: &quot;Leuk dat dit in de beker kan&quot;",
-          "source": "NH Nieuws",
-          "url": "https://www.nhnieuws.nl/nieuws/366610/omstandigheden-in-hoek-vindt-azer-wouter-goes-wel-mooi-leuk-dat-dit-in-de-beker-kan",
-          "publishedDate": "Wed, 16 Dec 2026 15:58:00 GMT",
-          "description": "AZ boekt met moeite 3-1 zege bij Hoek in de KNVB-beker en bereikt de achtste finales. Kleedkamers zorgden voor hilariteit. Nu wacht FC Utrecht. Lees verder."
-        },
-        {
-          "title": "Wouter Goes haalt uit na bekerduel tegen Hoek: 'Dit is niet normaal'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/wouter-goes-az-kritiek-kunstgras-hoek-knvb-beker",
-          "publishedDate": "Wed, 16 Dec 2026 15:54:00 GMT",
-          "description": "AZ bekert door, maar aanvoerder Wouter Goes is na afloop witheet over het kunstgras bij HSV Hoek: 'Dit veld is echt niet normaal, de bal rolt voor geen meter.' ..."
-        },
-        {
-          "title": "Goes hekelt omstandigheden bij amateurclub Hoek: 'De bal rolt voor geen meter'",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2171052/goes-verbaasd-over-veld-bij-hoek.html",
-          "publishedDate": "Wed, 16 Dec 2026 15:49:00 GMT",
-          "description": "Wouter Goes heeft na de moeizame bekerzege van AZ op Hoek zijn verbazing uitgesproken over de staat van het veld in Zeeland. De verdediger vond het bijzonder lastig voetballen op Sportpark Denoek, waa ..."
-        },
-        {
-          "title": "Goes hekelt veld van HSV Hoek: 'Dit is niet normaal'",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/goes-hekelt-veld-van-hsv-hoek-dit-is-niet-normaal/ar-AA2jI93F",
-          "publishedDate": "Wed, 16 Dec 2026 13:53:45 GMT",
-          "description": "Wouter Goes heeft weinig plezier beleefd aan het spelen op het veld van HSV Hoek. De aanvoerder van AZ zag zijn ploeg ploeteren in Zeeland, maar uiteindelijk toch doorgaan in de Eurojackpot KNVB Beker ..."
-        },
-        {
-          "title": "Wouter Goes haalt uit naar Peter Bosz: 'Dat mag niet van hem'",
-          "source": "PSV Inside",
-          "url": "https://www.psvinside.nl/kritiek/wouter-goes-haalt-uit-naar-peter-bosz-dat-mag-niet-van-hem",
-          "publishedDate": "Sun, 06 Dec 2026 10:02:00 GMT",
-          "description": "Wouter Goes haalt fel uit naar Peter Bosz: “Dat mag niet van hem.” Grote kritiek na recente uitspraken in het voetbalkamp."
-        },
-        {
-          "title": "Wangedrag van Wouter Goes onthuld: 'Ik word helemaal gek van hem'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/11/sydney-van-hooijdonk-kritiek-wouter-goes",
-          "publishedDate": "Mon, 30 Nov 2026 00:14:00 GMT",
-          "description": "Een ziedende Sydney van Hooijdonk na PEC Zwolle - AZ: 'Ik word er helemaal gek van. Morgen heb ik een blauwe plek op mijn biceps.' Ook Goes reageert."
-        },
-        {
-          "title": "Echteld en Goes eensgezind: verdediger had tweede gele kaart moeten zien tegen PEC",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/echteld-en-goes-eensgezind-verdediger-had-tweede-gele-kaart-moeten-zien-tegen-pec/ar-AA2iuyDy",
-          "publishedDate": "Sun, 29 Nov 2026 12:55:00 GMT",
-          "description": "Wouter Goes was zondag weer eens hoofdrolspeler bij AZ. De mannetjesputter werd tegen PEC Zwolle ( 1-1 ) al in de rust gewisseld nadat hij in de eerste helft ontsnapte aan een tweede gele kaart. Dat l ..."
-        },
-        {
-          "title": "Pijnlijk oordeel over veelbesproken AZ-verdediger Wouter Goes: 'Daarom speelt hij nog in Nederland'",
-          "source": "sportnieuws",
-          "url": "https://sportnieuws.nl/eredivisie-voetbal/nieuws/pijnlijk-oordeel-over-veelbesproken-az-verdediger-wouter-goes-daarom-speelt-hij-nog-in-nederland-2026110111390660133/",
-          "publishedDate": "Sun, 01 Nov 2026 05:22:00 GMT",
-          "description": "AZ verloor zaterdagavond met 1-0 op bezoek bij Ajax. De Alkmaarders deden volgens Robert Maaskant zeker niet onder voor de Amsterdammers, maar toch viel hem &#233;&#233;n moment op. In de Sportnieuws.nl ..."
-        }
-      ]
-    },
-    {
-      "keyword": "griepgolf",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Griep is er vroeg bij dit jaar en dat leidt tot record ziekteverzuim",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/gezondheid/griep-is-er-vroeg-bij-dit-jaar-en-dat-leidt-tot-record-ziekteverzuim~bb188158/",
-          "publishedDate": "Thu, 17 Dec 2026 00:47:00 GMT",
-          "description": "De jaarlijkse griepgolf waart al volop rond, eerder dan gebruikelijk. Steeds meer mensen melden zich bij de huisarts."
-        },
-        {
-          "title": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/16/rivm-meldt-griepgolf-in-nederland-en-roept-op-tot-preventieve-maatregelen-als-afstand-houden-en-mondkapjes-a4943971",
-          "publishedDate": "Wed, 16 Dec 2026 10:56:00 GMT",
-          "description": "Luchtweginfecties: De golf van luchtweginfecties valt nu vroeger dan afgelopen jaar. Ook corona en het RS-virus zijn aan een opmars bezig."
-        },
-        {
-          "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren~a33c2f72/",
-          "publishedDate": "Wed, 16 Dec 2026 09:58:00 GMT",
-          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren, meldt het RIVM woensdag. Het instituut trof het influenzavirus, dat griep veroorzaakt, de afgelopen twee weken duidelijk ..."
-        },
-        {
-          "title": "Griepgolf in Nederland eerder begonnen dan in voorgaande jaren",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2644204-griepgolf-in-nederland-eerder-begonnen-dan-in-voorgaande-jaren",
-          "publishedDate": "Wed, 16 Dec 2026 08:53:00 GMT",
-          "description": "De griepgolf is in Nederland eerder begonnen dan in voorgaande jaren, meldt het Rijksinstituut voor Volksgezondheid en Milieu (RIVM). De afgelopen twee weken werd het griepvirus vaker teruggezien in ..."
-        },
-        {
-          "title": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/gezondheid/6420098/griepgolf-komt-deze-winter-vroeg-relatief-veel-mensen-met-klachten.html",
-          "publishedDate": "Wed, 16 Dec 2026 08:38:00 GMT",
-          "description": "De griepgolf is dit jaar eerder dan gebruikelijk begonnen. Het RIVM zag de afgelopen twee weken een golf van luchtweginfecties in Nederland die veroorzaakt zijn door het griepvirus. Dat zijn genoeg in ..."
-        },
-        {
-          "title": "Ziekteverzuim in november hoogste in bijna twintig jaar, jaarrecord in zicht",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/ziekteverzuim-hoogste-niveau-twintig-jaar-record-2026",
-          "publishedDate": "Thu, 17 Dec 2026 01:07:00 GMT",
-          "description": "Het ziekteverzuim in Nederland is in november gestegen naar 5,4 procent. In bijna twintig jaar tijd lag het verzuim in een novembermaand niet zo hoog."
-        },
-        {
-          "title": "Vroege griepgolf in Nederland: wat zeggen de cijfers van het RIVM?",
-          "source": "amigoearuba.com",
-          "url": "https://amigoearuba.com/vroege-griepgolf-nederland-rivm-december-2026/",
-          "publishedDate": "Thu, 17 Dec 2026 00:26:00 GMT",
-          "description": "Het RIVM vindt vaker griep in onderzochte monsters. De 20 procent geldt voor een steekproef, niet voor de hele bevolking."
-        },
-        {
-          "title": "Griepgolf in Nederland eerder begonnen, ook corona in omloop",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griepgolf-nederland-eerder-begonnen-rivm",
-          "publishedDate": "Wed, 16 Dec 2026 07:34:00 GMT",
-          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren. Het RIVM ziet het influenzavirus de afgelopen weken duidelijk vaker terug."
-        },
-        {
-          "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/griepgolf-nederland-vroeg-begonnen-rivm-br/",
-          "publishedDate": "Wed, 16 Dec 2026 07:33:00 GMT",
-          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren, meldt het RIVM woensdag. Het instituut zag het influenzavirus, dat een griepinfectie veroorzaakt, de afgelopen twee weken ..."
-        },
-        {
-          "title": "Waarom de zware griepgolf uitblijft en er ook niet komt: expert Radboudumc legt het uit",
-          "source": "Gelderlander",
-          "url": "https://www.gelderlander.nl/gezond/waarom-de-zware-griepgolf-uitblijft-en-er-ook-niet-komt-expert-radboudumc-legt-het-uit~a024e6d1/",
-          "publishedDate": "Thu, 29 Jan 2026 23:15:00 GMT",
-          "description": "Een flink hogere en ook vroege griepgolf en mogelijk duizenden extra griepdoden: de onheilstijdingen waren eind vorig jaar niet van de lucht. Maar het is eind januari en er is nog niet eens sprake van ..."
-        }
-      ]
-    },
-    {
-      "keyword": "lelystad",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "112 Lelystad: actueel overzicht 112 meldingen vandaag",
-          "source": "Alarmeringen",
-          "url": "https://alarmeringen.nl/flevoland/lelystad/",
-          "publishedDate": "Thu, 17 Dec 2026 01:04:00 GMT",
-          "description": "Het actuele overzicht van 112 meldingen en 112 nieuws uit Lelystad van vandaag afkomstig van de brandweer, ambulance, traumahelikopter, politie en andere 112 hulpdiensten."
-        },
-        {
-          "title": "Vernielingen bij basisscholen De Windroos en De Boeier in Lelystad",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/vernielingen-bij-basisscholen-de-windroos-en-de-boeier-in-90812273",
-          "publishedDate": "Wed, 16 Dec 2026 23:00:00 GMT",
-          "description": "Bij twee Lelystadse basisscholen zijn ramen ingegooid en bakstenen door ruiten gegooid. Directeur Van Bruinessen meldt dat er mensen binnen waren tijdens hetincident."
-        },
-        {
-          "title": "Deadline Lelystad Airport van tafel: besluit opnieuw vertraagd",
-          "source": "Up in the Sky",
-          "url": "https://www.upinthesky.nl/2026/12/17/deadline-lelystad-airport-van-tafel-besluit-opnieuw-vertraagd/",
-          "publishedDate": "Wed, 16 Dec 2026 12:00:00 GMT",
-          "description": "Het kabinet hoeft voorlopig nog geen beslissing te nemen over de natuurvergunning van Lelystad Airport. De Raad van State heeft natuurminister Jaimi van ..."
-        },
-        {
-          "title": "Hoogste rechter geeft minister uitstel over Lelystad Airport, actiegroep spreekt van tijdrekken",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/lelystad/hoogste-rechter-geeft-minister-uitstel-over-lelystad-airport-actiegroep-spreekt-van-tijdrekken~a7dad2cf/",
-          "publishedDate": "Wed, 16 Dec 2026 11:31:00 GMT",
-          "description": "Het kabinet hoeft voorlopig nog geen besluit te nemen over de cruciale natuurvergunning voor vakantievliegveld Lelystad Airport. De rechter dwong natuurminister Jaimi van Essen uiterlijk deze week een ..."
-        },
-        {
-          "title": "Verhuiscijfers CBS: helft van de verhuizers in Lelystad is 'import'",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/lelystad/verhuiscijfers-cbs-helft-van-de-verhuizers-in-lelystad-is-import~a842338a/",
-          "publishedDate": "Mon, 14 Dec 2026 09:30:00 GMT",
-          "description": "Ongeveer de helft van alle mensen die de afgelopen jaren een huis in Lelystad hebben gevonden, woonde al in de gemeente. De andere helft van de verhuizers was 'import', blijkt uit cijfers van het Cent ..."
-        },
-        {
-          "title": "PI Lelystad start pilot met minder bewakers voor beperkt risico-gedetineerden",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/pi-lelystad-start-pilot-met-minder-bewakers-voor-beperkt-90700885",
-          "publishedDate": "Sun, 13 Dec 2026 05:19:00 GMT",
-          "description": "Gedetineerden die aan strenge voorwaarden voldoen, krijgen in de gevangenis in Lelystad straks meer meer vrijheid bij dagelijkse activiteiten, het gebruik van recreatieruimtes en de voorbereiding op h ..."
-        },
-        {
-          "title": "T-6 Texan en OV-10 Bronco te zien tijdens “Twilight Thunder” op Lelystad Airport",
-          "source": "Up in the Sky",
-          "url": "https://www.upinthesky.nl/2026/12/13/t-6-texan-en-ov-10-bronco-te-zien-tijdens-twilight-thunder-op-lelystad-airport/",
-          "publishedDate": "Sun, 13 Dec 2026 00:59:00 GMT",
-          "description": "Op zaterdag 19 december vindt onder de noemer Twilight Thunder op Lelystad Airport een uniek luchtvaartevenement plaats. ‘Historische vliegtuigen zullen ..."
-        },
-        {
-          "title": "Prestatieafspraken in Lelystad, meer woningen en verduurzaming",
-          "source": "Bouw en Uitvoering",
-          "url": "https://bouwenuitvoering.nl/actueel/prestatieafspraken-lelystad-2027-centrada/",
-          "publishedDate": "Fri, 11 Dec 2026 07:34:00 GMT",
-          "description": "Prestatieafspraken Lelystad 2027 getekend: Centrada bouwt meer woningen en verduurzaamt 1.200 huurwoningen. Lees wat er verandert."
-        },
-        {
-          "title": "Vanaf vrijdag negen dagen geen treinen tussen Zwolle en Lelystad: dit moet je weten",
-          "source": "RTV Focus Zwolle",
-          "url": "https://www.rtvfocuszwolle.nl/geen-treinen-zwolle-lelystad-december-2026/",
-          "publishedDate": "Wed, 09 Dec 2026 23:45:00 GMT",
-          "description": "Vanaf vrijdag 11 december rijden er negen dagen geen treinen tussen Zwolle en Lelystad. Dit zijn de vervangende bussen en omreisroutes."
-        },
-        {
-          "title": "Drie aanhoudingen bij ondermijningsacties Lelystad",
-          "source": "politie.nl",
-          "url": "https://www.politie.nl/nieuws/2026/december/10/drie-aanhoudingen-bij-ondermijningsacties-lelystad.html",
-          "publishedDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-          "description": "In Lelystad zijn tijdens ondermijningsacties drie verdachten aangehouden in verband met de handel in verdovende middelen. Het gaat om zowel soft- als harddrugs. Het betreft aanhoudingen tijdens lossta ..."
-        }
-      ]
-    },
-    {
-      "keyword": "vodafoneziggo",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Gegevens bijna 150.000 klanten van VodafoneZiggo in handen van cybercriminelen, na kraak bij externe partij",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/gegevens-bijna-150-000-klanten-van-vodafoneziggo-in-handen-van-cybercriminelen-na-kraak-bij-externe-partij~a0716f5b9/",
-          "publishedDate": "Wed, 16 Dec 2026 08:13:00 GMT",
-          "description": "Door een cyberaanval bij een externe partij waarmee VodafoneZiggo samenwerkt voor het uitgeven van vouchers, zijn persoonlijke gegevens van ongeveer 148.000 klanten en werknemers gelekt."
-        },
-        {
-          "title": "Gegevens gelekt na grote cyberaanval op VodafoneZiggo",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/16/gegevens-gelekt-na-grote-cyberaanval-op-vodafoneziggo-a4943951",
-          "publishedDate": "Wed, 16 Dec 2026 06:43:00 GMT",
-          "description": "Namen, mailadressen en soms ook mobiele nummers en vouchergegevens van 148.000 klanten en werknemers van VodafoneZiggo zijn gelekt. Een extern bedrijf, Frontwave, waar het telecombedrijf mee samenwerk ..."
-        },
-        {
-          "title": "Gegevens van 148.000 klanten VodafoneZiggo gelekt na cyberaanval",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6420066/gegevens-van-148000-klanten-vodafoneziggo-gelekt-na-cyberaanval.html",
-          "publishedDate": "Wed, 16 Dec 2026 05:57:00 GMT",
-          "description": "De persoonlijke gegevens van ongeveer 148.000 klanten van VodafoneZiggo zijn gelekt na een cyberaanval bij een bedrijf waarmee de telecomprovider samenwerkt. Daarbij zijn onder meer namen, e-mailadres ..."
-        },
-        {
-          "title": "VodafoneZiggo: cyberaanval bij externe partij, gegevens 148.000 klanten gelekt",
+          "title": "Merel Westrik (47) is naast presentatrice van het Sinterklaasjournaal amateurtaxidermist: ‘Ik doe twee dagen over het opzetten van een mus’",
           "source": "Het Parool",
-          "url": "https://www.parool.nl/nederland/vodafoneziggo-cyberaanval-bij-externe-partij-gegevens-148-000-klanten-gelekt~b0716f5b9/",
-          "publishedDate": "Wed, 16 Dec 2026 05:54:00 GMT",
-          "description": "Door een cyberaanval bij een externe partij waarmee VodafoneZiggo samenwerkt voor de uitgifte van vouchers, zijn persoonlijke gegevens van ongeveer 148.000 klanten en werknemers gelekt."
+          "url": "https://www.parool.nl/de-klapstoel/merel-westrik-47-is-naast-presentatrice-van-het-sinterklaasjournaal-amateurtaxidermist-ik-doe-twee-dagen-over-het-opzetten-van-een-mus~bc995bf0/",
+          "publishedDate": "Thu, 03 Dec 2026 19:00:00 GMT",
+          "description": "Merel Westrik (47) is presentatrice van het Sinterklaasjournaal, waarvan vrijdag de laatste aflevering is. Tot kerst is ze dagelijks te zien in de Grote Top 2000 Quiz. Een interview aan de hand van st ..."
         },
         {
-          "title": "VodafoneZiggo test als eerste NL-provider upper 6GHz-band in live mobiel netwerk",
-          "source": "Tweakers",
-          "url": "https://tweakers.net/nieuws/255728/vodafoneziggo-test-als-eerste-nl-provider-upper-6ghz-band-in-live-mobiel-netwerk.html",
-          "publishedDate": "Wed, 16 Dec 2026 23:00:00 GMT",
-          "description": "VodafoneZiggo heeft een test uitgevoerd met de upper 6GHz-band in een live mobiel netwerk. De provider bouwde samen met Ericsson een end-to-endtestnetwerk met een prototyperadio die signaal leverde va ..."
+          "title": "Merel Westrik over haar rol als bonusmoeder: ‘Ze hebben al een vader en moeder’",
+          "source": "Vriendin",
+          "url": "https://www.vriendin.nl/nieuwtjes/merel-westrik-over-haar-rol-als-bonusmoeder/",
+          "publishedDate": "Thu, 17 Dec 2026 01:33:00 GMT",
+          "description": "Een samengesteld gezin kan soms best ingewikkeld zijn. Dat weet ook Merel Westrik, die zelf opgroeide met gescheiden ouders. De presentatrice neemt de ervaringen uit haar eigen jeugd dan ook bewust ..."
         },
         {
-          "title": "Datalek VodafoneZiggo treft 148.000 mensen – welke gegevens zijn gelekt?",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/datalek-vodafoneziggo-148000-klanten-gegevens-gelekt",
-          "publishedDate": "Wed, 16 Dec 2026 21:24:00 GMT",
-          "description": "Bij een cyberaanval op een leverancier van VodafoneZiggo zijn persoonsgegevens van ongeveer 148.000 klanten en medewerkers buitgemaakt. Het telecombedrijf ..."
+          "title": "Merel Westrik over haar rol als bonusmoeder: 'Daar wil ik proberen van weg te blijven'",
+          "source": "Kek Mama on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/merel-westrik-over-haar-rol-als-bonusmoeder-daar-wil-ik-proberen-van-weg-te-blijven/ar-AA2jM1Z0",
+          "publishedDate": "Thu, 17 Dec 2026 01:30:00 GMT",
+          "description": "Merel Westrik (47) vertelt in Boerderij van Dorst hoe ze omgaat met haar bonuskinderen. Haar aanpak komt rechtstreeks voort uit haar eigen jeugd, zo meldt RTL Boulevard. Die jeugd was fijn, benadrukt ..."
         },
         {
-          "title": "Gegevens klanten VodafoneZiggo gelekt: dit moet je weten (en doen)",
-          "source": "Android Planet",
-          "url": "https://www.androidplanet.nl/nieuws/vodafoneziggo-hack-uitleg/",
-          "publishedDate": "Wed, 16 Dec 2026 07:58:00 GMT",
-          "description": "Zit jij bij VodafoneZiggo? Dan liggen je gegevens op straat. Dat komt door een cyberaanval op een externe partij waar de provider mee werkt."
+          "title": "Merel Westrik vertelt in ‘Boerderij van Dorst’ openhartig over verboden liefde: ‘Moest weg bij RTL Nieuws’",
+          "source": "LINDA.nl",
+          "url": "https://www.linda.nl/entertainment/merel-westrik-boerderij-van-dorst~e84c16a4",
+          "publishedDate": "Wed, 16 Dec 2026 14:45:00 GMT",
+          "description": "Merel Westrik (47) is al jaren gelukkig met nieuwslezer Pepijn Crone (45). In Boerderij van Dorst vertelt ze hoe hun liefde ooit begon."
         },
         {
-          "title": "Gegevens bijna 150.000 klanten VodafoneZiggo gelekt na cyberaanval",
-          "source": "BNR Nieuwsradio",
-          "url": "https://www.bnr.nl/nieuws/tech-innovatie/10617105/gegevens-bijna-150-000-klanten-vodafoneziggo-gelekt-na-cyberaanval",
-          "publishedDate": "Wed, 16 Dec 2026 06:17:00 GMT",
-          "description": "Door een cyberaanval bij een externe partij waarmee VodafoneZiggo samenwerkt voor het uitgeven van vouchers, zijn persoonlijke gegevens van ongeveer 148.000 klanten en werknemers gelekt. Het gaat om n ..."
+          "title": "Merel Westrik over onverwachte zwangerschap: `Ik schrok daar zo van dat ik een fles wijn heb opengetrokken`",
+          "source": "Drimble",
+          "url": "https://drimble.nl/vrouw/moeder/108829498/merel-westrik-over-onverwachte-zwangerschap-ik-schrok-daar-zo-van-dat-ik-een-fles-wijn-heb-opengetrokken.html",
+          "publishedDate": "Mon, 07 Dec 2026 03:00:00 GMT",
+          "description": "Presentatrice Merel Westrik (47) is inmiddels een vertrouwd gezicht op televisie. Maar haar mooiste rol speelt zich thuis af: die van moeder van dochter Billie Mae. Samen met RTL Nieuws-presentator Pe ..."
         },
         {
-          "title": "Gegevens van 148.000 VodafoneZiggo-klanten gelekt: zo blijf je veilig",
-          "source": "iPhoned",
-          "url": "https://www.iphoned.nl/nieuws/vodafoneziggo-datalek/",
-          "publishedDate": "Wed, 16 Dec 2026 06:12:00 GMT",
-          "description": "Opgelet als je klant bent bij Vodafone of Ziggo! Door een cyberaanval zijn gegevens van 148.000 klanten gelekt. Zo bescherm je jezelf tegen oplichting."
+          "title": "NTR en Merel Westrik nemen afscheid van Jeroen Kramer",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/ntr-en-merel-westrik-nemen-afscheid-van-jeroen-kramer",
+          "publishedDate": "Fri, 04 Dec 2026 11:13:00 GMT",
+          "description": "NTR en Merel Westrik nemen afscheid van Jeroen Kramer, die na meer dan twintig jaar stopt als verslaggever bij Het Sinterklaasjournaal. Stuur hem een berichtje!"
         },
         {
-          "title": "VodafoneZiggo: gegevens van 148.000 klanten en werknemers uitgelekt",
-          "source": "dutchitleaders.nl",
-          "url": "https://www.dutchitleaders.nl/news/767703/gegevens-van-148-000-klanten-en-werknemers-van-vodafoneziggo-uitgelekt",
-          "publishedDate": "Wed, 16 Dec 2026 06:02:00 GMT",
-          "description": "De gegevens van ongeveer 148.000 klanten en werknemers van VodafoneZiggo zijn gelekt na een cyberaanval op Frontwave. Dat bedrijf werkt met VodafoneZiggo samen voor het uitgeven van vouchers."
+          "title": "Merel Westrik sliep meerdere keren op een matrasje bij haar zus: dit is waarom",
+          "source": "Vriendin",
+          "url": "https://www.vriendin.nl/nieuwtjes/merel-westrik-matrasje-bij-haar-zus/",
+          "publishedDate": "Wed, 02 Dec 2026 23:57:00 GMT",
+          "description": "Wat er ook gebeurt in het leven van Merel Westrik (47), op haar zussen Amber (44) en Kirsten (41) kan ze altijd rekenen."
+        },
+        {
+          "title": "Zusje Merel Westrik nu &#243;&#243;k gesloopt door Net5: spijt van RTL-exit?",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/11/zusje-merel-westrik-nu-ook-gesloopt-door-net5-spijt-van-rtl-exit/",
+          "publishedDate": "Fri, 20 Nov 2026 02:30:00 GMT",
+          "description": "Het is bijna een exacte herhaling van de geschiedenis: zeven jaar nadat Merel Westrik haar prominente positie bij RTL verruilde voor een kijkcijferflop op Net5, overkomt haar zusje Kirsten Westrik het ..."
+        },
+        {
+          "title": "Merel Westrik nieuwe juryvoorzitter Woutertje Pieterse Prijs",
+          "source": "MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/nieuws/merel-westrik-nieuwe-juryvoorzitter-woutertje-pieterse-prijs/ar-AA2d184f",
+          "publishedDate": "Sat, 26 Sep 2026 07:31:00 GMT",
+          "description": "Merel Westrik is de nieuwe juryvoorzitter van de Woutertje Pieterse Prijs. De journalist en presentatrice is de opvolger van Rik van de Westelaken, werd zaterdag bekendgemaakt in het NPO Radio ..."
         }
       ]
     },
     {
-      "keyword": "hoofddorp",
+      "keyword": "servië",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Dode en drie gewonden bij ernstig ongeluk tussen bestelbus en vrachtwagen in Hoofddorp",
+          "title": "Verwoeste Servische explosievenfabriek had een sleutelrol in de Europese defensie-industrie. Munitie maken wordt lastiger en duurder",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/16/verwoeste-servische-explosievenfabriek-had-een-sleutelrol-in-de-europese-defensie-industrie-munitie-maken-wordt-lastiger-en-duurder-a4943925",
+          "publishedDate": "Wed, 16 Dec 2026 06:13:00 GMT",
+          "description": "Gevolgen explosie Servi&#235;: De ontplofte explosievenfabriek in Servi&#235; produceerde als een van de weinige in Europa TNT, een essentieel element voor munitie. Nu de fabriek verwoest is, zal het gebrek aan ..."
+        },
+        {
+          "title": "Ramp bij munitiefabriek Servi&#235; slaat gat in productie explosieven die cruciaal zijn voor Europese herbewapening",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/wereld/ramp-bij-munitiefabriek-servie-slaat-gat-in-productie-explosieven-die-cruciaal-zijn-voor-europese-herbewapening~bf5b972e/",
+          "publishedDate": "Tue, 15 Dec 2026 18:59:00 GMT",
+          "description": "De explosies bij een munitiefabriek in Servi&#235; hebben een slag toegebracht aan de fabricage van militaire explosieven die cruciaal zijn voor de Europese herbewapening."
+        },
+        {
+          "title": "Servi&#235;rs rouwen en doneren bloed en goederen na ramp met explosievenfabriek: ‘Ik kreeg een glimlach op mijn gezicht door de enorme solidariteit’",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/15/serviers-rouwen-en-doneren-bloed-en-goederen-na-ramp-met-explosievenfabriek-ik-kreeg-een-glimlach-op-mijn-gezicht-door-de-enorme-solidariteit-a4943821",
+          "publishedDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "description": "Ramp explosievenfabriek Servi&#235;: Servi&#235; is in nationale rouw na de dodelijke explosies bij een springstoffenfabriek in het plaatsje Baric, nabij Belgrado. Op grote schaal worden hulpgoederen, geld en b ..."
+        },
+        {
+          "title": "Explosie munitiefabriek brengt oud zeer boven in Servi&#235;: verkiezingswinnaar Studentenlijst onder druk",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/explosie-munitiefabriek-brengt-oud-zeer-boven-in-servie-verkiezingswinnaar-studentenlijst-onder-druk~b60314d4/",
+          "publishedDate": "Mon, 14 Dec 2026 13:32:00 GMT",
+          "description": "De reusachtige explosies in Servi&#235; zetten grote druk op de progressieve Studentenlijst, die in oktober de verkiezingen won. Terwijl die partij treuzelt bij het vormen van een regering, pakt het oude r ..."
+        },
+        {
+          "title": "Nog altijd kleine explosies in Servi&#235;, extra veiligheidsmaatregelen in Polen",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/buitenland/6419825/nog-altijd-kleine-explosies-in-servie-extra-veiligheidsmaatregelen-in-polen.html",
+          "publishedDate": "Mon, 14 Dec 2026 05:27:00 GMT",
+          "description": "Hulpverleners zoeken maandag nog in het puin van de explosievenfabriek in Servi&#235; die afgelopen weekend is ontploft. Daarbij kwamen zeker veertien mensen om en raakten 1.700 mensen gewond. Ook klinken ..."
+        },
+        {
+          "title": "Servi&#235; verscherpt beveiliging militaire faciliteiten na explosie",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/buitenland/6419768/servie-verscherpt-beveiliging-militaire-faciliteiten-na-explosie.html",
+          "publishedDate": "Sun, 13 Dec 2026 15:05:00 GMT",
+          "description": "Servi&#235; heeft de veiligheidsmaatregelen bij alle militaire en defensie-installaties aangescherpt, maakte waarnemend president Aleksandar Čupic bekend. De maatregelen zijn een reactie op de ontploffing ..."
+        },
+        {
+          "title": "Europese steun voor Servi&#235; na explosie in wapenfabriek",
+          "source": "NPO Radio 1",
+          "url": "https://www.nporadio1.nl/fragmenten/nos-met-het-oog-op-morgen/01a280b8-6020-7148-a051-b120b16b9ba7/2026-12-16-europese-steun-voor-servie-na-explosie-in-wapenfabriek",
+          "publishedDate": "Wed, 16 Dec 2026 15:01:00 GMT",
+          "description": "De voorzitter van de Europese Commissie, Ursula von der Leyen, gaat naar Servi&#235;. Ze bezoekt het land morgen. Na de enorme explosie van afgelopen zaterdag vroeg Servi&#235; de EU officieel om hulp."
+        },
+        {
+          "title": "Brussel brengt hulp aan Servi&#235; in kaart na explosie",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/buitenland/brussel-brengt-hulp-aan-servie-in-kaart-na-explosie",
+          "publishedDate": "Wed, 16 Dec 2026 05:24:00 GMT",
+          "description": "Na een explosie in een munitiefabriek in Servi&#235; vielen zeker veertien doden en honderden gewonden. Brussel co&#246;rdineert hulp en stuurt steunverleners."
+        },
+        {
+          "title": "Servi&#235; vraagt Europese Unie om hulp na explosie munitiefabriek",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/buitenland/servie-vraagt-europese-unie-om-hulp-na-explosie-munitiefabriek",
+          "publishedDate": "Tue, 15 Dec 2026 02:50:00 GMT",
+          "description": "Na de explosie in een Servische munitiefabriek, met 14 doden en ruim 1700 gewonden, is EU-hulp ingeschakeld. De oorzaak is nog onbekend."
+        },
+        {
+          "title": "Servi&#235; scherpt beveiliging wapenindustrie aan na dodelijke explosies",
+          "source": "BNR Nieuwsradio",
+          "url": "https://www.bnr.nl/nieuws/internationaal/10617031/servie-scherpt-beveiliging-wapenindustrie-aan-na-dodelijke-explosies",
+          "publishedDate": "Mon, 14 Dec 2026 07:56:00 GMT",
+          "description": "De explosies vonden plaats in de fabriek Prva Iskra Namenska in Baric, zo'n 25 kilometer ten zuiden van Belgrado."
+        }
+      ]
+    },
+    {
+      "keyword": "batterij",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Duizenden huishoudens dreigen verzekering tegen brand te verliezen door te grote thuisbatterij",
           "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/112-nieuws-haarlemmermeer/dode-en-drie-gewonden-bij-ernstig-ongeluk-tussen-bestelbus-en-vrachtwagen-in-hoofddorp~ac9b4a89/",
-          "publishedDate": "Wed, 16 Dec 2026 04:36:00 GMT",
-          "description": "Op The Crossing en de Circular Avenue in Hoofddorp heeft woensdagochtend een ernstig ongeval plaatsgevonden tussen een vrachtwagen en een bestelbus. E&#233;n persoon is daarbij om het leven gekomen, drie a ..."
+          "url": "https://www.ad.nl/economie/duizenden-huishoudens-dreigen-verzekering-tegen-brand-te-verliezen-door-te-grote-thuisbatterij~affeaf54/",
+          "publishedDate": "Thu, 17 Dec 2026 07:01:00 GMT",
+          "description": "Door aangescherpte veiligheidseisen voor thuisbatterijen dreigen duizenden woningen binnenkort niet meer verzekerd te zijn tegen brand, zodra het fout gaat met de accu. De bewoners moeten een deel van ..."
         },
         {
-          "title": "Bestuurder werkbusje (56) omgekomen bij botsing met vrachtwagen Hoofddorp",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2644156-bestuurder-werkbusje-56-omgekomen-bij-botsing-met-vrachtwagen-hoofddorp",
-          "publishedDate": "Wed, 16 Dec 2026 04:04:00 GMT",
-          "description": "Bij een aanrijding tussen een vrachtauto en een werkbusje in Hoofddorp is aan het eind van de ochtend een dode gevallen. Het gaat om een 56-jarige man uit Haarlem. Hij was de bestuurder van de ..."
+          "title": "Strengere eisen voor thuisbatterij: wie ze negeert, is niet verzekerd als er brand uitbreekt",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/economie/strengere-eisen-voor-thuisbatterij-wie-ze-negeert-is-niet-verzekerd-als-er-brand-uitbreekt~a3e1b45b/",
+          "publishedDate": "Thu, 10 Dec 2026 08:26:00 GMT",
+          "description": "Verzekeraars stellen strenge aanvullende eisen aan thuisbatterijen. Voor exemplaren die meer dan 800 watt terugleveren, is een eigen groep in de meterkast vereist. Wie de nieuwe eisen negeert, is niet ..."
         },
         {
-          "title": "Haarlemmer (56) overleden bij botsing met vrachtwagen in Hoofddorp, drie gewonden",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/dodelijk-ongeval-hoofddorp-vrachtwagen-bestelbus",
-          "publishedDate": "Wed, 16 Dec 2026 21:12:00 GMT",
-          "description": "Een 56-jarige man uit Haarlem is woensdagochtend om het leven gekomen bij een botsing tussen een bestelbus en een vrachtwagen in Hoofddorp. Drie andere ..."
+          "title": "Duizenden huishoudens dreigen verzekering tegen brand te verliezen door dit apparaat",
+          "source": "Metro",
+          "url": "https://www.metronieuws.nl/lifestyle/duurzaamheid/2026/12/duizenden-huishoudens-verzekering-brand/",
+          "publishedDate": "Thu, 17 Dec 2026 06:38:00 GMT",
+          "description": "Overdag zonnestroom opslaan, zodat je er ’s avonds op kunt koken of de was mee kunt doen: dat kan met een thuisbatterij. Maar wie er eentje in huis heeft, staat wellicht een nare verrassing te wachten ..."
         },
         {
-          "title": "Hoofddorp maakt einde aan bekeravontuur VRC",
-          "source": "Het Amsterdamsche Voetbal",
-          "url": "https://www.hetamsterdamschevoetbal.nl/hoofddorp-maakt-einde-aan-bekeravontuur-vrc/",
-          "publishedDate": "Wed, 16 Dec 2026 16:00:00 GMT",
-          "description": "Hoofddorp maakt einde aan bekeravontuur VRC. SV Hoofddorp heeft zich woensdagavond zonder kleerscheuren geplaatst ..."
+          "title": "SolarEdge lanceert nieuwe all-in-one thuisbatterij Nexis met opslagcapaciteit van 5 tot 80 kilowattuur",
+          "source": "Solar Magazine",
+          "url": "https://solarmagazine.nl/nieuws-zonne-energie/i45605/solaredge-lanceert-nieuwe-all-in-one-thuisbatterij-nexis-met-opslagcapaciteit-van-5-tot-80-kilowattuur",
+          "publishedDate": "Mon, 14 Dec 2026 23:09:00 GMT",
+          "description": "SolarEdge lanceert de Nexis, een alles-in-&#233;&#233;n thuisbatterij die modulair meegroeit van 5 tot 80 kilowattuur. De 1-fase-omvormer klikt bovenop de stapel, de 3-fase-variant hangt los aan de wand ernaast ..."
         },
         {
-          "title": "Dode en drie gewonden bij ernstig ongeval tussen bestelbus en vrachtwagen in Hoofddorp",
-          "source": "Transport Online",
-          "url": "https://www.transport-online.nl/148518/dode-en-drie-gewonden-bij-ernstig-ongeval-tussen-bestelbus-en-vrachtwagen-in-hoofddorp/",
-          "publishedDate": "Wed, 16 Dec 2026 10:08:00 GMT",
-          "description": "HOOFDDORP - Bij een ernstig verkeersongeval op The Crossing in Hoofddorp is woensdag 16 december een persoon om het leven gekomen. Drie anderen raakten gewond. Het ongeval vond plaats ter hoogte van d ..."
+          "title": "De Ronde Venen geeft sportclubs 5.000 euro subsidie voor batterij bij zonnepanelen",
+          "source": "Solar Magazine",
+          "url": "https://solarmagazine.nl/nieuws-zonne-energie/i45602/de-ronde-venen-geeft-sportclubs-5-000-euro-subsidie-voor-batterij-bij-zonnepanelen",
+          "publishedDate": "Mon, 14 Dec 2026 16:00:00 GMT",
+          "description": "Buitensportverenigingen in de gemeente De Ronde Venen kunnen vanaf 1 januari 2027 een subsidie van 5.000 euro krijgen voor een batterij bij hun zonnepanelen. De gemeente heeft een nieuwe subsidieregel ..."
         },
         {
-          "title": "Reigers boeken goede resultaten in de zaal",
-          "source": "HCnieuws",
-          "url": "https://www.hcnieuws.nl/sport/hockey/132199/reigers-boeken-goede-resultaten-in-de-zaal",
-          "publishedDate": "Wed, 16 Dec 2026 08:47:00 GMT",
-          "description": "[HOOFDDORP] De zaalhockeyers van MHC De Reigers hebben een succesvol speelweekeinde achter de rug in de Topklasse. De damesploeg boekte een overtuigende 8-3 overwinning op Terri&#235;rs en speelde vervol.."
+          "title": "Sparta Nijkerk neemt batterij voor zonnestroom in gebruik",
+          "source": "Nijkerk Nieuws",
+          "url": "https://nijkerk.nieuws.nl/energietransitie/sparta-nijkerk-neemt-batterij-voor-zonnestroom-in-gebruik",
+          "publishedDate": "Sat, 12 Dec 2026 07:24:00 GMT",
+          "description": "Voetbalvereniging Sparta Nijkerk nam zaterdag 12 december een batterij in gebruik op het eigen sportcomplex. Het bestuur stond daar stil bij, samen met de leverancier, vrijwilligers en sponsoren. Met."
         },
         {
-          "title": "Persoon gereanimeerd na ernstig ongeval in Hoofddorp: hulpdiensten rukken uit",
-          "source": "Rodi.nl",
-          "url": "https://www.rodi.nl/haarlemmermeer/112-nieuws/515843/persoon-gereanimeerd-na-ernstig-ongeval-in-hoofddorp-hulpdiensten-rukken-uit",
-          "publishedDate": "Wed, 16 Dec 2026 04:14:00 GMT",
-          "description": "HOOFDDORP – Op The Crossing in Hoofddorp heeft woensdag een ernstig ongeval plaatsgevonden. Meerdere hulpdiensten zijn met spoed opgeroepen om hulp te verlenen."
+          "title": "Nieuwe batterij voor je e-bike kost honderden euro's: zo stel je vervanging langer uit",
+          "source": "Redactie24",
+          "url": "https://www.redactie24.be/wielrennen/nieuwe-batterij-voor-je-e-bike-kost-honderden-euros-zo-stel-je-vervanging-langer-uit-195551",
+          "publishedDate": "Sun, 06 Dec 2026 06:46:00 GMT",
+          "description": "Een elektrische fiets is bijzonder handig, maar de batterij vervangen kan een flinke hap uit het gezinsbudget nemen. Met enkele eenvoudige gewoontes kun je de levensduur van de accu helpen verlengen."
         },
         {
-          "title": "Man (56) overleden bij botsing tussen bestelbus en vrachtwagen in Hoofddorp",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/112/ongeluk/artikelen/hoofddorp-circular-avenue-dodelijk-ongeval-vrachtwagen-bestelbus",
-          "publishedDate": "Wed, 16 Dec 2026 03:47:00 GMT",
-          "description": "Bij een botsing tussen een vrachtwagen en een bestelbus op de Circular Avenue in Hoofddorp is woensdag een persoon om het leven gekomen. Drie anderen raakten gewond."
+          "title": "Apple Watch snel leeg? Met deze instellingen gaat je batterij langer mee",
+          "source": "WANT",
+          "url": "https://www.want.nl/apple-watch-batterij-langer-mee/",
+          "publishedDate": "Fri, 04 Dec 2026 02:21:00 GMT",
+          "description": "Wie regelmatig lange trainingen met een Apple Watch bijhoudt, weet waarschijnlijk dat dit heel wat batterij kan kosten. Vooral het voortdurend registreren van je hartslag en gps-locatie vraagt energie ..."
         },
         {
-          "title": "Home Noord-Holland 112 Hoofddorp Dode en gewonden bij ongeval tussen twee voertuigen",
-          "source": "Hardnieuws",
-          "url": "https://www.hardnieuws.nl/noord-holland/hoofddorp/dode-en-gewonden-bij-ongeval-tussen-twee-voertuigen-circular-avenue-hoofddorp-76640.html",
-          "publishedDate": "Wed, 16 Dec 2026 02:15:00 GMT",
-          "description": "HOOFDDORP - Woensdagochtend 16 december, rond 11.20 uur, heeft een ongeval met letsel plaatsgevonden aan de Circular Avenue in Hoofddorp. Bij de aanrijding ..."
+          "title": "Zo ver rijdt je EV nog met een lege batterij",
+          "source": "Autofans",
+          "url": "https://autofans.be/nl/nieuws/tech/59070-zo-ver-rijdt-je-ev-nog-met-een-lege-batterij",
+          "publishedDate": "Tue, 23 Sep 2025 07:31:00 GMT",
+          "description": "Heel wat benzine- en dieselrijders hebben het al gedaan: blijven rijden wanneer de meter op 0 staat. Want er zit ‘nog wel wat in de leidingen’, toch? Maar geldt hetzelfde bij een EV?"
+        }
+      ]
+    },
+    {
+      "keyword": "vrouw",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Vrouw gewond na botsing met auto op Lijteplein in Ureterp",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/112-nieuws-opsterland/vrouw-gewond-na-botsing-met-auto-op-lijteplein-in-ureterp~aa52ad20/",
+          "publishedDate": "Thu, 17 Dec 2026 04:45:00 GMT",
+          "description": "Een vrouw is donderdagochtend gewond geraakt bij een botsing met een auto op het Lijteplein in Ureterp. De politie en twee ambulances waren aanwezig. De vrouw is door het ambulancepersoneel geholpen e ..."
         },
         {
-          "title": "Weinig energiek Hoofddorp speelt gelijk in Hoogland",
-          "source": "Het Amsterdamsche Voetbal",
-          "url": "https://www.hetamsterdamschevoetbal.nl/weinig-energiek-hoofddorp-speelt-gelijk-in-hoogland/",
-          "publishedDate": "Sun, 13 Dec 2026 11:57:00 GMT",
-          "description": "Weinig energiek Hoofddorp speelt gelijk in Hoogland. Vorig weekend versloeg Hoofddorp nog hoogvlieger HBC op eigen veld met 4-1 ..."
+          "title": "Geslachtsaanduiding verdwijnt van ID-bewijs, maar blijft op paspoort staan",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/binnenland/6420196/geslachtsaanduiding-verdwijnt-van-id-bewijs-maar-blijft-op-paspoort-staan.html",
+          "publishedDate": "Thu, 17 Dec 2026 03:56:00 GMT",
+          "description": "De vermelding of iemand man of vrouw is verdwijnt binnen vijf jaar van de identiteitskaart. De aanduiding is volgens staatssecretaris Eric van der Burg overbodig. De geslachtsaanduiding blijft vanwege ..."
+        },
+        {
+          "title": "Noor (68) zoekt stoere vrouw. ‘Het allermooiste zou zijn als ze ook motorrijdt’",
+          "source": "Trouw",
+          "url": "https://www.trouw.nl/tijdgeest/noor-68-zoekt-stoere-vrouw-het-allermooiste-zou-zijn-als-ze-ook-motorrijdt~bd93d45e/",
+          "publishedDate": "Wed, 16 Dec 2026 22:00:00 GMT",
+          "description": "Trouw helpt lezers die op zoek zijn naar liefde, vriendschap of contact. Deze week: Noor Moussault (68) uit Amsterdam zoekt een sociaal betrokken vrouw met empathisch vermogen."
+        },
+        {
+          "title": "Spaanse media: oud-wielrenner Freire viel ex-vrouw aan",
+          "source": ".ANP on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/other/spaanse-media-oud-wielrenner-freire-viel-ex-vrouw-aan/ar-AA2jMSxV",
+          "publishedDate": "Thu, 17 Dec 2026 07:09:00 GMT",
+          "description": "SANTANDER (ANP) - Oud-wielrenner &#211;scar Freire is aangehouden voor het aanvallen van zijn ex-vrouw en een man bij het huis van zijn ex. Dat schrijven Spaanse media waaronder El Pa&#237;s donderdag op basis ..."
+        },
+        {
+          "title": "Vishandelaar die vrouw in nikab weigerde was strafbaar, maar krijgt geen straf",
+          "source": "Rijnmond",
+          "url": "https://www.rijnmond.nl/nieuws/2301562/vishandelaar-die-vrouw-in-nikab-weigerde-was-strafbaar-maar-krijgt-geen-straf",
+          "publishedDate": "Thu, 17 Dec 2026 05:14:00 GMT",
+          "description": "De Rotterdamse politierechter veroordeelt een 68-jarige visboer in Hoek van Holland, die een vrouw in een nikab in zijn zaak weigerde. De man wilde de vrouw geen kibbeling verkopen, omdat ze haar gezi ..."
+        },
+        {
+          "title": "Vrouw wil brief posten maar vergeet handrem: komt klem te zitten tussen haar auto en ander voertuig in Lieshout",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/brabant/vrouw-wil-brief-posten-maar-vergeet-handrem-komt-klem-te-zitten-tussen-haar-auto-en-ander-voertuig-in-lieshout~afdb4944/",
+          "publishedDate": "Thu, 17 Dec 2026 04:23:00 GMT",
+          "description": "Een vrouw is donderdagmiddag klem komen te zitten tussen haar eigen auto en een geparkeerd voertuig toen ze een brief wilde posten in Lieshout. Toen de vrouw uitstapte op de Molenstraat bleek haar aut ..."
+        },
+        {
+          "title": "Vrouw raakt bekneld in auto door botsing met tractor in Velddriel, moest remmen voor overstekende hond",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/112-nieuws-maasdriel/vrouw-raakt-bekneld-in-auto-door-botsing-met-tractor-in-velddriel-moest-remmen-voor-overstekende-hond~a95f556f/",
+          "publishedDate": "Thu, 17 Dec 2026 03:53:00 GMT",
+          "description": "Een automobiliste is donderdagochtend gewond geraakt bij een botsing met een tractor. Ze moest remmen voor een hond die plots de Wordenseweg overstak, waarop de tractor achterop de auto botste."
+        },
+        {
+          "title": "Jan Buitenhuis woonde een jaar apart, maar keerde weer terug naar zijn vrouw: „Hoe donker het ook geweest is, we mogen Hem nu samen dienen”",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/van-vreemdgaan-tot-een-jaar-apart-wonen-twee-echtparen-over-hun-huwelijkscrisis",
+          "publishedDate": "Wed, 16 Dec 2026 03:38:00 GMT",
+          "description": "Minister Rianne Letschert (Media) krijgt in de Tweede Kamer bijval voor haar besluit om Ongehoord Nederland (ON!) definitief uit het omroepbestel te zetten. „Wie zich structureel niet aan de ..."
+        },
+        {
+          "title": "Dartsicoon (53) breekt tijdens interview over overleden vrouw: 'Ik voel me nu z&#243; gelukkig'",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/darts/nieuws/dartsicoon-53-breekt-tijdens-interview-over-overleden-vrouw-ik-voel-me-nu-zo-gelukkig-2026121513292207425/",
+          "publishedDate": "Tue, 15 Dec 2026 07:04:00 GMT",
+          "description": "Wayne Mardle is tijdens het WK darts opnieuw een van de vaste gezichten bij Sky Sports, maar achter zijn enthousiasme schuilt nog altijd een aangrijpend verhaal. Het dartsicoon hield het deze week nie ..."
+        },
+        {
+          "title": "Boer zoekt vrouw bracht Bart-Jan en Arianne bij elkaar. ‘Ik geloof niet in toeval, maar zie echt de hand van God’",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/geloof/geloof/1342522/boer-zoekt-vrouw-bracht-bart-jan-en-arianne-bij-elkaar-ik-geloof-niet-in-toeval-maar-zie-echt-de-hand-van-god",
+          "publishedDate": "Mon, 14 Dec 2026 00:35:00 GMT",
+          "description": "Miljoenen Boer zoekt vrouw-kijkers zagen hoe tussen servicemonteur Bart-Jan Siegers en fruitteler Arianne Hoogstrate de liefde opbloeide. Zij gelooft niet, hij wel. Bart-Jan: ‘Als ik zondags naar de k ..."
+        }
+      ]
+    },
+    {
+      "keyword": "will koopman",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Gooische Vrouwen-regisseur Will Koopman werd ernstig ziek na overlijden van grote liefde: verdriet sloeg op haar longen",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/boulevard/artikel/5670783/will-koopman-ernstig-ziek",
+          "publishedDate": "Wed, 16 Dec 2026 21:59:00 GMT",
+          "description": "Vlak na het overlijden van haar grote liefde Lex werd Will Koopman (70) zelf ernstig ziek. De regisseur van 'Gooische Vrouwen' dacht aanvankelijk aan nierstenen, maar in het ziekenhuis bleek dat een v ..."
+        },
+        {
+          "title": "Regisseur Will Koopman over Pro Deo: 'Het is allemaal gebaseerd op echte zaken'",
+          "source": "bnnvara",
+          "url": "https://www.bnnvara.nl/artikelen/regisseur-will-koopman-over-pro-deo-het-is-allemaal-gebaseerd-op-echte-zaken",
+          "publishedDate": "Wed, 04 Nov 2026 15:59:00 GMT",
+          "description": "Met een vervolg van Gooische vrouwen, een nieuwe serie Pro deo op tv en een comedy in de maak denkt de regisseur totaal niet aan haar pensioen. ‘Ik ben net zeventig en dat werk houdt me jong.’ Daar is ..."
+        },
+        {
+          "title": "Will Koopman openhartig over ernstige longproblemen als gevolg van verdriet",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/will-koopman-openhartig-over-ernstige-longproblemen-als-gevolg-van-verdriet-90817341",
+          "publishedDate": "Thu, 17 Dec 2026 02:38:00 GMT",
+          "description": "Regisseur Will Koopman vertelt openhartig over de zware tijd na het overlijden van haar echtgenoot Lex. Ze werd ernstig ziek met een longprobleem dat volgens artsen het directe gevolg was van verdriet ..."
+        },
+        {
+          "title": "Will Koopman werd ernstig ziek na verlies van haar grote liefde: 'Het is verdriet'",
+          "source": "Nouveau on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/will-koopman-werd-ernstig-ziek-na-verlies-van-haar-grote-liefde-het-is-verdriet/ar-AA2jJZPW",
+          "publishedDate": "Thu, 17 Dec 2026 00:22:00 GMT",
+          "description": "Na het overlijden van haar partner Lex zocht regisseur Will Koopman (70) houvast in haar werk. Ze ging door van de ene productie naar de andere, totdat ze zelf ernstig ziek werd. In de nieuwe LINDA. v ..."
+        },
+        {
+          "title": "Will Koopman kampte met ernstige longproblemen: 'Verdriet slaat op de longen'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/will-koopman-ernstige-longproblemen-verdriet-overlijden-lex",
+          "publishedDate": "Wed, 16 Dec 2026 23:49:00 GMT",
+          "description": "Will Koopman deelt in LINDA. haar aangrijpende verhaal over longproblemen door verdriet na het verlies van haar man Les. &quot;Verdriet slaat op de longen.&quot; ..."
+        },
+        {
+          "title": "‘Belangrijk? Dat mensen omkijken naar elkaar’",
+          "source": "De Groene Amsterdammer",
+          "url": "https://www.groene.nl/artikel/belangrijk-dat-mensen-omkijken-naar-elkaar",
+          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "description": "Met series als Oogappels, Gooische Vrouwen en Pro Deo trekt regisseur Will Koopman miljoenen kijkers. Ze maakt films en meeslepende televisie van klein leven. ‘Will wil een spiegel van de samenleving ..."
+        },
+        {
+          "title": "Wie was Sheila Wassington?",
+          "source": "LINDA.nl",
+          "url": "https://www.linda.nl/media/sheila-wassington-eerbetoon-gooische-vrouwen~59b44e3",
+          "publishedDate": "Thu, 10 Dec 2026 02:57:00 GMT",
+          "description": "Aan het einde van de 'Gooische Vrouwen'-seizoensfinale werd stilgestaan bij het overlijden van Sheila Wassington. Regisseur Will Koopman vertelt wie ze was."
+        },
+        {
+          "title": "Regisseur Will Koopman van Gooische Vrouwen: ’Ik regisseer als kijker: als ik geraakt word en moet lachen, is het goed’",
+          "source": "noordhollandsdagblad.nl",
+          "url": "https://www.noordhollandsdagblad.nl/regio/gooi/regisseur-will-koopman-van-gooische-vrouwen-ik-regisseer-als-kijker-als-ik-geraakt-word-en-moet-lachen-is-het-goed/111004521.html",
+          "publishedDate": "Mon, 22 Dec 2025 23:35:00 GMT",
+          "description": "AmsterdamMerel, Erik, Carola, Claire, Roelien, Cheryl, Martin. Wie houdt er niet van de personages in Oogappels en Gooische Vrouwen? Het zijn gewone goedbedoelende mensen. Mensen die gelukkige ..."
+        },
+        {
+          "title": "College Tour de Podcast met Will Koopman",
+          "source": "universiteitleiden",
+          "url": "https://www.universiteitleiden.nl/agenda/2025/10/college-tour-de-podcast-met-will-koopman",
+          "publishedDate": "Sun, 12 Oct 2025 17:00:00 GMT",
+          "description": "Welkom terug bij College Tour de podcast! Wie is het brein achter de successeries Gooische Vrouwen en Oogappels? Dat is de bekroonde regisseur Will Koopman. Dit jaar werd ze uitgeroepen tot ..."
+        },
+        {
+          "title": "De Willskracht van Will Koopman",
+          "source": "broadcastmagazine",
+          "url": "https://www.broadcastmagazine.nl/televisie-audio/televisie/willskracht/",
+          "publishedDate": "Thu, 30 Jan 2025 01:37:00 GMT",
+          "description": "Op 9 december, als we elkaar treffen in haar opvallend onopvallende rijtjeshuis in Amsterdam West voor het traditionele interview, komt ze nog even terug op haar reactie. “Tina Nijkamp had in haar ..."
+        }
+      ]
+    },
+    {
+      "keyword": "dochter",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Dochter Shiloh van Angelina Jolie en Brad Pitt wil niet beroemd zijn: ‘Ik ben al sinds mijn geboorte een doelwit’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/show/dochter-shiloh-van-angelina-jolie-en-brad-pitt-wil-niet-beroemd-zijn-ik-ben-al-sinds-mijn-geboorte-een-doelwit~a631c197/",
+          "publishedDate": "Thu, 17 Dec 2026 00:44:00 GMT",
+          "description": "Shiloh Jolie, de 20-jarige dochter van Brad Pitt en Angelina Jolie, wil graag met rust gelaten worden door de media. Dat schrijft de dochter van het voormalige acteurskoppel woensdag op Instagram."
+        },
+        {
+          "title": "Dochter Brad Pitt en Angelina Jolie wil privacy: 'Al sinds geboorte een doelwit'",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/achterklap/6420147/dochter-brad-pitt-en-angelina-jolie-wil-privacy-al-sinds-geboorte-een-doelwit.html",
+          "publishedDate": "Wed, 16 Dec 2026 23:31:00 GMT",
+          "description": "Shiloh Jolie, de twintigjarige dochter van Brad Pitt en Angelina Jolie, wil niet langer zo nadrukkelijk in de belangstelling staan. In een bericht op Instagram heeft ze aan de media en paparazzi gevra ..."
+        },
+        {
+          "title": "Dubbel verdriet: na dochter Aysegul (37) overlijdt ook moeder Feride (67)",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/in-herinnering-enschede/dubbel-verdriet-na-dochter-aysegul-37-overlijdt-ook-moeder-feride-67~ae55f2dd/",
+          "publishedDate": "Sun, 13 Dec 2026 00:00:00 GMT",
+          "description": "Ze komt als Turks meisje van 10 jaar naar Almelo en begint haar eigen kapsalon. Feride (67) wordt voortrekker van vrouwenvereniging Elele (hand in hand). Vrouwen moeten hun rijbewijs halen, vindt ze."
+        },
+        {
+          "title": "Anthony Joshua na wereldtitel: 'Deze was voor mijn dochter'",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/333157/video/anthony-joshua-na-wereldtitel-deze-was-voor-mijn-dochter.html",
+          "publishedDate": "Sat, 12 Dec 2026 08:37:00 GMT",
+          "description": "Anthony Joshua droeg zijn zege op Tyson Fury op aan zijn pasgeboren dochter. De bokser miste de geboorte om zich goed voor te kunnen bereiden op het titelgevecht."
+        },
+        {
+          "title": "Monique: &quot;Mijn dochter kwam huilend terug bij de kassa, zonder het geld dat ik haar had meegegeven&quot;",
+          "source": "Mamaplaats on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/other/monique-mijn-dochter-kwam-huilend-terug-bij-de-kassa-zonder-het-geld-dat-ik-haar-had-meegegeven/ar-AA2jMrT5",
+          "publishedDate": "Thu, 17 Dec 2026 04:00:00 GMT",
+          "description": "Beeld: Canva Ik stond met een volle tas boodschappen bij de kassa toen bleek dat ik niet ..."
+        },
+        {
+          "title": "Oudste dochter (27) van Soudal Quick-Step-ploegleider Tom Steels overleden",
+          "source": "In de Leiderstrui",
+          "url": "https://www.indeleiderstrui.nl/wielrennen/oudste-dochter-27-van-soudal-quick-step-ploegleider-tom-steels-overleden",
+          "publishedDate": "Thu, 17 Dec 2026 01:15:00 GMT",
+          "description": "Lobke, die 27 jaar oud werd en overleed in het ziekenhuis van Sint-Niklaas, woonde in Bijs: een speciaal voor haar en andere kinderen met een beperking opgericht initiatief om lotgenoten een fijne ..."
+        },
+        {
+          "title": "Dochter van Brad Pitt en Angelina Jolie wil geen publiek figuur zijn: “Ik wil niets met deze wereld te maken hebben”",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/celebrities/dochter-van-brad-pitt-en-angelina-jolie-wil-geen-publiek-figuur-zijn-ik-wil-niets-met-deze-wereld-te-maken-hebben~a08331de/",
+          "publishedDate": "Thu, 17 Dec 2026 00:38:00 GMT",
+          "description": "Shiloh Jolie, de 20-jarige dochter van Angelina Jolie (51) en Brad Pitt (61), heeft voor het eerst publiekelijk van zich laten horen. In een bericht op Instagram vraagt Shiloh aan de media om haar met ..."
+        },
+        {
+          "title": "Moeder en 12-jarige dochter gekneveld bij woningoverval; tienduizenden dollars en sieraden buitgemaakt",
+          "source": "Waterkant.net",
+          "url": "https://www.waterkant.net/suriname/2026/12/15/moeder-en-12-jarige-dochter-gekneveld-bij-woningoverval-tienduizenden-dollars-en-sieraden-buitgemaakt/",
+          "publishedDate": "Tue, 15 Dec 2026 12:25:00 GMT",
+          "description": "Een 38-jarige moeder en haar 12-jarige dochter zijn afgelopen nacht slachtoffer geworden van een gewapende woningoverval aan de Richard Van Genegenweg in ..."
+        },
+        {
+          "title": "'Diep geraakte' dochter Trump wil geen VN-ambassadeur worden",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/buitenland/diep-geraakte-dochter-trump-wil-geen-vn-ambassadeur-worden",
+          "publishedDate": "Mon, 14 Dec 2026 02:09:00 GMT",
+          "description": "Ivanka Trump is dankbaar voor het vertrouwen van haar vader, maar wil geen VN-ambassadeur worden. Dit is waarom ze de functie afwijst."
+        },
+        {
+          "title": "Janna (39): ‘Mijn dochter (12) wil kerst liever bij haar vader vieren’",
+          "source": "Metro",
+          "url": "https://www.metronieuws.nl/lifestyle/opvoeding/2026/12/janna-39-mijn-dochter-12-wil-kerst-liever-bij-haar-vader-vieren/",
+          "publishedDate": "Thu, 10 Dec 2026 10:25:00 GMT",
+          "description": "Opvoeden, hadden we er maar een handleiding voor. Het ouderschap gaat gepaard met zowel intense geluksmomenten als met een hoop kopzorgen. Daarom beantwoordt Sofie Vissers, hoofdredacteur van&#160;J/M Oude ..."
+        }
+      ]
+    },
+    {
+      "keyword": "andré hazes",
+      "trafficLabel": "5K+",
+      "articles": [
+        {
+          "title": "Andr&#233; Hazes slachtoffer van inbraak in zijn huis: zanger blikt terug op angstige gebeurtenis",
+          "source": "RTL Nieuws &amp; Entertainment on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/other/andr%C3%A9-hazes-slachtoffer-van-inbraak-in-zijn-huis-zanger-blikt-terug-op-angstige-gebeurtenis/ar-AA2jM3lI",
+          "publishedDate": "Thu, 17 Dec 2026 03:34:41 GMT",
+          "description": "Andr&#233; Hazes (32) vertelt in de nieuwste aflevering van zijn podcast 'ADHAZES' voor het eerst uitgebreid over een inbraak in zijn huis. De inbrekers stonden op slechts enkele meters afstand van hem."
+        },
+        {
+          "title": "Andr&#233; Hazes bleef tot aan zijn dood een kleine jongen",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2021/04/15/andre-hazes-bleef-tot-aan-de-dag-van-zijn-dood-een-kleine-jongen-a4039906",
+          "publishedDate": "Wed, 14 Apr 2021 17:00:00 GMT",
+          "description": "Zap De documentaire Kleine jongen. Het echte leven van Andr&#233; Hazes (AvroTros) toont vooral wat Hazes betekende voor de mensen om hem heen. En hoe het product Hazes een vlucht heeft genomen sinds de ..."
+        },
+        {
+          "title": "Andr&#233; Hazes kwam thuis terwijl inbrekers nog in zijn woning waren",
+          "source": "Ditjes en Datjes",
+          "url": "https://www.ditjesendatjes.nl/andre-hazes-kwam-thuis-terwijl-inbrekers-nog-in-zijn-woning-waren",
+          "publishedDate": "Thu, 17 Dec 2026 07:23:00 GMT",
+          "description": "Andr&#233; Hazes heeft een angstaanjagende ervaring achter de rug. In de podcast ADHAZES vertelt de zanger openhartig."
+        },
+        {
+          "title": "Andr&#233; Hazes deelt 'enge' ervaring met woninginbraak: 'Wat ga ik doen?'",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/hazes/artikelen/andre-hazes-enge-woninginbraak",
+          "publishedDate": "Thu, 17 Dec 2026 04:34:00 GMT",
+          "description": "Andr&#233; Hazes deelt een angstaanjagende ervaring over een woninginbraak in zijn podcast, waar hij vertelt hoe dicht hij bij de inbrekers was."
+        },
+        {
+          "title": "Van Jutta Leerdam tot Andr&#233; Hazes: zo leerden deze 9 bekende koppels elkaar kennen",
+          "source": "Grazia on MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/algemeen/van-jutta-leerdam-tot-andr%C3%A9-hazes-zo-leerden-deze-9-bekende-koppels-elkaar-kennen/ar-AA2jHlv5",
+          "publishedDate": "Wed, 16 Dec 2026 09:20:00 GMT",
+          "description": "Van een onverwacht berichtje op Instagram tot een wel h&#233;&#233;l bijzonder verjaardagscadeau: ook in de wereld van de bekende Nederlanders begint de liefde soms op de meest verrassende manieren. En sommige ..."
+        },
+        {
+          "title": "Andr&#233; Hazes ligt dubbel om influencerperikelen vriendin Noa Braaf",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/entertainment/bners/hazes/videos/andre-hazes-ligt-dubbel-om-influencerperikelen-vriendin-noa-braaf",
+          "publishedDate": "Wed, 16 Dec 2026 06:11:00 GMT",
+          "description": "Het leven van een beginnend influencer gaat niet altijd over rozen, zo blijkt ook bij Noa Braaf. In een hilarische video op TikTok laat Andr&#233; Hazes zien hoe zijn vriendin worstelt met het terugkijken ..."
+        },
+        {
+          "title": "Droombruiloft en groot gezin: Andr&#233; wil met Noa wat met Monique nooit lukte",
+          "source": "Weekend Online",
+          "url": "https://www.weekend-online.nl/bners/droombruiloft-en-groot-gezin-andre-wil-met-noa-wat-met-monique-nooit-lukte/",
+          "publishedDate": "Wed, 16 Dec 2026 01:00:00 GMT",
+          "description": "Andr&#233; Hazes (32) is ervan overtuigd dat hij met Noa Braaf (26) de vrouw van zijn leven heeft gevonden. De twee hebben hun trouwdag al uitgebreid besproken en dromen van een groot gezin."
+        },
+        {
+          "title": "“Hilarisch filmpje Andr&#233; Hazes gelekt”",
+          "source": "Show24",
+          "url": "https://show24.nl/hilarisch-filmpje-andre-hazes-gelekt/",
+          "publishedDate": "Wed, 16 Dec 2026 01:00:00 GMT",
+          "description": "Andr&#233; Hazes kan duidelijk met zichzelf de draak steken. In een recent filmpje op TikTok doet hij zijn volgers gieren van het lachen… Andr&#233; Hazes geeft toe dat hij enorm worstelt met zijn ADHD. Kan ..."
+        },
+        {
+          "title": "MOOI: Roxeanne Hazes geniet van bijzondere datenight met schoonzus Noa",
+          "source": "100%NL Magazine",
+          "url": "https://www.100pmagazine.nl/nieuws/roxeanne-hazes-datenight-noa/",
+          "publishedDate": "Tue, 17 Nov 2026 01:47:00 GMT",
+          "description": "Dat Roxeanne Hazes en Noa Braaf het goed met elkaar kunnen vinden, schuiven zij niet onder stoelen of banken. De twee zijn elkaars beste vriendinnen dat is zo leuk om te zien."
+        },
+        {
+          "title": "Andr&#233; Hazes beleeft “mooiste avond van zijn leven” door onverwacht bezoek tijdens optreden",
+          "source": "HLN",
+          "url": "https://www.hln.be/showbizz/andre-hazes-beleeft-mooiste-avond-van-zijn-leven-door-onverwacht-bezoek-tijdens-optreden~a62329752/",
+          "publishedDate": "Sun, 26 Oct 2025 11:00:00 GMT",
+          "description": "Een emotioneel moment voor Andr&#233; Hazes (31) tijdens zijn theatershow ‘Dichterbij dan ooit’. De zanger werd zaterdagavond vlak voor zijn optreden compleet verrast door zijn jarige zoontje (9), die ..."
         }
       ]
     }
