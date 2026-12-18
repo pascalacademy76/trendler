@@ -1,82 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T16:24:29.567Z",
+  "fetchedAt": "2026-12-18T20:40:55.215Z",
   "trends": [
-    {
-      "keyword": "ajax - getafe",
-      "trafficLabel": "100K+",
-      "articles": [
-        {
-          "title": "Getafe frustreert Ajax w&#233;&#233;r: 'Zeventiende in Conference League is veel te laag'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420286/getafe-frustreert-ajax-weer-zeventiende-in-conference-league-is-veel-te-laag.html",
-          "publishedDate": "Fri, 18 Dec 2026 02:25:00 GMT",
-          "description": "Door de nederlaag tegen Getafe is Ajax in de Conference League veroordeeld tot het spelen van een tussenronde om de achtste finales te bereiken. De zeventiende plaats in de groepsfase voelt als een af ..."
-        },
-        {
-          "title": "Ajax naar tussenronde Conference League na late goals Getafe, Twente profiteert",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420278/ajax-naar-tussenronde-conference-league-na-late-goals-getafe-twente-profiteert.html",
-          "publishedDate": "Thu, 17 Dec 2026 14:56:00 GMT",
-          "description": "Ajax heeft donderdag met 1-2 verloren van Getafe en is daardoor veroordeeld tot de tussenronde in de Conference League. FC Twente profiteerde en gaat dankzij een 1-0-zege op Kairat Almaty rechtstreeks ..."
-        },
-        {
-          "title": "Tiental Ajax verliest in slotfase van Getafe en moet tussenronde Conference League spelen",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2644430-tiental-ajax-verliest-in-slotfase-van-getafe-en-moet-tussenronde-conference-league-spelen",
-          "publishedDate": "Thu, 17 Dec 2026 14:00:00 GMT",
-          "description": "De Amsterdammers staan tegen Getafe tot tien minuten voor tijd nog met 1-0 voor, maar krijgen in de slotfase toch nog twee Spaanse treffers te slikken."
-        },
-        {
-          "title": "Ajax-spits Tolu ‘schaamt zich diep’ na oliedomme rode kaart: ‘Mijn emoties namen de overhand’",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/lelystad/ajax-spits-tolu-schaamt-zich-diep-na-oliedomme-rode-kaart-mijn-emoties-namen-de-overhand~a871ca2f/",
-          "publishedDate": "Fri, 18 Dec 2026 07:16:00 GMT",
-          "description": "Ajax-spits Tolu heeft gereageerd op de rode kaart die hij binnen vijf minuten kreeg in het Conference League-duel met Getafe (1-2). Hij werd van het veld gestuurd na een slaande beweging. ‘Ik schaam m ..."
-        },
-        {
-          "title": "Trainer Getafe wijst opvallende reden aan van zege op Ajax: 'Jullie weten...'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-getafe-1-2-conference-league-zege-tussenronde-bordalas",
-          "publishedDate": "Fri, 18 Dec 2026 04:49:00 GMT",
-          "description": "Getafe dompelt Ajax in rouw en haalt opgelucht adem in Amsterdam: 'Doel bereikt'. Maar voor Bordal&#225;s en Soria wacht zondag alweer de volgende zware finale."
-        },
-        {
-          "title": "Kranten wijzen unaniem na Ajax - Getafe hoofdschuldige aan: 'Twee duels overwerk door hem'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-getafe-tolu-arokodare-rode-kaart-conference-league-kritiek",
-          "publishedDate": "Fri, 18 Dec 2026 01:26:00 GMT",
-          "description": "De ochtendkranten zijn meedogenloos na het pijnlijke verlies van tiental Ajax tegen Getafe. E&#233;n actie van spits Tolu Arokodare staat centraal in alle analyses."
-        },
-        {
-          "title": "Ochtendkranten wijzen &#233;&#233;n man aan als hoofdschuldige na Ajax - Getafe",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/ochtendkranten-wijzen-een-man-aan-als-hoofdschuldige-na-ajax-getafe/bltab0c6ff03a65200d",
-          "publishedDate": "Thu, 17 Dec 2026 22:24:00 GMT",
-          "description": "Tolu Arokodare heeft Ajax donderdag een slechte dienst bewezen met zijn rode kaart tegen Getafe (1-2). De ochtendkranten schrijven massaal over zijn domme actie, die de Amsterdammers extra werk bezorg ..."
-        },
-        {
-          "title": "Ajax 'laat het zelf liggen' tegen Getafe: 'Hoe klote en jammer dat ook voor ze is'",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/ajax-laat-het-zelf-liggen-tegen-getafe-hoe-klote-en-jammer-dat-ook-voor-ze-is",
-          "publishedDate": "Thu, 17 Dec 2026 15:14:00 GMT",
-          "description": "Jaap Stam vindt dat Ajax zichzelf tekort heeft gedaan in het Conference League-duel met Getafe. De Amsterdammers stonden na vier minuten met tien man, maar domineerden een groot gedeelte van de wedstr ..."
-        },
-        {
-          "title": "Tiental van Ajax in slotfase geklopt door Getafe, FC Twente naar achtste finale in Conference League",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/buitenlands-voetbal/nieuws/tiental-van-ajax-in-slotfase-geklopt-door-getafe-fc-twente-naar-achtste-finale-in-conference-league-2026121716424826609/",
-          "publishedDate": "Thu, 17 Dec 2026 14:50:00 GMT",
-          "description": "Ajax en FC Twente hebben donderdagavond de laatste speelronde in de competitiefase van de Conference League gespeeld. FC Twente gaat ten koste van de Amsterdammers rechtstreeks door naar de achtste fi ..."
-        },
-        {
-          "title": "Ajax op Rapport: Ter Stegen en Bouwman blinken uit bij nieuw Getafe-echec",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/ajax-op-rapport-ter-stegen-en-bouwman-blinken-uit-bij-nieuw-getafe-echec",
-          "publishedDate": "Thu, 17 Dec 2026 14:19:00 GMT",
-          "description": "Ajax is donderdagavond onderuit gegaan tegen Getafe en loopt daardoor een ticket voor de achtste finales in de Conference League mis. Na de razendsnelle rode kaart van Tolu Arokodare leek de thuisploe ..."
-        }
-      ]
-    },
     {
       "keyword": "rob van daal",
       "trafficLabel": "50K+",
@@ -89,7 +13,21 @@
           "description": "Volkszanger Rob van Daal is op 64-jarige leeftijd overleden. De Brabantse zanger van feestnummers als Ik wil een kus en In een klein cafeetje stierf na een kort ziekbed. Van Daal werkte na zijn ..."
         },
         {
-          "title": "Vandaag (18 december) om 14:45 • Aangepast vandaag (18 december) om 15:54",
+          "title": "Frans Bauer en collega’s vol verdriet om Rob van Daal: ‘Een clown op het podium, daarbuiten rustiger’",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/geertruidenberg/frans-bauer-en-collegas-vol-verdriet-om-rob-van-daal-een-clown-op-het-podium-daarbuiten-rustiger~a97fee95/",
+          "publishedDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "description": "Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen ..."
+        },
+        {
+          "title": "Zanger Rob van Daal (64) overleden: ‘Rust zacht lieve papa, lieve Rob’",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/geertruidenberg/zanger-rob-van-daal-64-overleden-rust-zacht-lieve-papa-lieve-rob~a438c918/",
+          "publishedDate": "Fri, 18 Dec 2026 07:58:00 GMT",
+          "description": "Zanger Rob van Daal uit Raamsdonksveer is vrijdagochtend op 64-jarige leeftijd overleden na een kort ziektebed. Dat maakte zijn vrouw eerder bekend op Facebook. Ook op zijn eigen Instagramaccount is z ..."
+        },
+        {
+          "title": "Vandaag (18 december) om 14:45 • Aangepast vandaag (18 december) om 15:55",
           "source": "Omroep Brabant",
           "url": "https://www.omroepbrabant.nl/nieuws/6039795/bedroefde-reacties-na-overlijden-rob-van-daal-veel-gelachen-met-elkaar",
           "publishedDate": "Fri, 18 Dec 2026 06:45:00 GMT",
@@ -110,18 +48,18 @@
           "description": "De volkszanger Rob van Daal uit Raamsdonksveer is vrijdagochtend na een kort ziekbed overleden. Hij werd bekend met liedjes en had eerder deelgenomen aan de talentenjacht Bloed, Zweet en Tranen."
         },
         {
-          "title": "Zanger Rob van Daal (64) overleden: ‘Rust zacht lieve papa, lieve Rob’",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/show/zanger-rob-van-daal-64-overleden-rust-zacht-lieve-papa-lieve-rob~a438c918/",
-          "publishedDate": "Fri, 18 Dec 2026 05:33:00 GMT",
-          "description": "Zanger Rob van Daal is vrijdagochtend op 64-jarige leeftijd overleden na een kort ziektebed. Dat maakte zijn vrouw eerder bekend op Facebook. Ook op zijn eigen Instagramaccount is zijn overlijden beve ..."
-        },
-        {
           "title": "Zanger Rob van Daal (64) overleden na kort ziektebed",
           "source": "De Gelderlander",
           "url": "https://www.gelderlander.nl/brabant/zanger-rob-van-daal-64-overleden-na-kort-ziektebed~a438c918/",
           "publishedDate": "Fri, 18 Dec 2026 04:57:00 GMT",
           "description": "Zanger Rob van Daal uit Raamsdonksveer is vrijdagochtend op 64-jarige leeftijd overleden na een kort ziektebed. Hij deelde op 26 november dat hij ongeneeslijk ziek was."
+        },
+        {
+          "title": "Zanger Rob van Daal (64 jaar) ongeneeslijk ziek",
+          "source": "reportersonline",
+          "url": "https://reportersonline.nl/zanger-rob-van-daal-64-jaar-ongeneeslijk-ziek/",
+          "publishedDate": "Fri, 27 Nov 2026 22:14:00 GMT",
+          "description": "De Nederlandse zanger Rob van Daal uit Noord-Brabant is ongeneeslijk ziek. De 64-jarige zanger van diverse Nederlandstalige hits heeft uitgezaaide kanker. Rob van Daal maakte het nieuws donderdag via ..."
         },
         {
           "title": "Zanger Rob van Daal (64) is ongeneeslijk ziek: ‘Ontzettend moeilijk om dit te delen’",
@@ -151,11 +89,18 @@
           "description": "Zap Het jaar 2026 begon glimmend: met gouden ornamenten in Wenen en gouden koffertjes bij de ‘Postcode Loterij Miljoenenjacht’. Het programma met Linda de Mol, die mensen koffertjes met cheques en ..."
         },
         {
-          "title": "Miljoenenjacht-winnaar Mark Herbold blijft bescheiden: 'Geld heeft mijn leven niet op zijn kop gezet'",
+          "title": "Rechter zet streep door gewenste herkansing Miljoenenjacht na 'per ongeluk' drukken op knop",
+          "source": "Volkskrant",
+          "url": "https://www.volkskrant.nl/cultuur-media/rechter-zet-streep-door-gewenste-herkansing-miljoenenjacht-na-per-ongeluk-drukken-op-knop~b7f0b738/",
+          "publishedDate": "Wed, 13 Sep 2017 07:05:00 GMT",
+          "description": "De Miljoenenjacht-deelnemer die naar eigen zeggen in 2013 per ongeluk op de rode knop drukte - en daarmee het tv-spel plots be&#235;indigde - krijgt geen herkansing. Dat hij door de zenuwen was bevangen en ..."
+        },
+        {
+          "title": "Miljonair Herbold na negen maanden Miljoenenjacht-winst: geen luxeauto maar wel een elektrische fiets",
           "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/miljoenenjacht-winnaar-mark-herbold-blijft-bescheiden-90848070",
-          "publishedDate": "Fri, 18 Dec 2026 01:39:00 GMT",
-          "description": "Negen maanden na het winnen van &#233;&#233;n miljoen euro bij Postcode Loterij Miljoenenjacht, leeft Mark Herbold nog steeds een bescheiden leven."
+          "url": "https://nl.headtopics.com/news/miljonair-herbold-na-negen-maanden-miljoenenjacht-winst-geen-luxeauto-maar-wel-een-elektrische-fiets-90859425",
+          "publishedDate": "Fri, 18 Dec 2026 08:42:00 GMT",
+          "description": "Rotterdammer Mark Herbold won in maart &#233;&#233;n miljoen euro bij Postcode Loterij Miljoenenjacht terwijl zijn koffertje slechts &#233;&#233;n cent bevatte."
         },
         {
           "title": "Mark won 1 miljoen euro bij Postcode Loterij Miljoenenjacht en deed nog maar &#233;&#233;n bescheiden aankoop",
@@ -165,20 +110,6 @@
           "description": "Met &#233;&#233;n cent in zijn koffertje en &#233;&#233;n miljoen euro op zak verliet Rotterdammer Mark Herbold (58) in maart de studio van Postcode Loterij Miljoenenjacht. Inmiddels zijn we negen maanden verder, maar ee ..."
         },
         {
-          "title": "Miljonair Herbold na negen maanden Miljoenenjacht-winst: geen luxeauto maar wel een elektrische fiets",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/miljonair-herbold-na-negen-maanden-miljoenenjacht-winst-geen-luxeauto-maar-wel-een-elektrische-fiets-90859425",
-          "publishedDate": "Thu, 17 Dec 2026 18:42:00 GMT",
-          "description": "Rotterdammer Mark Herbold won in maart &#233;&#233;n miljoen euro bij Postcode Loterij Miljoenenjacht terwijl zijn koffertje slechts &#233;&#233;n cent bevatte."
-        },
-        {
-          "title": "Finalist Marco zag nog nooit een aflevering Miljoenenjacht, gaat naar huis met bijna half miljoen",
-          "source": "rtl",
-          "url": "https://www.rtl.nl/boulevard/artikel/5659737/marco-miljoenenjacht-laatste-aflevering",
-          "publishedDate": "Sun, 18 Oct 2026 11:54:00 GMT",
-          "description": "&quot;Ik heb gisteravond even de aflevering van vorige week bekeken&quot;, zegt Marco tijdens de halve finale van het programma. &quot;Want je had het nog nooit gezien?&quot; vraagt presentator Linda de Mol verbaasd."
-        },
-        {
           "title": "Gerda speelt in sneltreinvaart en zonder strategie in Miljoenenjacht: 'Zo dichtbij kom ik nooit meer'",
           "source": "rtl",
           "url": "https://www.rtl.nl/boulevard/artikel/5658452/gerda-speelt-sneltreinvaart-en-zonder-strategie-miljoenenjacht",
@@ -186,232 +117,108 @@
           "description": "De massagetherapeut uit Wilp is 36 jaar getrouwd met Erik, groot fan van Go Ahead Eagles en met haar zoon Tom naar de studio gekomen. Nadat Lucas in de halve finale bij 18.000 euro op de knop drukt, ..."
         },
         {
-          "title": "Chaos bij verrassen van thuiswinnaar Miljoenenjacht: ‘Zoals altijd gaat het nooit zoals je denkt’",
+          "title": "Alles over Miljoenenjacht",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/tv/spelprogrammas/miljoenenjacht",
+          "publishedDate": "Mon, 21 Nov 2022 07:37:00 GMT",
+          "description": "Miljoenenjacht is een spelshow gepresenteerd door Linda de Mol, waarin de finalist kans maakt op tot vijf miljoen euro door koffers te openen. Lees hier meer over het programma."
+        },
+        {
+          "title": "Miljoenenjacht-miljonair Pascal: Ik geef nog altijd paar tientjes op verjaardagen",
           "source": "AD",
-          "url": "https://www.ad.nl/show/chaos-bij-verrassen-van-thuiswinnaar-miljoenenjacht-zoals-altijd-gaat-het-nooit-zoals-je-denkt~a9a99dd3/",
-          "publishedDate": "Sun, 08 Mar 2026 15:23:00 GMT",
-          "description": "Het verrassen van de thuiswinnaar bij Miljoenenjacht is zondagavond wederom ietwat chaotisch verlopen bij de seizoenstart van een nieuwe reeks. Winston Gerschtanowitz was naar Wateringen gegaan om ..."
+          "url": "https://www.ad.nl/binnenland/miljoenenjacht-miljonair-pascal-ik-geef-nog-altijd-paar-tientjes-op-verjaardagen~a01b8683/",
+          "publishedDate": "Tue, 11 Dec 2018 03:33:00 GMT",
+          "description": "Met &#233;&#233;n miljoen en zesentwintigduizend euro had Pascal Hamers kunnen leven als God. Hij had een vrijstaand huis kunnen kopen met een jacuzzi in de tuin. Of 15 Tesla’s, 885 Iphone’s Xs of 178.434 ..."
         },
         {
-          "title": "Postcode Loterij Miljoenenjacht: Lies wint bijna 7,5 ton, maar dan gaat het mis",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/1996479/postcode-loterij-miljoenenjacht-lies-wint-bijna-7-5-ton-maar-dan-gaat-het-mis",
-          "publishedDate": "Mon, 14 Apr 2025 03:14:00 GMT",
-          "description": "Als Lies (61) zondagavond in de finale van het tv-programma Postcode Loterij Miljoenenjacht terechtkomt, lijkt het erop dat de Ridderkerkse met een flink geldbedrag de studio uit gaat lopen. Maar dan ..."
-        },
-        {
-          "title": "Rampzalig begin voor John in Miljoenenjacht: ‘Dit is gewoon bijna knap’",
+          "title": "Miljoenenjacht-verliezer Arrold: Iedereen zou voor meer geld gaan",
           "source": "Gelderlander",
-          "url": "https://www.gelderlander.nl/show/rampzalig-begin-voor-john-in-miljoenenjacht-dit-is-gewoon-bijna-knap~a0c87d30/",
-          "publishedDate": "Sun, 07 Apr 2024 17:21:00 GMT",
-          "description": "Samen met 49 andere inwoners van zijn dorp was John aanwezig in de studio van Miljoenenjacht in Amsterdam. Hij had een slechte start, want het eerste koffertje dat hij wegspeelde was de 5 miljoen euro ..."
+          "url": "https://www.gelderlander.nl/binnenland/miljoenenjacht-verliezer-arrold-iedereen-zou-voor-meer-geld-gaan~a9894789/",
+          "publishedDate": "Wed, 13 Sep 2017 01:37:00 GMT",
+          "description": "Van den Hurk drukte in 2013 in het spelprogramma Miljoenenjacht op tv per ongeluk op de stopknop. Daarmee nam hij het aanbod van 125.000 euro van de ‘bank’ aan. Arrold zei meteen dat hij eigenlijk had ..."
         },
         {
-          "title": "Vijftig inwoners van Tubbergen maken kans op prijzen in tv-programma Miljoenenjacht",
-          "source": "Tubantia",
-          "url": "https://www.tubantia.nl/tubbergen/vijftig-inwoners-van-tubbergen-maken-kans-op-prijzen-in-tv-programma-miljoenenjacht~a4c7b359/",
-          "publishedDate": "Tue, 12 Mar 2024 04:16:00 GMT",
-          "description": "Vijftig inwoners van de gemeente Tubbergen zijn binnenkort te zien in tv-programma Postcode Loterij Miljoenenjacht. Het gaat om Tubbergenaren met een postcode die begint met 7651. Ze maken kans op ..."
+          "title": "Bredase caravanverkoper wint 925.000 euro bij Miljoenenjacht",
+          "source": "NU",
+          "url": "https://www.nu.nl/breda/4593411/bredase-caravanverkoper-wint-925000-euro-bij-miljoenenjacht.html",
+          "publishedDate": "Tue, 04 Apr 2017 06:22:00 GMT",
+          "description": "Jos, een caravanverkoper uit Breda, heeft een bedrag van 925.000 euro gewonnen in de spelshow Postcode Loterij Miljoenenjacht die zondagavond werd uitgezonden. Nadat Jos 499 kandidaten wist weg te ..."
         }
       ]
     },
     {
-      "keyword": "inbreker",
-      "trafficLabel": "20K+",
+      "keyword": "telstar - willem ii",
+      "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Inbreker maakt geld buit bij Burger Business in Den Haag en laat bloedspoor achter",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/112-nieuws-den-haag/inbreker-maakt-geld-buit-bij-burger-business-in-den-haag-en-laat-bloedspoor-achter~a1438c96/",
-          "publishedDate": "Sun, 13 Dec 2026 02:51:00 GMT",
-          "description": "Bij Burger Business aan het Almeloplein in Den Haag is in de nacht van zaterdag op zondag ingebroken. De dader sloeg een ruit in om binnen te komen."
-        },
-        {
-          "title": "Jury spreekt supermarktuitbater Hasan Yetik vrij van uitgelokte doodslag op inbreker",
-          "source": "VRT",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/assisen-doodslag-inbreker-supermarkt-houthalen-oost/",
-          "publishedDate": "Thu, 17 Dec 2026 09:50:00 GMT",
-          "description": "Op het assisenproces in Tongeren is Hasan Yetik (53) vrijgesproken voor de doodslag op een inbreker in februari 2023. Volgens de jury was er sprake van 'onweerstaanbare drang'. De supermarktuitbater u ..."
-        },
-        {
-          "title": "Inbreker (42) op heterdaad betrapt en vastgehouden door buurtbewoner",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/112-nieuws-veenendaal/inbreker-42-op-heterdaad-betrapt-en-vastgehouden-door-buurtbewoner~ab1df07c/?slug_rd=1",
-          "publishedDate": "Thu, 17 Dec 2026 02:31:00 GMT",
-          "description": "Een man uit Veenendaal heeft woensdagavond in zijn woonplaats een inbreker op heterdaad betrapt. Hij heeft de inbreker, een 47-jarige man zonder vaste woonplaats, vastgehouden totdat de politie arrive ..."
-        },
-        {
-          "title": "Heterdaadje bij vier pogingen woninginbraken in Assendorp: politie zet taser in",
-          "source": "zwolle.nieuws",
-          "url": "https://zwolle.nieuws.nl/politie/heterdaadje-bij-vier-pogingen-woninginbraken-in-assendorp-politie-zet-taser-in",
-          "publishedDate": "Mon, 14 Dec 2026 05:37:00 GMT",
-          "description": "De Zwolse politie had al eerder gewaarschuwd voor woninginbraken in Assendorp en de Binnenstad. Zondagavond was het weer raak, maar de gealarmeerde politie wist uiteindelijk een inbreker in de kraag t ..."
-        },
-        {
-          "title": "Politiehond betrekt inbreker in Gouda na tweede poging tot inbraak",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/politiehond-grijpt-inbreker-andere-inbreker-gepakt-door-90675735",
-          "publishedDate": "Sat, 12 Dec 2026 01:28:00 GMT",
-          "description": "Twee inbrekers werden betrapt tijdens een inbraakpoging in Gouda. E&#233;n dader werd gepakt door een bewoner, de ander door een politiehond die hem beet nadat hij was gevlucht."
-        },
-        {
-          "title": "Politiehond grijpt inbreker, andere inbreker gepakt door bewoner",
-          "source": "Omroep West",
-          "url": "https://www.omroepwest.nl/112/5181873/politiehond-grijpt-inbreker-andere-inbreker-gepakt-door-bewoner",
-          "publishedDate": "Fri, 11 Dec 2026 23:18:00 GMT",
-          "description": "Twee inbrekers die wilden toeslaan in Gouda kwamen van een koude kermis thuis. Een van de inbrekers werd in de kraag gevat door een bewoner en de ander werd uiteindelijk gegrepen door een politiehond."
-        }
-      ]
-    },
-    {
-      "keyword": "luchtweginfectie",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/16/rivm-meldt-griepgolf-in-nederland-en-roept-op-tot-preventieve-maatregelen-als-afstand-houden-en-mondkapjes-a4943971",
-          "publishedDate": "Wed, 16 Dec 2026 09:57:00 GMT",
-          "description": "Luchtweginfecties: De golf van luchtweginfecties valt nu vroeger dan afgelopen jaar. Ook corona en het RS-virus zijn aan een opmars bezig."
-        },
-        {
-          "title": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/gezondheid/6419336/golf-van-luchtweginfecties-in-nederland-vooral-griep-en-corona-heersen.html",
-          "publishedDate": "Wed, 09 Dec 2026 09:30:00 GMT",
-          "description": "Steeds meer mensen in Nederland kampen met een luchtweginfectie. Het gaat vooral om infecties met het griep- en coronavirus, meldt het Rijksinstituut voor Volksgezondheid en Milieu. Ook het aantal men ..."
-        },
-        {
-          "title": "Luchtweginfecties door griep-, corona- en RS-virus nemen toe",
-          "source": "ZorgKrant.nl",
-          "url": "https://zorgkrant.nl/acute-zorg/21805-luchtweginfecties-door-griep-corona-en-rs-virus-nemen-toe",
-          "publishedDate": "Fri, 18 Dec 2026 01:00:00 GMT",
-          "description": "Steeds meer mensen zijn ziek en meer mensen gaan naar de huisarts met luchtwegklachten of komen in het ziekenhuis terecht ..."
-        },
-        {
-          "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren",
-          "source": "Skipr",
-          "url": "https://www.skipr.nl/nieuws/rivm-griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren/",
-          "publishedDate": "Wed, 16 Dec 2026 13:17:00 GMT",
-          "description": "De griepgolf in Nederland is dit jaar eerder begonnen dan in voorgaande jaren, meldt het RIVM woensdag. Het instituut zag het influenzavirus, dat een griepinfectie veroorzaakt, de afgelopen twee weken ..."
-        },
-        {
-          "title": "Meer luchtweginfecties in Nederland: 198 per 100.000 inwoners naar de huisarts",
-          "source": "amigoearuba.com",
-          "url": "https://amigoearuba.com/meer-luchtweginfecties-nederland-nivel-rivm-december-2026/",
-          "publishedDate": "Thu, 10 Dec 2026 11:27:00 GMT",
-          "description": "In Nederland kwamen in de week van 30 november tot en met 6 december 198 op de 100.000 inwoners met een acute luchtweginfectie bij de huisarts. Dat zijn ..."
-        },
-        {
-          "title": "Er is een golf van luchtweginfecties in Nederland",
-          "source": "ZorgKrant.nl",
-          "url": "https://zorgkrant.nl/acute-zorg/21771-er-is-een-golf-van-luchtweginfecties-in-nederland",
-          "publishedDate": "Thu, 10 Dec 2026 01:01:00 GMT",
-          "description": "In week 49 (30 november – 6 december) kwamen 198 op de 100.000 inwoners met een acute luchtweginfectie bij de huisarts. Dit is een toename ten opzichte van de week ervoor ..."
-        },
-        {
-          "title": "Griep en corona verspreiden zich: aantal zieken neemt snel toe",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griep-en-corona-verspreiden-zich-aantal-zieken-neemt-snel-toe",
-          "publishedDate": "Wed, 09 Dec 2026 09:45:00 GMT",
-          "description": "De griep en het coronavirus zorgen voor een flinke toename van het aantal zieken in Nederland. Steeds meer mensen kampen met een infectie aan de luchtwegen."
-        },
-        {
-          "title": "Meer mensen met luchtweginfectie op de IC",
-          "source": "Skipr",
-          "url": "https://www.skipr.nl/nieuws/meer-mensen-met-luchtweginfectie-op-de-ic/",
-          "publishedDate": "Wed, 09 Dec 2026 08:45:00 GMT",
-          "description": "Steeds meer mensen in Nederland kampen met een infectie aan de luchtwegen. Vooral griep en het coronavirus gaan rond, constateert het RIVM."
-        },
-        {
-          "title": "Paus “enkele dagen” in ziekenhuis met luchtweginfectie",
-          "source": "Gazet van Antwerpen",
-          "url": "https://www.gva.be/buitenland/paus-enkele-dagen-in-ziekenhuis-met-luchtweginfectie/35726387.html",
-          "publishedDate": "Sat, 03 Jan 2026 16:00:00 GMT",
-          "description": "Paus Franciscus (86), die woensdag in Rome in het ziekenhuis werd opgenomen, heeft een luchtweginfectie en zal “enkele dagen” in het ziekenhuis blijven, zo heeft de persdienst van de Heilige Stoel ..."
-        },
-        {
-          "title": "Zo gaat het nu met koningin Camilla na haar luchtweginfectie en het missen van evenementen",
-          "source": "ELLE",
-          "url": "https://www.elle.com/nl/lifestyle/lifestyle-nieuws/a63038895/koningin-camilla-gezondheidsupdate-luchtweginfectie/",
-          "publishedDate": "Thu, 28 Nov 2024 00:58:00 GMT",
-          "description": "Nadat koning Charles en Camilla terugkwamen van hun koninklijke tour door Australi&#235; en Samoa, kreeg de koningin last van een luchtweginfectie. Na rust op dokters advies, verscheen ze langzaam weer bij ..."
-        }
-      ]
-    },
-    {
-      "keyword": "zilveren kruis",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Zilveren Kruis botst met ziekenhuizen over zorgcontract voor 2027",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6420361/zilveren-kruis-botst-met-ziekenhuizen-over-zorgcontract-voor-2027.html",
-          "publishedDate": "Fri, 18 Dec 2026 08:05:00 GMT",
-          "description": "Het Amsterdam UMC en Radboudumc hebben voor 2027 nog geen contract met Zilveren Kruis en waarschuwen pati&#235;nten dat zij mogelijk zelf moeten meebetalen volgend jaar. Zilveren Kruis noemt dat &quot;onnodig&quot;: ..."
-        },
-        {
-          "title": "Drie ziekenhuizen waarschuwen pati&#235;nten voor onvolledige vergoeding bij Zilveren Kruis. ‘Het onderhandelingsspel wordt stevig gespeeld’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/18/drie-ziekenhuizen-waarschuwen-patienten-voor-niet-volledige-vergoeding-bij-zilveren-kruis-a4944123",
-          "publishedDate": "Fri, 18 Dec 2026 07:22:00 GMT",
-          "description": "Zorgverzekeraar: Verzekerden bij Zilveren Kruis krijgen hun behandeling in 2027 mogelijk niet volledig vergoed, waarschuwden drie ziekenhuizen donderdag. Waarna de grootste zorgverzekeraar zijn verzek ..."
-        },
-        {
-          "title": "Universitaire ziekenhuizen waarschuwen: zit je bij Zilveren Kruis, dan moet je mogelijk zelf de rekening betalen",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/universitaire-ziekenhuizen-waarschuwen-zit-je-bij-zilveren-kruis-dan-moet-je-mogelijk-zelf-de-rekening-betalen~a2eb7924/",
-          "publishedDate": "Fri, 18 Dec 2026 07:04:00 GMT",
-          "description": "Klanten van Zilveren Kruis door het hele land ontvangen een brief van twee ziekenhuizen waarin hun wordt aangeraden over te stappen naar een andere zorgverzekeraar. De zorgverzekeraar heeft namelijk n ..."
-        },
-        {
-          "title": "Zilveren Kruis sust gemoederen: 'Kunt bij alle ziekenhuizen terecht'",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/economie/artikel/5671304/zilveren-kruis-sust-gemoederen-kunt-bij-alle-ziekenhuizen-terecht",
-          "publishedDate": "Fri, 18 Dec 2026 03:44:00 GMT",
-          "description": "Zilveren Kruis probeert klanten gerust te stellen nadat bekend werd dat de zorgkosten van sommige ziekenhuizen volgend jaar mogelijk niet worden vergoed."
-        },
-        {
-          "title": "Ziekenhuizen waarschuwen voor uitblijven akkoord met Zilveren Kruis",
+          "title": "Peersman kopt Telstar op 2-0 tegen Willem II • Twee keer raak in drie minuten",
           "source": "NOS",
-          "url": "https://nos.nl/artikel/2644417-ziekenhuizen-waarschuwen-voor-uitblijven-akkoord-met-zilveren-kruis",
-          "publishedDate": "Thu, 17 Dec 2026 12:17:00 GMT",
-          "description": "Volgens het Amsterdam UMC en het Radboudumc kan dat betekenen dat pati&#235;nten een deel van de zorgkosten zelf moeten gaan betalen. Zilveren Kruis zegt dat dat&#160;uitgesloten is."
+          "url": "https://nos.nl/liveblog/2644472-peersman-kopt-telstar-op-2-0-tegen-willem-ii-twee-keer-raak-in-drie-minuten",
+          "publishedDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "description": "In dit liveblog blikken we vooruit op de laatste eredivisiespeelronde van 2026 en we nemen het laatste voetbalnieuws door."
         },
         {
-          "title": "Volg ons op Google Nieuws",
-          "source": "Welingelichte Kringen",
-          "url": "https://www.welingelichtekringen.nl/samenleving/verzekerd-bij-zilveren-kruis-fbto-of-interpolis-twee-grote-ziekenhuizen-waarschuwen-dat-je-zorg-mogelijk-niet-helemaal",
-          "publishedDate": "Fri, 18 Dec 2026 07:00:00 GMT",
-          "description": "Wie bij Zilveren Kruis verzekerd is en onder behandeling is bij het Amsterdam UMC of het Radboudumc, krijgt de rekening mogelijk niet volledig vergoed. Dat melden de twee academische ziekenhuizen zelf ..."
+          "title": "Telstar op voorsprong tegen Willem II • Hulshoff over kwestie Valente: 'Zand erover'",
+          "source": "NOS",
+          "url": "https://nos.nl/liveblog/2644472-knvb-beker-ajax-feyenoord-op-13-januari-voetbal-opent-olympische-spelen-2028",
+          "publishedDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "description": "In dit liveblog blikken we vooruit op de laatste eredivisiespeelronde van 2026 en we nemen het laatste voetbalnieuws door."
         },
         {
-          "title": "Zilveren Kruis en Bernhoven eindelijk akkoord: contract voor 2026 tot en met 2028",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/maashorst/zilveren-kruis-en-bernhoven-eindelijk-akkoord-contract-voor-2026-tot-en-met-2028~a09dfc44/",
-          "publishedDate": "Fri, 18 Dec 2026 05:57:00 GMT",
-          "description": "Bernhoven en Zilveren Kruis hebben donderdag alsnog een akkoord gesloten. Daardoor zijn verzekerden er zeker van de de zorg in het Udense ziekenhuis wordt vergoed. Een woordvoerder van Bernhoven reage ..."
+          "title": "Live 20.00 uur | Telstar - Willem II (2-0)",
+          "source": "Ajax Showtime on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/live-20-00-uur-telstar-willem-ii-2-0/ar-AA2jPXue",
+          "publishedDate": "Fri, 18 Dec 2026 11:20:00 GMT",
+          "description": "Dit is het livetopic voor de Eredivisie-wedstrijd van vrijdagavond. De laatste speelronde van dit kalenderjaar wordt om 20.00 uur afgetrapt met het duel tussen Telstar en Willem II. In het BUKO Stadio ..."
         },
         {
-          "title": "Radboudumc en Slingeland nog zonder contract met Zilveren Kruis voor 2027",
+          "title": "Praat mee op VP: Telstar – Willem II",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/praat-mee-op-vp-telstar-willem-ii/ar-AA2jSj5Q",
+          "publishedDate": "Fri, 18 Dec 2026 10:05:00 GMT",
+          "description": "Telstar en Willem II openen vrijdagavond de zeventiende speelronde van de Eredivisie. De wedstrijd begint om 20.00 uur. Volg het duel hieronder in de live-omgeving van VoetbalPrimeur en praat mee!"
+        },
+        {
+          "title": "Telstar-directeur Annokk&#233;e over 2026: 'Je bent wel Calimero, maar zo hoef je je niet te gedragen'",
           "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/gelderse-ziekenhuizen-zonder-contract-met-zilveren-kruis-90852753",
-          "publishedDate": "Fri, 18 Dec 2026 04:41:00 GMT",
-          "description": "Twee Gelderse ziekenhuizen hebben nog geen contract afgesloten met zorgverzekeraar Zilveren Kruis voor 2027. Zowel het Radboudumc in Nijmegen als het Slingeland Ziekenhuis in Doetinchem waarschuwt pat ..."
+          "url": "https://nl.headtopics.com/news/telstar-directeur-annokkee-over-2026-je-bent-wel-90859593",
+          "publishedDate": "Fri, 18 Dec 2026 08:54:00 GMT",
+          "description": "Telstar-Willem II vanavond cruciaal in degradatiestrijd: bij winst zes punten voorsprong op hekkensluiter. Annokk&#233;e 'megatrots' op 2026. Lees het interview."
         },
         {
-          "title": "Ziekenhuizen waarschuwen pati&#235;nten Zilveren Kruis voor extra zorgkosten, verzekeraar stelt gerust",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/verzekerd-bij-zilveren-kruis-mogelijk-moet-je-volgend-jaar-een-deel-van-je-ziekenhuiszorg-zelf-betalen/",
-          "publishedDate": "Thu, 17 Dec 2026 23:09:00 GMT",
-          "description": "Aan het einde van ieder jaar maken ziekenhuizen en zorgverzekeraars afspraken over onder meer de hoeveelheid zorg die een ziekenhuis mag leveren en de prijs die daarvoor wordt betaald. Maar met het ..."
+          "title": "Strijd tegen degradatie in de Eredivisie: hekkensluiter Willem II treft Telstar",
+          "source": "Voetbalprimeur",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2171680/strijd-tegen-degradatie-in-de-eredivisie-hekkensluiter-willem-ii-treft-telstar.html",
+          "publishedDate": "Fri, 18 Dec 2026 05:59:00 GMT",
+          "description": "ADVERTORIAL - De Eredivisie kent dit weekend de laatste speelronde voor dat men met winsterstop gaat. Onderin de Nederlandse competitie neemt de spanning toe en zullen de eerste ploegen na gaan denken ..."
         },
         {
-          "title": "Zilveren Kruis en Amsterdam UMC: wat betekent het ontbrekende zorgcontract voor 2027?",
-          "source": "amigoearuba.com",
-          "url": "https://amigoearuba.com/zilveren-kruis-amsterdam-umc-zorgcontract-2027/",
-          "publishedDate": "Thu, 17 Dec 2026 18:27:00 GMT",
-          "description": "Amsterdam UMC heeft nog geen contract met Zilveren Kruis voor medisch-specialistische zorg in 2027. Dit is het verschil tussen spoedzorg, een ..."
+          "title": "Van open huis naar clean sheets: Willem II sluit jaar af met degradatiekraker",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/van-open-huis-naar-clean-sheets-willem-ii-sluit-jaar-af-met-degradatiekraker",
+          "publishedDate": "Fri, 18 Dec 2026 03:00:00 GMT",
+          "description": "ADVERTORIAL - In de laatste speelronde van de Eredivisie in 2026 staat een &#233;chte degradatiekraker op het programma: hekkensluiter Willem II gaat op bezoek bij Telstar (aftrap om 20.00 uur). De Tilburg ..."
+        },
+        {
+          "title": "Telstar kan zege ruiken tegen Willem II • FC Volendam controleert duel tegen FC Emmen",
+          "source": "NH Nieuws",
+          "url": "https://www.nhnieuws.nl/nieuws/366684/telstar-overdondert-willem-ii-fc-volendam-controleert-duel-tegen-fc-emmen",
+          "publishedDate": "Fri, 18 Dec 2026 01:30:00 GMT",
+          "description": "FC Volendam gaat door met trainer Jeroen Burghout na drie duels als interim-coach. Telstar speelt degradatiekraker tegen Willem II. Lees het liveblog."
+        },
+        {
+          "title": "Telstar kan zege ruiken tegen Willem II • FC Volendam controleert duel met FC Emmen",
+          "source": "NH Nieuws",
+          "url": "https://www.nhnieuws.nl/nieuws/366684/telstar-op-voorsprong-tegen-willem-ii-fc-volendam-loert-op-openingsgoal",
+          "publishedDate": "Fri, 18 Dec 2026 01:30:00 GMT",
+          "description": "FC Volendam gaat door met trainer Jeroen Burghout na drie duels als interim-coach. Telstar speelt degradatiekraker tegen Willem II. Lees het liveblog."
+        },
+        {
+          "title": "LIVE | Willem II schuift met invaller Slory binnen de lijnen steeds verder op tegen Telstar",
+          "source": "BN DeStem",
+          "url": "https://www.bndestem.nl/tilburg/live-willem-ii-schuift-met-invaller-slory-binnen-de-lijnen-steeds-verder-op-tegen-telstar~afcd23e7/",
+          "publishedDate": "Thu, 17 Dec 2026 23:19:00 GMT",
+          "description": "Willem II kan voor minstens een dag hekkensluiter af zijn in de Vriendenloterij Eredivisie. Dan moet er wel worden gewonnen op bezoek bij concurrent Telstar, die momenteel zestiende staat. Volg de wed ..."
         }
       ]
     },
@@ -419,6 +226,82 @@
       "keyword": "sport",
       "trafficLabel": "10K+",
       "articles": []
+    },
+    {
+      "keyword": "dévy rigaux",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Buijs, Veldman of Schreuder? 'Feyenoord-directeur Rigaux kijkt verder dan eredivisie'",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2644439-buijs-veldman-of-schreuder-feyenoord-directeur-rigaux-kijkt-verder-dan-eredivisie",
+          "publishedDate": "Thu, 17 Dec 2026 21:11:00 GMT",
+          "description": "D&#233;vy Rigaux gaat de nieuwe trainer van Feyenoord aanstellen. Alle schijnwerpers staan nu op de in Nederland nog best onbekende Belg die vaak grondig te werk gaat in zijn zoektocht."
+        },
+        {
+          "title": "Complete verrassing bij Feyenoord? 'Andere kandidaat dan Buijs, Veldman of Schreuder'",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-rigaux-komt-mogelijk-met-verrassende-trainer",
+          "publishedDate": "Fri, 18 Dec 2026 05:53:00 GMT",
+          "description": "D&#233;vy Rigaux komt mogelijk met een verrassende trainer bij Feyenoord. Vincent Mannaert verwacht dat de technisch directeur verder kijkt dan de Eredivisie."
+        },
+        {
+          "title": "Mannaert en Vormer over Rigaux en zijn zoektocht: &quot;Hij is hier goed in&quot;",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/mannaert-en-vormer-over-rigaux-en-zijn-zoektocht-hij-is-hier-goed-in/ar-AA2jQpLN",
+          "publishedDate": "Fri, 18 Dec 2026 01:20:00 GMT",
+          "description": "D&#233;vy Rigaux, de voormalige bestuurder van Club Brugge, staat voor een loodzware opgave bij Feyenoord. De technisch directeur van de Rotterdammers is nog geen half jaar bezig in De Kuip, maar moet een ..."
+        },
+        {
+          "title": "Oud-collega vol vertrouwen in Rigaux: &quot;Hij komt met een goede trainer&quot;",
+          "source": "FR12.nl on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/oud-collega-vol-vertrouwen-in-rigaux-hij-komt-met-een-goede-trainer/ar-AA2jQQL1",
+          "publishedDate": "Fri, 18 Dec 2026 01:11:00 GMT",
+          "description": "Feyenoord staat voor de zoektocht naar een nieuwe hoofdtrainer en technisch directeur D&#233;vy Rigaux speelt daarin een belangrijke rol. De Belg moet samen met algemeen directeur Robert Eenhoorn een opvol ..."
+        },
+        {
+          "title": "Rigaux over de situatie rond Feyenoord-kapitein: “Samen die vaststelling”",
+          "source": "Voetbalprimeur",
+          "url": "https://www.voetbalprimeur.be/nieuws/2170880/devy-rigaux-verklaart-beslissing-over-luciano-valente.html",
+          "publishedDate": "Wed, 16 Dec 2026 15:38:00 GMT",
+          "description": "D&#233;vy Rigaux schept duidelijkheid over de situatie van Luciano Valente bij Feyenoord. Volgens de Belg werd zijn aanvoerdersband niet afgenomen."
+        },
+        {
+          "title": "Verkeerde keuze van D&#233;vy Rigaux? 'Ik had Feyenoord juist nu heel goed kunnen helpen'",
+          "source": "Voetbalzone",
+          "url": "https://www.voetbalzone.nl/nieuws/verkeerde-keuze-van-devy-rigaux-ik-had-feyenoord-juist-nu-heel-goed-kunnen-helpen/blt1d98676a93ff3615",
+          "publishedDate": "Wed, 16 Dec 2026 01:21:00 GMT",
+          "description": "Gernot Trauner baalt van de huidige situatie bij Feyenoord. De 34-jarige Oostenrijker, die afgelopen zomer stopte met voetballen, heeft onlangs uitgebreid gesproken met Voetbal International."
+        },
+        {
+          "title": "Terug bij af: Eenhoorn en Rigaux staan opnieuw voor bepalende beslissing in De Kuip",
+          "source": "FR-Fans.nl",
+          "url": "https://www.fr-fans.nl/nieuws/80426/terug-bij-af-eenhoorn-en-rigaux-staan-opnieuw-voor-bepalende-beslissing-in-de-kuip",
+          "publishedDate": "Tue, 15 Dec 2026 23:04:00 GMT",
+          "description": "Robert Eenhoorn en D&#233;vy Rigaux presenteerden zich op 1 juni als de nieuwe directeuren van Feyenoord. Ruim een halfjaar later zaten beiden opnieuw ..."
+        },
+        {
+          "title": "Feyenoord in crisis: transferbeleid van D&#233;vy Rigaux onder een vergrootglas",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-transferbeleid-devy-rigaux-vertrek-giovanni-van-bronckhorst",
+          "publishedDate": "Tue, 15 Dec 2026 22:55:00 GMT",
+          "description": "Giovanni van Bronckhorst is weg bij Feyenoord, maar hoe groot is het aandeel van D&#233;vy Rigaux in de Rotterdamse crisis?"
+        },
+        {
+          "title": "D&#233;vy Rigaux onder druk bij Feyenoord: Driessen legt lat voor nieuwe trainer hoog",
+          "source": "voetbalfocus",
+          "url": "https://voetbalfocus.be/devy-rigaux-feyenoord-driessen-trainerskeuze/",
+          "publishedDate": "Tue, 15 Dec 2026 14:42:00 GMT",
+          "description": "Na het vertrek van Giovanni van Bronckhorst vergelijkt de columnist de prestaties van Feyenoord met de maatstaf van afgelopen seizoen."
+        },
+        {
+          "title": "‘Ook D&#233;vy Rigaux weg bij Feyenoord’",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/ook-devy-rigaux-weg-bij-feyenoord/",
+          "publishedDate": "Tue, 15 Dec 2026 13:44:00 GMT",
+          "description": "Giovanni van Bronckhorst is mogelijk niet het laatste slachtoffer van de sportieve malaise bij Feyenoord. Valentijn Driessen denkt dat D&#233;vy Rigaux ..."
+        }
+      ]
     },
     {
       "keyword": "loting conference league",
@@ -474,13 +357,6 @@
           "description": "Ajax en FC Twente kunnen beiden pittige tegenstanders loten in het vervolg van het toernooi om de Conference League."
         },
         {
-          "title": "Op naar een Belgisch duel in de Conference League? STVV en AA Gent treffen elkaar mogelijk in achtste finales",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/voetbal/op-naar-een-belgisch-duel-in-de-conference-league-stvv-en-aa-gent-treffen-elkaar-mogelijk-in-achtste-finales~aba19ea8/",
-          "publishedDate": "Thu, 17 Dec 2026 15:27:00 GMT",
-          "description": "Krijgen we een Belgisch onderonsje in de Conference League? Als de loting in januari wat meezit, zou het zomaar kunnen dat STVV en AA Gent in de achtste finales tegenover elkaar staan."
-        },
-        {
           "title": "Ajax in koker voor tussenronde Conference League; mogelijke zware achtste finale wacht",
           "source": "Ajax Showtime on MSN",
           "url": "https://www.msn.com/nl-nl/sport/algemeen/ajax-in-koker-voor-tussenronde-conference-league-mogelijke-zware-achtste-finale-wacht/ar-AA2jOo3a",
@@ -493,6 +369,13 @@
           "url": "https://www.vi.nl/nieuws/dit-is-het-vervolg-van-ajax-in-de-conference-league-bij-tussenronde",
           "publishedDate": "Thu, 17 Dec 2026 13:58:00 GMT",
           "description": "Ajax moet als nummer zeventien van de competitiefase de tussenronde van de Conference League in. Hoe ziet het vervolg van het toernooi eruit voor de Amsterdammers?"
+        },
+        {
+          "title": "Loting Conference League 2026/2027: Ajax en FC Twente loten mee, dit zijn alle mogelijke tegenstanders",
+          "source": "eurosport",
+          "url": "https://www.eurosport.nl/voetbal/uefa-conference-league/2026-2027/loting-conference-league-2026-ajax-fc-twente-mogelijke-tegenstanders_sto23331830/story.shtml",
+          "publishedDate": "Thu, 27 Aug 2026 06:00:00 GMT",
+          "description": "Ajax en FC Twente spelen in het seizoen 2026/2027 in de Conference League. Beide clubs kwalificeerden zich via de voorronde. Bij Ajax ging dat soepel, bij Twente niet bepaald. Toch gaan beide clubs ..."
         }
       ]
     },
@@ -501,39 +384,18 @@
       "trafficLabel": "10K+",
       "articles": [
         {
+          "title": "Marseille mag dit seizoen geen fans meer meenemen in Europa na nieuwe rellen",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/voetbal/6420368/marseille-mag-dit-seizoen-geen-fans-meer-meenemen-in-europa-na-nieuwe-rellen.html",
+          "publishedDate": "Fri, 18 Dec 2026 08:47:00 GMT",
+          "description": "Olympique Marseille mag voor de rest van dit Europese seizoen geen uitfans meer meenemen. Aanleiding daarvoor zijn rellen voor de Europa League-wedstrijd tegen Levski Sofia in november."
+        },
+        {
           "title": "Manfred van den Bosch vertrekt na &#233;&#233;n seizoen alweer bij Hazerswoudse Boys: ‘Wij zagen zijn besluit niet aankomen’",
           "source": "Algemeen Dagblad",
           "url": "https://www.ad.nl/alphen-aan-den-rijn/manfred-van-den-bosch-vertrekt-na-een-seizoen-alweer-bij-hazerswoudse-boys-wij-zagen-zijn-besluit-niet-aankomen~a0171ef9/",
           "publishedDate": "Fri, 18 Dec 2026 03:00:00 GMT",
           "description": "De terugkeer van Manfred van den Bosch bij Hazerswoudse Boys blijft beperkt tot &#233;&#233;n seizoen. De hoofdtrainer heeft in een evaluatiegesprek met het bestuur aangegeven na dit seizoen te vertrekken. Zijn ..."
-        },
-        {
-          "title": "Marseille mag dit seizoen geen fans meer meenemen in Europa na nieuwe rellen",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/voetbal/6420368/marseille-mag-dit-seizoen-geen-fans-meer-meenemen-in-europa-na-nieuwe-rellen.html",
-          "publishedDate": "Thu, 17 Dec 2026 18:47:00 GMT",
-          "description": "Olympique Marseille mag voor de rest van dit Europese seizoen geen uitfans meer meenemen. Aanleiding daarvoor zijn rellen voor de Europa League-wedstrijd tegen Levski Sofia in november."
-        },
-        {
-          "title": "LIVE eredivisie | Ajax verlengt met Adidas, einde seizoen voor PEC-middenvelder Fichtinger",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/voetbal/live-eredivisie-ajax-verlengt-met-adidas-einde-seizoen-voor-pec-middenvelder-fichtinger~a378dc98/",
-          "publishedDate": "Wed, 16 Dec 2026 05:43:00 GMT",
-          "description": "Het nieuwe eredivisieseizoen is in volle gang. De strijd om de landstitel en de strijd tegen degradatie is losgebarsten. In dit liveblog houden we je dit seizoen op de hoogte van al het nieuws van de ..."
-        },
-        {
-          "title": "Interim-trainer Burghout maakt seizoen af bij FC Volendam",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/interim-trainer-burghout-maakt-seizoen-af-bij-fc-volendam/ar-AA2jSid0",
-          "publishedDate": "Fri, 18 Dec 2026 07:53:19 GMT",
-          "description": "Jeroen Burghout krijgt het vertrouwen bij FC Volendam. De 42-jarige Apeldoorner mag het seizoen afmaken in het vissersdorp, nadat hij de afgelopen drie duels als interim-trainer fungeerde."
-        },
-        {
-          "title": "UEFA straft Marseille keihard: rest van Europees seizoen zonder eigen fans",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/uefa-straft-marseille-keihard-rest-van-europees-seizoen-zonder-eigen-fans/ar-AA2jSoEW",
-          "publishedDate": "Fri, 18 Dec 2026 05:59:12 GMT",
-          "description": "De UEFA heeft Olympique Marseille een loodzware straf opgelegd. De Franse topclub moet de rest van het Europa League-seizoen zonder eigen supporters afwerken en krijgt bovendien een geldboete van 200."
         },
         {
           "title": "Nederlandse topschaatser (22) mist rest van het seizoen en moet onder het mes",
@@ -543,11 +405,39 @@
           "description": "Op het NK allround liet hij afgelopen seizoen nog zien tot de beste Nederlandse allrounders te behoren. Deze winter moet Remco Stam echter noodgedwongen langs de kant toekijken. De 22-jarige schaatser ..."
         },
         {
+          "title": "Kastelers Almer&#237;a sluiten seizoen af met kleinere oogst, maar hogere prijzen",
+          "source": "GroentenNieuws",
+          "url": "https://www.groentennieuws.nl/article/9904029/kastelers-almeria-sluiten-seizoen-af-met-kleinere-oogst-maar-hogere-prijzen/",
+          "publishedDate": "Fri, 18 Dec 2026 03:13:00 GMT",
+          "description": "Kastelers in Almer&#237;a sluiten 2025/2026 af met een oogst van 3,51 miljoen ton en een waarde van €3,67 miljard. Dat blijkt uit cijfers van het Prijzen- en Marktenobservatorium van ..."
+        },
+        {
+          "title": "Paul de Leeuw maakt tweede seizoen Een vergetelijk mooie reis",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/paul-de-leeuw-maakt-tweede-seizoen-een-vergetelijk-mooie-reis",
+          "publishedDate": "Thu, 17 Dec 2026 23:20:00 GMT",
+          "description": "Omroep MAX gaat een tweede seizoen maken van het programma Een vergetelijk mooie reis met presentator Paul de Leeuw. Dat bevestigt de omroep nadat De Leeuw in Caf&#233; DeLaMar met Cornald Maas bekend had."
+        },
+        {
           "title": "John van Loen houdt het vanwege groei voetbalschool na &#233;&#233;n seizoen voor gezien bij Heukelum",
           "source": "Regio-Voetbal.nl",
           "url": "https://www.regio-voetbal.nl/nieuws/nieuws/489605/john-van-loen-houdt-het-vanwege-groei-voetbalschool-na-een-seizoen-voor-gezien-bij-heukelum",
           "publishedDate": "Thu, 17 Dec 2026 23:18:00 GMT",
           "description": "Heukelum - Vv Heukelum en hoofdtrainer John van Loen nemen aan het einde van het seizoen afscheid van elkaar. De oud-prof heeft besloten zijn contract niet te verlengen vanwege de ‘enorme groei’ van.."
+        },
+        {
+          "title": "Hannelore Simoens wint 'bewogen seizoen' Belgische Slimste Mens",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/hannelore-simoens-wint-bewogen-seizoen-belgische-slimste-mens",
+          "publishedDate": "Thu, 17 Dec 2026 15:49:00 GMT",
+          "description": "Journalist Hannelore Simoens heeft donderdag het 24e seizoen van De Slimste Mens ter Wereld gewonnen. Simoens won de finale van acteurs Kevin Janssens en Ward Kerremans. Presentator Erik Van Looy noem ..."
+        },
+        {
+          "title": "Brion Trappers klaar voor nieuw seizoen in nieuwe clubtenues",
+          "source": "nu",
+          "url": "https://nu.cw/2026/12/17/brion-trappers-klaar-voor-nieuw-seizoen-in-nieuwe-clubtenues/",
+          "publishedDate": "Thu, 17 Dec 2026 06:16:00 GMT",
+          "description": "Sport Unie Brion Trappers (S.U.B.T.) heeft dinsdagavond de nieuwe tenues voor het voetbalseizoen 2026/2027 gepresenteerd. Dat gebeurde tijdens een bijeenkomst in het Dr. Antoine Maduro Stadion. Zowel ..."
         },
         {
           "title": "Sliedrecht en Sjoerd van der Waal gaan aan het einde van dit seizoen ieder hun eigen weg",
@@ -566,78 +456,174 @@
       ]
     },
     {
-      "keyword": "krimbrug",
+      "keyword": "boskalis",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Nieuwe Oekra&#239;ense aanval op Krimbrug legt treinverkeer enkele uren stil",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/buitenland/nieuwe-oekraiense-aanval-op-krimbrug-legt-treinverkeer-enkele-uren-stil~bbd4ccd4/",
-          "publishedDate": "Fri, 18 Dec 2026 07:43:00 GMT",
-          "description": "Oekra&#239;ne heeft de Krimbrug in de nacht van donderdag op vrijdag opnieuw onder vuur genomen. Het treinverkeer lag daardoor uren stil, maar kwam in de loop van de middag weer op gang, meldt Rusland. Vor ..."
-        },
-        {
-          "title": "Verkeer op de Krimbrug stilgelegd na nieuwe Oekra&#239;ense aanvallen",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/18/verkeer-op-de-krimbrug-stilgelegd-na-nieuwe-oekraiense-aanvallen-a4944099",
-          "publishedDate": "Fri, 18 Dec 2026 01:43:00 GMT",
-          "description": "Oekra&#239;ne heeft in de nacht van donderdag op vrijdag opnieuw de Krimbrug aangevallen. Het verkeer op de brug, die het door Rusland geannexeerde schiereiland met Rusland verbindt, is om die reden stilge ..."
-        },
-        {
-          "title": "Oekra&#239;ne valt Krimbrug opnieuw aan, verkeer stilgelegd",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5671308/brug-krim-crimea-spoorbrug-rusland-oekraine-aanval",
-          "publishedDate": "Fri, 18 Dec 2026 01:35:00 GMT",
-          "description": "Oekra&#239;ne heeft opnieuw een aanval uitgevoerd op de Krimbrug, de verbinding tussen Rusland en het bezette schiereiland de Krim. Het verkeer over de brug is stilgelegd. Het lijkt dit keer te gaan om de ..."
-        },
-        {
-          "title": "'Krimbrug opnieuw aangevallen door Oekra&#239;ne'",
+          "title": "Baggeraar Boskalis vertrekt na 116 jaar uit Nederland",
           "source": "NOS",
-          "url": "https://nos.nl/artikel/2644455-krimbrug-opnieuw-aangevallen-door-oekraine",
-          "publishedDate": "Thu, 17 Dec 2026 23:21:00 GMT",
-          "description": "De lokale spoorvervoerder meldt dat het treinverkeer is opgeschort tussen de bezette stad Kerch en de stad Taman in de Russische regio Krasnodar."
+          "url": "https://nos.nl/artikel/2644474-baggeraar-boskalis-vertrekt-na-116-jaar-uit-nederland",
+          "publishedDate": "Fri, 18 Dec 2026 01:13:00 GMT",
+          "description": "Baggerbedrijf Boskalis vertrekt uit Nederland. Dat is te lezen in de Staatscourant. Het bedrijf verplaatst het hoofdkantoor naar Luxemburg. Daarmee gaat de baggeraar, met het predikaat 'Koninklijk,' na 116 jaar weg uit Nederland. De Telegraaf schrijft dat Boskalis vertrekt vanwege regelgeving die Nederland strenger zou naleven dan andere landen."
         },
         {
-          "title": "‘Meerdere aanvallen’ op Krimbrug: satellietbeelden tonen schade, spoor beschadigd",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/buitenland/meerdere-aanvallen-op-krimbrug-satellietbeelden-tonen-schade-spoor-beschadigd~af8a4091/",
-          "publishedDate": "Fri, 18 Dec 2026 06:03:00 GMT",
-          "description": "Het door Moskou aangestelde hoofd van het door Rusland bezette Krimgebied, Sergej Aksjonov, meldt dat Oekra&#239;ne in de nacht van donderdag op vrijdag de Russische Krimbrug heeft aangevallen. Hij voegde ..."
+          "title": "VNO-NCW: Nederland heeft bedrijven als Boskalis keihard nodig",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/economie/vno-ncw-nederland-heeft-bedrijven-als-boskalis-keihard-nodig",
+          "publishedDate": "Fri, 18 Dec 2026 03:59:00 GMT",
+          "description": "DEN HAAG (ANP) - Ondernemersorganisatie VNO-NCW vindt het vertrek van baggerconcern Boskalis naar Luxemburg &quot;slecht nieuws voor Nederland&quot;. Het in 1910 in Sliedrecht opgerichte bedrijf maakte vrijdag."
+        }
+      ]
+    },
+    {
+      "keyword": "serious request",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Serious Request van start in Arnhem: 3FM-dj's sluiten zich voor een week op",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2644535-serious-request-van-start-in-arnhem-3fm-dj-s-sluiten-zich-voor-een-week-op",
+          "publishedDate": "Fri, 18 Dec 2026 07:38:00 GMT",
+          "description": "Dit jaar haalt de inzamelingsactie geld op voor de Nederlandse Brandwonden Stichting. Nellie Benner (PowNed), Wijnand Speelman (KRO-NCRV) en Barend van Deelen (PowNed) zitten in het Glazen Huis."
         },
         {
-          "title": "Oekra&#239;ne valt opnieuw de Krimbrug aan; treinverkeer tussen Rusland en de Krim stilgelegd",
-          "source": "Business AM on MSN",
-          "url": "https://www.msn.com/nl-be/nieuws/other/oekra%C3%AFne-valt-opnieuw-de-krimbrug-aan-treinverkeer-tussen-rusland-en-de-krim-stilgelegd/ar-AA2jRimR",
-          "publishedDate": "Fri, 18 Dec 2026 06:02:00 GMT",
-          "description": "Key takeaways Volgens Sergei Aksyonov, de gouverneur van de door Rusland bezette Krim, hebben Oekra&#239;ense troepen in de nacht van donderdag op vrijdag opnieuw de Krimbrug aangevallen. Door de aanval is ..."
+          "title": "Lief! Deze Arnhemmers komen in actie voor Serious Request",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/arnhem/lief-deze-arnhemmers-komen-in-actie-voor-serious-request~a2caa8ea/",
+          "publishedDate": "Fri, 18 Dec 2026 04:00:00 GMT",
+          "description": "Van grote inzamelingsacties tot kleine, hartverwarmende initiatieven: nu het Glazen Huis in Arnhem staat, halen inwoners en ondernemers alles uit de kast voor Serious Request. Deze Arnhemmers zetten z ..."
         },
         {
-          "title": "Treinverkeer Krimbrug uren na aanval hervat",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/artikel/treinverkeer-krimbrug-uren-na-aanval-hervat",
-          "publishedDate": "Fri, 18 Dec 2026 05:09:00 GMT",
-          "description": "Het treinverkeer op de Krimbrug is uren na een aanval weer hervat, aldus de autoriteiten op de bezette Krim. Zij gaven Oekra&#239;ne eerder op de dag de schuld van de aanval."
+          "title": "Glazen Huis in Arnhem: alle handige info over 3FM Serious Request 2026 op een rijtje",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/arnhem/glazen-huis-in-arnhem-alle-handige-info-over-3fm-serious-request-2026-op-een-rijtje~a29768ba/",
+          "publishedDate": "Mon, 14 Dec 2026 04:36:00 GMT",
+          "description": "Zet vrijdag 18 december met een dikke stift in je agenda, want dan begint 3FM Serious Request in Arnhem. Een week lang staat het Glazen Huis op de Markt, treden bekende artiesten op en komt de stad in ..."
         },
         {
-          "title": "Opnieuw aanval op Krimbrug, verkeer stilgelegd",
-          "source": "WNL",
-          "url": "https://wnl.tv/2026/12/18/opnieuw-aanval-op-krimbrug-verkeer-stilgelegd",
-          "publishedDate": "Fri, 18 Dec 2026 02:01:00 GMT",
-          "description": "De Krimbrug is aangevallen door Oekra&#239;ne en als gevolg hiervan is het verkeer over de brug stilgelegd. De door Rusland aangestelde gouverneur van de Krim, Sergej Aksjonov, heeft dat vrijdagochtend ..."
+          "title": "3FM Serious Request 2026 is officieel van start!",
+          "source": "NPO 3FM",
+          "url": "https://www.npo3fm.nl/nieuws/3fm-serious-request/f514e2dc-0d2b-4431-94a4-46ca7491214c/de-deur-is-op-slot-en-dat-betekent-dat-3fm-serious-request-2026-officieel-van-start-is",
+          "publishedDate": "Fri, 18 Dec 2026 10:11:00 GMT",
+          "description": "3FM-dj’s Barend, Nellie en Wijnand zitten in het Glazen Huis, rond 17:00 uur begon het evenement op de Markt in Arnhem. Tot en met kerstavond maken de Glazen Huis dj's zonder eten en zonder telefoon d ..."
         },
         {
-          "title": "Krimbrug opnieuw geraakt door Oekra&#239;ense raketten",
-          "source": "BNR Nieuwsradio",
-          "url": "https://www.bnr.nl/nieuws/internationaal/10617510/krimbrug-opnieuw-geraakt-door-oekraiense-raketten",
-          "publishedDate": "Fri, 18 Dec 2026 01:02:00 GMT",
-          "description": "Oekra&#239;ne heeft vannacht de in november zwaar beschadigde brug naar de Krim opnieuw onder vuur genomen. De door Rusland aangestelde gouverneur van de Krim, Sergej Aksjonov, bevestigt de aanval op Teleg ..."
+          "title": "Burgemeester Ahmed Marcouch heeft een bijzonder plan voor Serious Request",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/arnhem/burgemeester-ahmed-marcouch-heeft-een-bijzonder-plan-voor-serious-request~a85ce62ce/",
+          "publishedDate": "Fri, 18 Dec 2026 06:12:00 GMT",
+          "description": "Burgemeester Ahmed Marcouch kijkt uit naar een bijzondere week voor Arnhem, met de actie Serious Request in het hart van de stad. In een gastcolumn legt uit waarom juist het goede doel van dit jaar he ..."
         },
         {
-          "title": "Oekra&#239;ne neemt Krimbrug opnieuw onder vuur: “Meerdere aanvallen op spoorwegboog”",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/buitenland/oekraine-neemt-krimbrug-opnieuw-onder-vuur-meerdere-aanvallen-op-spoorwegboog~a93df6b5/",
-          "publishedDate": "Thu, 17 Dec 2026 23:48:00 GMT",
-          "description": "Oekra&#239;ne heeft afgelopen nacht opnieuw de strategische Krimbrug aangevallen. Dat meldt 'The Kyiv Independent'. Volgens het onafhankelijke Telegramkanaal 'Crimean Wind' hebben meerdere aanvallen de spo ..."
+          "title": "Serious Request, welkom in Arnhem!",
+          "source": "De Stentor",
+          "url": "https://www.destentor.nl/arnhem/serious-request-welkom-in-arnhem~a85ce62ce/",
+          "publishedDate": "Fri, 18 Dec 2026 03:33:00 GMT",
+          "description": "De maanden van aftellen, spanning en voorbereiding zijn voorbij: het Glazen Huis zit sinds gistermiddag officieel op slot! In het hart van onze stad zetten Nellie Benner, Barend van Deelen en Wijnand ..."
+        },
+        {
+          "title": "Serious Request komt naar Arnhem: Rhedenaren kunnen het Glazen Huis van dichtbij bekijken",
+          "source": "studiorheden",
+          "url": "https://studiorheden.nl/2026/12/18/serious-request-komt-naar-arnhem-rhedenaren-kunnen-het-glazen-huis-van-dichtbij-bekijken/",
+          "publishedDate": "Thu, 17 Dec 2026 23:01:00 GMT",
+          "description": "ARNHEM – Dit jaar hoeven inwoners van Rheden niet ver te reizen om 3FM Serious Request live mee te maken. Het Glazen Huis staat namelijk in Arnhem, op de Markt. Een mooie gelegenheid om zelf een ..."
+        },
+        {
+          "title": "3FM Serious Request gestart: drie dj's tot kerst opgesloten in Glazen Huis Arnhem voor kinderen met brandwonden",
+          "source": "DutchCowboys",
+          "url": "https://www.dutchcowboys.nl/media/3fm-serious-request-gestart-drie-djs-tot-kerst-opgesloten-in-glazen-huis-arnhem-voor-kinderen-met-brandwonden",
+          "publishedDate": "Thu, 17 Dec 2026 23:01:00 GMT",
+          "description": "Barend, Nellie en Wijnand opgesloten in het Glazen Huis in Arnhem voor kinderen met brandwonden. Zo kun je meedoen en dit zijn de artiesten."
+        },
+        {
+          "title": "3FM Serious Request zamelt geldt in voor de Brandwonden Stichting",
+          "source": "NPO Radio 1",
+          "url": "https://www.nporadio1.nl/fragmenten/nos-radio-1-journaal/01a287c1-4422-7281-bfd0-a2150976933a/2026-12-18-3fm-serious-request-zamelt-geldt-in-voor-de-brandwonden-stichting",
+          "publishedDate": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "description": "Drie dj's van 3FM Serious Request gaan vanmiddag het glazen huis in, dat in Arnhem staat. Het geld dat ze hiermee ophalen is dit jaar voor kinderen met brandwonden. Directeur Rob Baardse van de Nederl ..."
+        },
+        {
+          "title": "3FM Serious Request: lopend vuurtje door Eemland",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/nieuws/serious-request-lopend-vuurtje-eemland-3fm",
+          "publishedDate": "Thu, 17 Dec 2026 00:48:00 GMT",
+          "description": "Nog een paar dagen en dan gaat 3FM Serious Request van start. Drie DJ's van het radiostation laten zich van 18 tot en met 24 december opsluiten in het Glazen Huis in Arnhem om zoveel mogelijk geld op."
+        }
+      ]
+    },
+    {
+      "keyword": "liefde",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Aan B&amp;B vol liefde doet komende zomer ook een stel mee: ‘We zijn op zoek naar een derde partner, het geslacht maakt niet uit’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/han-lips/aan-b-b-vol-liefde-doet-komende-zomer-ook-een-stel-mee-we-zijn-op-zoek-naar-een-derde-partner-het-geslacht-maakt-niet-uit~bfb7241f/",
+          "publishedDate": "Thu, 17 Dec 2026 23:20:00 GMT",
+          "description": "In de rubriek Han Lips schrijven verschillende redacteuren van Het Parool elke dag over wat hun opvalt op tv. Vandaag: B&amp;B vol liefde, de aftrap."
+        },
+        {
+          "title": "Paradijs van de liefde",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/17/paradijs-van-de-liefde-a4944060",
+          "publishedDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+          "description": "De beste film in 2026 was voor mij, vreemd genoeg, een film uit 2012. Hij heet Paradies: Liebe en werd gemaakt door de Oostenrijkse regisseur Ulrich Seidl (74). Ik zag hem in het kader van de tentoons ..."
+        },
+        {
+          "title": "De lesbische liefde ontvlamt in ‘La vie d’une Femme’, net als in veel andere films en series",
+          "source": "Trouw",
+          "url": "https://www.trouw.nl/cultuur-media/de-lesbische-liefde-ontvlamt-in-la-vie-d-une-femme-net-als-in-veel-andere-films-en-series~bb1946d9/",
+          "publishedDate": "Wed, 16 Dec 2026 13:27:00 GMT",
+          "description": "Van Netflix tot het witte doek: lesbische liefde is steeds zichtbaarder in films en series. Ook La Vie d’une Femme, vanaf donderdag in de bioscoop, past in die ontwikkeling. De Franse regisseur Charli ..."
+        },
+        {
+          "title": "Merel Westrik nam afscheid van RTL Nieuws uit liefde voor Pepijn Crone: 'Ik denk dat dit de liefde van mijn leven is'",
+          "source": "Beau Monde on MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/beroemdheden/merel-westrik-nam-afscheid-van-rtl-nieuws-uit-liefde-voor-pepijn-crone-ik-denk-dat-dit-de-liefde-van-mijn-leven-is/ar-AA2jSB2j",
+          "publishedDate": "Fri, 18 Dec 2026 12:00:00 GMT",
+          "description": "Soms loopt de liefde dwars door je carri&#232;replannen heen. Merel Westrik vertelt zeven jaar na haar vertrek bij RTL Nieuws openhartig waarom ze destijds besloot te stoppen: ze was tot over haar oren ver ..."
+        },
+        {
+          "title": "B&amp;B vol liefde-deelnemer Nancy maakte erotische content met deze BN'er",
+          "source": "TVgids.nl",
+          "url": "https://www.tvgids.nl/nieuws/reality/b-and-b-vol-liefde-deelnemer-nancy-maakte-erotische-content-met-deze-bner",
+          "publishedDate": "Fri, 18 Dec 2026 09:25:00 GMT",
+          "description": "Leonie ter Braak heeft de deelnemers van de nieuwe lichting B&amp;B vol liefde amper voorgesteld, of het eerste relletje is alweer een feit. B&amp;B-houder Nancy uit Portugal blijkt niet alleen ontbijtjes te ..."
+        },
+        {
+          "title": "Plottwist in B&amp;B Vol Liefde: d&#233;ze B&amp;B-eigenaar zoekt de liefde samen met haar ex",
+          "source": "Girlscene on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/other/plottwist-in-b-b-vol-liefde-d%C3%A9ze-b-b-eigenaar-zoekt-de-liefde-samen-met-haar-ex/ar-AA2jRwi6",
+          "publishedDate": "Fri, 18 Dec 2026 02:51:56 GMT",
+          "description": "Een ranch in Zuid-Frankrijk, paarden in de wei en een B&amp;B-eigenaar die klaar is voor de liefde. Tot zover niks nieuws. Maar dan komt de twist: haar ex woont &#243;&#243;k op de ranch, en hij zoekt eveneens een ..."
+        },
+        {
+          "title": "Grote schrik om Walter 2.0 in B&amp;B Vol Liefde",
+          "source": "LoveReality",
+          "url": "https://lovereality.nl/grote-schrik-om-walter-2-0-in-bb-vol-liefde/",
+          "publishedDate": "Fri, 18 Dec 2026 01:11:00 GMT",
+          "description": "De paradijsvogels voor deze zomer zijn voorgesteld in de aftrap van B&amp;B Vol Liefde. Niet iedereen zal uiteindelijk in het programma komen, dat hangt onder meer af van de aanmeldingen die gaan volgen."
+        },
+        {
+          "title": "Primeur in B&amp;B vol liefde: polyamoureuze Luna en Ayra zoeken man, vrouw of stel: 'Zoveel liefde te geven'",
+          "source": "TVgids.nl",
+          "url": "https://www.tvgids.nl/nieuws/reality/primeur-in-b-and-b-vol-liefde-poly-amoureuze-luna-en-ayra-zoeken-man-vrouw-of-stel-zoveel-liefde-te-geven",
+          "publishedDate": "Thu, 17 Dec 2026 05:14:00 GMT",
+          "description": "De winter moet nog beginnen, maar de makers van B&amp;B vol liefde zijn nu al bezig met de volgende zomereditie van het liefdesprogramma. In B&amp;B vol liefde: de aftrap stelt een nieuwe lichting B&amp;B-houders ..."
+        },
+        {
+          "title": "Nieuw seizoen Winter Vol Liefde: deze hete blondine gaat het ijs laten smelten",
+          "source": "Mannenzaken",
+          "url": "https://mannenzaken.nl/nieuws/nieuw-seizoen-winter-vol-liefde-deze-hete-blondine-gaat-het-ijs-laten-smelten",
+          "publishedDate": "Wed, 16 Dec 2026 10:00:00 GMT",
+          "description": "Liefhebbers van Winter Vol Liefde kunnen eindelijk weer beginnen met aftellen. RTL heeft de eerste beelden van het nieuwe seizoen vrijgegeven en die beloven behoorlijk wat vermakelijke televisie op te ..."
+        },
+        {
+          "title": "Zie de mens, loof de liefde",
+          "source": "De Groene Amsterdammer",
+          "url": "https://www.groene.nl/artikel/zie-de-mens-loof-de-liefde",
+          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "description": "Bij veelvuldig bekroond kunstenaar Steve McQueen zit de aandacht voor menselijkheid en engagement zo ingebakken dat hij het er niet eens over wil hebben. ‘Zoals iedereen in staat is om lief te hebben, ..."
         }
       ]
     }
