@@ -1,244 +1,403 @@
 {
-  "fetchedAt": "2026-12-24T04:28:07.728Z",
+  "fetchedAt": "2026-12-24T11:49:54.911Z",
   "trends": [
     {
-      "keyword": "pakketbezorger mehmet 57",
-      "trafficLabel": "50K+",
+      "keyword": "intersolve",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "Bedrijven en musea coulant na hack Intersolve: verlopen kaarten blijven geldig",
+          "source": "RTL Nieuws (NL) on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/bedrijven-en-musea-coulant-na-hack-intersolve-verlopen-kaarten-blijven-geldig/ar-AA2kdsBL",
+          "publishedDate": "Wed, 23 Dec 2026 07:32:58 GMT",
+          "description": "Musea zijn coulant bij het controleren van mogelijk verlopen museumjaarkaarten na de hack bij dienstverlener Intersolve. Ook bedrijven zoals Bol en HEMA doen water bij de wijn: de geldigheid van cadea ..."
+        },
+        {
+          "title": "Veel cadeaukaarten blijven langer geldig na hack bij Intersolve",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/economie/6420807/veel-cadeaukaarten-blijven-langer-geldig-na-hack-bij-intersolve.html",
+          "publishedDate": "Wed, 23 Dec 2026 06:09:00 GMT",
+          "description": "Cadeaukaarten van onder meer bol, Albert Heijn en HEMA blijven langer geldig vanwege de aanhoudende storing bij betalingsverwerker Intersolve. Omdat de bonnen dit jaar waarschijnlijk niet meer in te w ..."
+        },
+        {
+          "title": "Minima en winkeliers balen van storing cadeaukaarten: 'Wacht met smart op oplossing'",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2645020-minima-en-winkeliers-balen-van-storing-cadeaukaarten-wacht-met-smart-op-oplossing",
+          "publishedDate": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "description": "Gisteren maakte het bedrijf achter de cadeaukaarten, Intersolve, bekend dat de cadeaukaarten waarschijnlijk pas na de jaarwisseling weer bruikbaar zijn."
+        },
+        {
+          "title": "Hack bij Intersolve nog onopgelost: hoe staat het ervoor in cadeaukaartenland? ‘Mensen met een saunabon kunnen wel wat langer wachten’",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/binnenland/hack-bij-intersolve-nog-onopgelost-hoe-staat-het-ervoor-in-cadeaukaartenland-mensen-met-een-saunabon-kunnen-wel-wat-langer-wachten~bf8ef50f0/",
+          "publishedDate": "Mon, 21 Dec 2026 10:57:00 GMT",
+          "description": "Het blijft in ieder geval tot het nieuwe jaar niet mogelijk om cadeaubonnen in te wisselen. Dat heeft de bijna drie weken geleden gehackte transactieverwerker Intersolve maandag bekendgemaakt. Hoe rea ..."
+        },
+        {
+          "title": "Intersolve-cadeaukaarten pas in 2027 weer in te wisselen",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/21/intersolve-cadeaukaarten-pas-in-2027-weer-in-te-wisselen-a4944311",
+          "publishedDate": "Mon, 21 Dec 2026 07:35:00 GMT",
+          "description": "De cadeaubonnen van onder meer HEMA, bol en de VVV-cadeaukaart zullen „hoogstwaarschijnlijk pas na de jaarwisseling” weer in te wisselen zijn. Dat meldt Intersolve, het bedrijf dat de transacties met ..."
+        },
+        {
+          "title": "Intersolve na hack: cadeaukaarten waarschijnlijk pas na jaarwisseling weer bruikbaar",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2644895-intersolve-na-hack-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar",
+          "publishedDate": "Mon, 21 Dec 2026 05:16:00 GMT",
+          "description": "Jaarlijks verwerkt Intersolve 3,3 miljard euro aan transacties. Die bestaan uit kaarten die worden verkocht, gekocht of ingewisseld als betaalmiddel. Sinds 2 december is dat door de hack niet mogelijk ..."
+        },
+        {
+          "title": "Waarom duurt het herstel van de systemen van cadeaukaartenbedrijf Intersolve zo lang?",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/18/waarom-duurt-het-herstel-van-de-systemen-van-cadeaukaartenbedrijf-intersolve-zo-lang-a4944043",
+          "publishedDate": "Fri, 18 Dec 2026 09:00:00 GMT",
+          "description": "Cyberaanval: Al ruim twee weken lang kunnen talloze cadeaukaarten niet ingewisseld of aangeschaft worden. Dienstverlener Intersolve, naar eigen zeggen goed voor 80 procent van de cadeaukaarttransactie ..."
+        },
+        {
+          "title": "Gratis cadeaubon na hack bij Intersolve? Trap niet in deze nepmails",
+          "source": "actueel365.nl",
+          "url": "https://actueel365.nl/oplichters-nieuwe-cadeaukaart-hack-intersolve",
+          "publishedDate": "Thu, 24 Dec 2026 01:13:00 GMT",
+          "description": "Oplichters spelen in op de aanhoudende problemen met cadeaukaarten na de hack bij Intersolve. In valse e-mails beloven ze gedupeerden een nieuwe ..."
+        },
+        {
+          "title": "Pas op: oplichters spelen in op cadeaukaartenhack met valse belofte",
+          "source": "Metro",
+          "url": "https://www.metronieuws.nl/lifestyle/tech/2026/12/oplichters-cadeaukaartenhack-valse-belofte/",
+          "publishedDate": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "description": "Begin december werd Intersolve gehackt. Het bedrijf regelt de verkoop en verwerking van cadeaukaarten voor onder meer bol, HEMA en Albert Heijn. Door de hack kun je de getroffen cadeaukaarten ..."
+        },
+        {
+          "title": "Criminelen misbruiken cadeaukaartenhack door phishingmails te sturen",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/advies-en-tips/waarschuwen/artikelen/intersolve-phishing-hack-valse-cadeaukaarten",
+          "publishedDate": "Wed, 23 Dec 2026 12:29:00 GMT",
+          "description": "Criminelen misbruiken de hack bij Intersolve door klanten valse mails over vervangende cadeaukaarten te sturen. Via phishing proberen ze gegevens te stelen."
+        }
+      ]
+    },
+    {
+      "keyword": "politie",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "Woningen bezocht en auto’s gecontroleerd in Drenthe bij actie tegen illegaal vuurwerk",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/24/woningen-bezocht-en-autos-gecontroleerd-in-drenthe-bij-actie-tegen-illegaal-vuurwerk.html",
+          "publishedDate": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "description": "Op woensdag 23 december heeft de politie Drenthe op meerdere plekken controles uitgevoerd, gericht op de handhaving van het vuurwerkverbod. Er zijn meerdere woningen bezocht, in zes woningen lag illeg ..."
+        },
+        {
+          "title": "Politie houdt integrale verkeerscontrole in grensgebied: focus op illegaal vuurwerk",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/23/08-politie-houdt-integrale-verkeerscontrole-in-grensgebied-focus-op-illegaal-vuurwerk.html",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "De politie heeft samen met verschillende ketenpartners een integrale verkeerscontrole gehouden in het grensgebied tussen Breda en Tilburg. Tijdens de controle werd onder meer gelet op de invoer, het b ..."
+        },
+        {
+          "title": "Twee aanhoudingen na vondst onderdelen voor de productie van synthetische drugs",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/23/04-beppie-nooijstraat-haarlem.html",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "Naar aanleiding van een meld misdaad anoniem melding zijn we naar de Beppie Nooijstraat in Haarlem gegaan. Daar hebben we onderdelen aangetroffen voor het produceren van synthetische drugs. De twee ve ..."
+        },
+        {
+          "title": "Melden helpt: ruim 60 kilo vuurwerk aangetroffen bij doorzoekingen in Breda",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/23/08-melden-helpt-ruim-60-kilo-vuurwerk-aangetroffen-bij-doorzoekingen-in-breda.html",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "Een anonieme tip leidde maandag 21 december tot het aantreffen van 60 kilo vuurwerk in een woning in Breda. Het gaat voornamelijk zwaar illegaal vuurwerk."
+        },
+        {
+          "title": "Zes mannen aangehouden voor betrokkenheid bij drugshandel",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/23/11-zes-mannen-aangehouden-voor-betrokkenheid-bij-drugshandel.html",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "Driebergen - Op 22 december heeft de Eenheid Landelijke Opsporing en Interventies zes mannen aangehouden die ervan verdacht worden betrokken te zijn bij de invoer van drugs. Ook zijn er op acht locati ..."
+        },
+        {
+          "title": "Getuigen gezocht van twee explosies Vechtstraat",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/23/05-getuigen-gezocht-van-twee-explosies-vechtstraat.html",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "In korte tijd is het twee keer raak bij hetzelfde adres: een heftige explosie. De recherche is op zoek naar getuigen die iets kunnen vertellen over de explosies op 21 en in de nacht van 22 op 23 decem ..."
+        },
+        {
+          "title": "Tweede verdachte aangehouden explosies Lukas Schoonderbeekstraat",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/22/06-tweede-verdachte-aangehouden-explosies-lukas-schoonderbeekstraat.html",
+          "publishedDate": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "description": "Op maandag 21 december heeft de politie een tweede verdachte aangehouden op verdenking van betrokkenheid bij de explosies aan de Lukas Schoonderbeekstraat in Hillegom. Het gaat om een 17-jarige jongen ..."
+        },
+        {
+          "title": "131 kilo verboden zwaar vuurwerk aangetroffen in woning en schuur",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/22/131-kilo-verboden-zwaar-vuurwerk-aangetroffen-in-woning-en-schuur.html",
+          "publishedDate": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "description": "Dinsdagochtend is er 131 kilo aan zwaar vuurwerk aangetroffen aan de Eendrachtstraat in Zwartebroek. Er is &#233;&#233;n persoon aangehouden. Meer aanhoudingen worden niet uitgesloten."
+        },
+        {
+          "title": "Verdachte aangehouden voor neerschieten man in woning",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/22/05-verdachte-aangehouden-voor-neerschieten-man-in-woning.html",
+          "publishedDate": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "description": "De recherche heeft een 25-jarige Amsterdammer aangehouden op verdenking van het neerschieten van een 56-jarige stadgenoot. Het schietincident vond in de eerste uren van 16 december plaats in een wonin ..."
+        },
+        {
+          "title": "20-jarige Amsterdammer aangehouden voor schot op stadsbus Slotermeerlaan",
+          "source": "politie.nl",
+          "url": "https://www.politie.nl/nieuws/2026/december/22/20-jarige-amsterdammer-aangehouden-voor-schot-op-stadsbus-slotermeerlaan.html",
+          "publishedDate": "Sun, 20 Dec 2026 16:00:00 GMT",
+          "description": "De politie heeft een 20-jarige man uit Amsterdam aangehouden op verdenking van betrokkenheid bij het schietincident aan de Slotermeerlaan op dinsdagavond 10 november 2026. Daarbij werd een rijdende st ..."
+        }
+      ]
+    },
+    {
+      "keyword": "het parool",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Recensie: Emily in Paris is klaar, en dat is maar goed ook – het was wel echt op",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/kunst-media/recensie-emily-in-paris-is-klaar-en-dat-is-maar-goed-ook-het-was-wel-echt-op~b3c28685/",
+          "publishedDate": "Thu, 24 Dec 2026 01:00:00 GMT",
+          "description": "Het laatste seizoen van Emily in Paris is er weer een van extreme luxe, grote keuzes en uitbundige fashion. Maar het is ook maar goed dat het klaar is, want de ongeloofwaardige plotwendingen worden ou ..."
+        },
+        {
+          "title": "Amsterdammers aangehouden voor plofkraken in Duitsland: in &#233;&#233;n geval was heel pand niet te redden",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/amsterdam/amsterdammers-aangehouden-voor-plofkraken-in-duitsland-in-een-geval-was-heel-pand-niet-te-redden~b85645aef/",
+          "publishedDate": "Thu, 24 Dec 2026 00:59:00 GMT",
+          "description": "De politie heeft de laatste weken meerdere Amsterdammers aangehouden die plofkraken in Duitsland zouden hebben gepleegd. Een van hen wordt verdacht van betrokkenheid bij zeker vier pinautomaataanslage ..."
+        },
+        {
+          "title": "Het is bijna onmogelijk om Joris’ Kerstboom zonder tranen tot je te nemen",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/han-lips/het-is-bijna-onmogelijk-om-joris-kerstboom-zonder-tranen-tot-je-te-nemen~b124145d/",
+          "publishedDate": "Wed, 23 Dec 2026 23:25:00 GMT",
+          "description": "In de rubriek Han Lips schrijven verschillende redacteuren van Het Parool elke dag over wat hun opvalt op tv. Vandaag: Joris’ Kerstboom."
+        },
+        {
+          "title": "Nu hij zijn straf heeft uitgezeten, wil Thijs R&#246;mer (48) terugkeren als acteur: ‘Ik heb er vrede mee dat dit voor altijd genoemd zal worden, maar ik hoop dat er een nieuw ...",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/amsterdam/nu-hij-zijn-straf-heeft-uitgezeten-wil-thijs-romer-48-terugkeren-als-acteur-ik-heb-er-vrede-mee-dat-dit-voor-altijd-genoemd-zal-worden-maar-ik-hoop-dat-er-een-nieuw-hoofdstuk-volgt~bf9b702d/",
+          "publishedDate": "Wed, 23 Dec 2026 23:00:00 GMT",
+          "description": "Acteur en scenarioschrijver Thijs R&#246;mer werd in 2023 veroordeeld voor online zedendelicten met drie minderjarige meisjes. Hij zat een maand in de gevangenis, betaalde 13.600 euro schadevergoeding en d ..."
+        },
+        {
+          "title": "Na haar laatste hap bij Blin Queen kan Mara Grimm geen boe of bah meer zeggen (8)",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/ps/na-haar-laatste-hap-bij-blin-queen-kan-mara-grimm-geen-boe-of-bah-meer-zeggen-8~b68d0517/",
+          "publishedDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+          "description": "Mara Grimm sluit het jaar feestelijk af bij Blin Queen, waar blini en ander Oost-Europees comfortfood worden geserveerd. Ze is vooral enthousiast over de boekweitpannekoeken, de zelfgemaakte gravlax e ..."
+        },
+        {
+          "title": "Pieter van Oord wil van Schiphol weer een kwaliteitsluchthaven maken: ‘We hadden een paar dingen beter kunnen aanpakken’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/amsterdam/pieter-van-oord-wil-van-schiphol-weer-een-kwaliteitsluchthaven-maken-we-hadden-een-paar-dingen-beter-kunnen-aanpakken~b8aca240/",
+          "publishedDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+          "description": "Pieter van Oord gaat zijn derde jaar in als topman van Schiphol, het jaar waarin het allemaal moet gebeuren. ‘Kaartenhuis Schiphol’ gaat fors op de schop, maar moet tegelijkertijd voldoen aan nieuwe, ..."
+        },
+        {
+          "title": "Maartje (39) en haar vriend betaalden drie jaar dubbele woonlasten: ‘We dachten dat we voor eeuwig zouden blijven huren’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/amsterdam/maartje-39-en-haar-vriend-betaalden-drie-jaar-dubbele-woonlasten-we-dachten-dat-we-voor-eeuwig-zouden-blijven-huren~b83cd919/",
+          "publishedDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+          "description": "Begin 2022 schreven Maartje Hermans (39) en haar vriend zich in voor een nieuwbouwproject bij station Sloterdijk, waar ze bijna drie jaar later pas in konden. ‘We hadden weinig te besteden, maar wiste ..."
+        },
+        {
+          "title": "Sinds ik geen vlees meer eet, beland ik regelmatig in gesprekken waar ik geen zin in heb",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/columns-opinie/sinds-ik-geen-vlees-meer-eet-beland-ik-regelmatig-in-gesprekken-waar-ik-geen-zin-in-heb~b18d5509/",
+          "publishedDate": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "description": "Met die pragmatische aanpak is niet iedereen het eens. Zo haalde NRC -columniste Carolina Trujillo uit naar Bregman. Wie beweert te geven om het lot van dieren wordt veganist, vindt zij. Iedereen die ..."
+        },
+        {
+          "title": "Hoe er na 73 jaar een verbod op het Floravuur kwam: ‘Geen bomen, dan bommen’",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/video/hoe-er-na-73-jaar-een-verbod-op-het-floravuur-kwam-geen-bomen-dan-bommen~bd87b258/",
+          "publishedDate": "Wed, 23 Dec 2026 14:18:00 GMT",
+          "description": "Het Floravuur was een bekende oudejaarstraditie in Amsterdam-Noord, tot burgemeester Femke Halsema het vorig jaar verbood. Uit 2100 vrijgegeven documenten blijkt dat Halsema in maart 2025 de voorkeur ..."
+        },
+        {
+          "title": "Minderjarige jongen op straat beroofd in Amsterdam-Zuid, verdachte opgepakt",
+          "source": "Het Parool",
+          "url": "https://www.parool.nl/amsterdam/minderjarige-jongen-op-straat-beroofd-in-amsterdam-zuid-verdachte-opgepakt~bf36a684/",
+          "publishedDate": "Wed, 23 Dec 2026 14:06:00 GMT",
+          "description": "Een minderjarige jongen is woensdagavond beroofd terwijl hij over straat liep in Amsterdam-Zuid. De politie laat weten dat er &#233;&#233;n verdachte is aangehouden, maar dat er nog wordt gezocht naar een tweed ..."
+        }
+      ]
+    },
+    {
+      "keyword": "tooske ragas",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Op SBS6 produceert John de Mol zijn eigen Truman Show",
+          "source": "NRC",
+          "url": "https://www.nrc.nl/nieuws/2026/12/22/op-sbs6-produceert-john-de-mol-zijn-eigen-truman-show-a4944427",
+          "publishedDate": "Tue, 22 Dec 2026 03:55:00 GMT",
+          "description": "Tv-recensie: Een winterse maandagavond op SBS6: hoogoplopende disputen bij Shownieuws en interventies van bovenaf in Het waren 2 fantastische dagen."
+        },
+        {
+          "title": "Tooske Ragas heeft nog geen plannen na Shownieuws-vertrek",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/achterklap/6420429/tooske-ragas-heeft-nog-geen-plannen-na-shownieuws-vertrek.html",
+          "publishedDate": "Sat, 19 Dec 2026 03:39:00 GMT",
+          "description": "Tooske Ragas weet nog niet wat ze in het nieuwe jaar gaat doen nu ze haar baan als presentatrice van Shownieuws heeft opgezegd. Ze gaat eerst genieten van haar vrije avonden, schrijft ze zaterdag in h ..."
+        },
+        {
+          "title": "Na Patty Brard verlaat ook Tooske Ragas Shownieuws vanwege nieuwe koers",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/media/6419995/na-patty-brard-verlaat-ook-tooske-ragas-shownieuws-vanwege-nieuwe-koers.html",
+          "publishedDate": "Tue, 15 Dec 2026 12:54:00 GMT",
+          "description": "Tooske Ragas vertrekt bij het SBS6-programma Shownieuws. De 52-jarige presentatrice wil &quot;niet langer meevaren&quot; op de nieuwe koers van het programma."
+        },
+        {
+          "title": "Tooske Ragas niet eerlijk over vertrek Shownieuws? ‘Inruilen voor jonger gezicht’",
+          "source": "Ditjes en Datjes",
+          "url": "https://www.ditjesendatjes.nl/tooske-ragas-niet-eerlijk-over-vertrek-shownieuws-inruilen-voor-jonger-gezicht",
+          "publishedDate": "Thu, 24 Dec 2026 02:17:00 GMT",
+          "description": "Tooske Ragas maakte vorige week bekend na zes jaar te stoppen bij Shownieuws, omdat ze zich niet langer kon vinden."
+        },
+        {
+          "title": "Tooske Ragas loog over Shownieuws-exit: ‘Ze vonden haar te oud’",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/12/tooske-ragas-loog-over-shownieuws-exit-ze-vonden-haar-te-oud/",
+          "publishedDate": "Wed, 23 Dec 2026 23:30:00 GMT",
+          "description": "Tooske Ragas kreeg lof voor haar principi&#235;le besluit om op te stappen bij Shownieuws, maar heeft ze Nederland wel het hele verhaal verteld? Haar oud-collega Ronald Molendijk onthult nu de ietwat pijnl ..."
+        },
+        {
+          "title": "3x de best gelezen columns van Tooske Ragas: ‘Ik heb hartstochtelijk met een andere man gezoend’",
+          "source": "LINDA.nl",
+          "url": "https://www.linda.nl/columns/tooske-ragas/best-gelezen-andere-man-gezoend~6384f44",
+          "publishedDate": "Tue, 22 Dec 2026 23:30:00 GMT",
+          "description": "Dit zijn 3x de beste gelezen columns van Tooske Ragas uit 2026: 'Ik heb hartstochtelijk met een andere man gezoend en dat ging me verrassend makkelijk af.' ..."
+        },
+        {
+          "title": "Tooske Ragas heeft nog geen plannen na vertrek bij Shownieuws: ‘Heb mijn hart gevolgd’",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/show/tooske-ragas-heeft-nog-geen-plannen-na-vertrek-bij-shownieuws-heb-mijn-hart-gevolgd~adf2bbc31/",
+          "publishedDate": "Sat, 19 Dec 2026 04:34:00 GMT",
+          "description": "Tooske Ragas weet nog niet wat ze in het nieuwe jaar gaat doen nu ze haar &lt;a href=&quot;https://www.ad.nl/show/na-patty-brard-vertrekt-ook-tooske-ragas-bij-shownieuws-vanwege-nieuwe-koers-programma~a21b05c ..."
+        },
+        {
+          "title": "Moeder schaamt zich dood voor Tooske Ragas",
+          "source": "Ditjes en Datjes",
+          "url": "https://www.ditjesendatjes.nl/moeder-schaamt-zich-dood-voor-tooske-ragas",
+          "publishedDate": "Wed, 16 Dec 2026 04:29:00 GMT",
+          "description": "Tooske Ragas hoeft van haar moeder geen complimenten te verwachten. In een hilarisch filmpje op Instagram is te horen, ..."
+        },
+        {
+          "title": "Tooske Ragas weg bij Shownieuws: heeft het met Yvonne te maken?",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/12/tooske-ragas-weg-bij-shownieuws-heeft-het-met-yvonne-te-maken/",
+          "publishedDate": "Tue, 15 Dec 2026 23:30:00 GMT",
+          "description": "Tooske Ragas stapt na zes jaar op bij Shownieuws, omdat ze zich niet langer kan vinden in de toon van het programma. Op sociale media valt in dat verband opvallend vaak de naam van Yvonne Coldeweijer."
+        },
+        {
+          "title": "Tooske Ragas verlaat Shownieuws vanwege nieuwe koers programma",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/tooske-ragas-verlaat-shownieuws-vanwege-nieuwe-koers-programma",
+          "publishedDate": "Tue, 15 Dec 2026 12:45:00 GMT",
+          "description": "Tooske Ragas neemt na zes jaar afscheid van Shownieuws. Waarom wil ze niet mee in de nieuwe koers van het SBS6-programma? Lees haar reactie."
+        }
+      ]
+    },
+    {
+      "keyword": "pakketbezorger mehmet",
+      "trafficLabel": "10K+",
       "articles": [
         {
           "title": "Pakketbezorger Mehmet (57) stopt bij 1200 adressen een briefje in de bus: ‘Ik schaam mij, maar ik kan niet anders’",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/binnenland/pakketbezorger-mehmet-57-stopt-bij-1200-adressen-een-briefje-in-de-bus-ik-schaam-mij-maar-ik-kan-niet-anders~ae57aa09/",
-          "publishedDate": "Tue, 22 Dec 2026 23:42:00 GMT",
-          "description": "Reageer mee onder dit artikel! Waar je reactie aan moet voldoen, lees je hier in onze huisregels. Daar zie je ook wat je moet doen om een account aan te maken. Omdat redacteuren de reacties beoordelen ..."
-        }
-      ]
-    },
-    {
-      "keyword": "calvé calve pindakaas",
-      "trafficLabel": "50K+",
-      "articles": [
-        {
-          "title": "Calv&#233; waarschuwt voor pindakaas wegens ‘afwijkende smaak’, dringend advies om potten weg te gooien",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/buitenland/calve-waarschuwt-voor-pindakaas-wegens-afwijkende-smaak-dringend-advies-om-potten-weg-te-gooien~a7b6ae57/",
-          "publishedDate": "Wed, 23 Dec 2026 04:03:00 GMT",
-          "description": "Fabrikant Calv&#233; waarschuwt voor potten pindakaas met stukjes pinda, van 650 gram. In het boterhambeleg is een afwijking in smaak en textuur vastgesteld. Het is daarom niet geschikt voor consumptie, al ..."
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/nieuws/pakketbezorger-mehmet-57-stopt-bij-1200-adressen-een-briefje-in-de-bus-ik-schaam-mij-maar-ik-kan-niet-anders~ae57aa09/",
+          "publishedDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "description": "Post- en pakketbezorger Mehmet &#214;zer deed een opmerkelijke oudejaarswens bij zijn adresjes in Buren door de bus &#169; Rapha&#235;l Drent Post- en pakketbezorger Mehmet &#214;zer deed een opm ..."
         },
         {
-          "title": "Veiligheidswaarschuwing: Calv&#233; roept pindakaas terug",
-          "source": "Nationale Zorggids",
-          "url": "https://www.nationalezorggids.nl/ziekenhuizen/veiligheidswaarschuwing-calve-roept-pindakaas-terug/",
-          "publishedDate": "Wed, 23 Dec 2026 05:15:00 GMT",
-          "description": "Unilever roept een partij Calv&#233;-pindakaas met stukjes pinda (pot van 650 gram) terug. De smaak en structuur wijken af, waardoor de pindakaas volgens de ..."
-        },
-        {
-          "title": "Calv&#233; roept pindakaas terug: controleer of jij deze pot in huis hebt",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/eten-en-drinken/algemeen/calv%C3%A9-roept-pindakaas-terug-controleer-of-jij-deze-pot-in-huis-hebt/ar-AA2kbLbb",
-          "publishedDate": "Wed, 23 Dec 2026 04:06:03 GMT",
-          "description": "Wie regelmatig een boterham met pindakaas eet, doet er goed aan om even in de keukenkast te kijken. Unilever haalt een ..."
-        },
-        {
-          "title": "Calv&#233; waarschuwt voor &#233;&#233;n partij pindakaas met stukjes pinda",
-          "source": "nunspeet.nieuws",
-          "url": "https://nunspeet.nieuws.nl/nieuws/terugroepactie-calve-pindakaas-nunspeet",
-          "publishedDate": "Wed, 23 Dec 2026 03:28:00 GMT",
-          "description": "Controleer in Nunspeet uw pot Calv&#233; pindakaas met stukjes pinda van 650 gram. Lees welke batch Unilever terugroept en hoe u het aankoopbedrag terugvraagt."
-        },
-        {
-          "title": "Waarschuwing voor specifieke partij Calv&#233;-pindakaas: controleer batchnummer",
-          "source": "amigoearuba.com",
-          "url": "https://amigoearuba.com/veiligheidswaarschuwing-calve-pindakaas-december-2026/",
-          "publishedDate": "Wed, 23 Dec 2026 03:27:00 GMT",
-          "description": "Unilever haalt een specifieke partij potten Calv&#233;-pindakaas met stukjes pinda uit de handel. De NVWA adviseert het product niet te eten."
-        },
-        {
-          "title": "Calv&#233; waarschuwt voor pindakaas met d&#233;ze houdbaarheidsdatum in terugroepactie",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/koken-eten/terugroepactie-pindakaas-calve-unilever-supermarkt~b602931a",
-          "publishedDate": "Wed, 23 Dec 2026 03:17:00 GMT",
-          "description": "Grote kans dat er ook bij jou een pot Calv&#233; pindakaas in de kast staat. Belangrijk is om daarvan de houdbaarheidsdatum te checken, in verband met een terugroepactie. De smaak en structuur van de ..."
-        },
-        {
-          "title": "Waarschuwing voor Calv&#233; pindakaas: eet deze niet",
-          "source": "RTV Focus Zwolle",
-          "url": "https://www.rtvfocuszwolle.nl/calve-pindakaas-terugroepactie-december-2026/",
-          "publishedDate": "Wed, 23 Dec 2026 02:34:00 GMT",
-          "description": "Unilever haalt potten Calv&#233; pindakaas met stukjes pinda terug. Controleer het batchnummer en de houdbaarheidsdatum. Zo krijg je je geld terug."
-        },
-        {
-          "title": "Calv&#233; haalt partij pindakaas uit de handel",
-          "source": "Waalwijk Nieuws",
-          "url": "https://waalwijk.nieuws.nl/productwaarschuwingen/calve-haalt-partij-pindakaas-uit-de-handel",
-          "publishedDate": "Wed, 23 Dec 2026 01:51:00 GMT",
-          "description": "Unilever roept een beperkt aantal potten Calv&#233; pindakaas met stukjes pinda terug. Bij de betreffende productiepartij is een afwijking in smaak en textuur vastgesteld, waardoor de pindakaas niet geschi ..."
-        },
-        {
-          "title": "Kwaliteitsafwijking bij specifieke productiepartij Calv&#233; pindakaas",
-          "source": "Veldhoven Nieuws",
-          "url": "https://veldhoven.nieuws.nl/nieuws/kwaliteitsafwijking-bij-specifieke-productiepartij-calve-pindakaas",
-          "publishedDate": "Wed, 23 Dec 2026 01:18:00 GMT",
-          "description": "Unilever haalt een beperkt aantal potten Calv&#233; pindakaas 650gr met stukjes pinda terug. Bij de betreffende potten pindakaas is een smaak- en textuur afwijking vastgesteld ..."
-        },
-        {
-          "title": "Calv&#233; waarschuwt voor pindakaas om ‘afwijkende smaak’",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/artikel/calve-waarschuwt-voor-pindakaas-om-afwijkende-smaak",
-          "publishedDate": "Wed, 23 Dec 2026 01:07:00 GMT",
-          "description": "Fabrikant Calv&#233; waarschuwt voor potten pindakaas met stukjes pinda, van 650 gram. In het boterhambeleg is een afwijking in smaak en textuur vastgesteld. Het is daarom niet geschikt voor consumptie, al ..."
-        }
-      ]
-    },
-    {
-      "keyword": "michael van gerwen",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Van Gerwen overleeft test tegen Barry en staat in derde ronde op WK darts",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/darts/6420858/van-gerwen-overleeft-test-tegen-barry-en-staat-in-derde-ronde-op-wk-darts.html",
-          "publishedDate": "Wed, 23 Dec 2026 14:38:00 GMT",
-          "description": "Michael van Gerwen heeft woensdag de derde ronde van het WK darts bereikt. De drievoudig wereldkampioen had het niet gemakkelijk tegen de Ier Keane Barry, maar zegevierde wel: 3-1."
-        },
-        {
-          "title": "Van Gerwen na goede start door op WK darts, Nijman stelt opnieuw teleur",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2645172-van-gerwen-na-goede-start-door-op-wk-darts-nijman-stelt-opnieuw-teleur",
-          "publishedDate": "Wed, 23 Dec 2026 12:00:00 GMT",
-          "description": "Op voorhand was Nijman, de nummer 11 van de wereldranglijst, de favoriet tegen Hopp, die zijn tiende WK speelt. Toch liep het vanaf het begin verre van soepel bij Nijman: hij verloor de eerste set met ..."
-        },
-        {
-          "title": "Chisnall wint laatste partij voor kerst • Van Gerwen roept opmars Barry halt toe en wint",
-          "source": "NOS",
-          "url": "https://nos.nl/liveblog/2645120-chisnall-wint-laatste-partij-voor-kerst-van-gerwen-roept-opmars-barry-halt-toe-en-wint",
-          "publishedDate": "Wed, 23 Dec 2026 04:32:00 GMT",
-          "description": "In de laatste partij van de avond spelen Damon Heta en Dave Chisnall tegen elkaar. De winnaar van dit duel speelt tegen Max Hopp in de volgende ronde."
-        },
-        {
-          "title": "Michael van Gerwen nadert bij vlagen zijn topvorm en bereikt derde ronde WK, Wessel Nijman kansloos",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/darts/michael-van-gerwen-nadert-bij-vlagen-zijn-topvorm-en-bereikt-derde-ronde-wk-wessel-nijman-kansloos~a534e770a/",
-          "publishedDate": "Tue, 22 Dec 2026 16:48:00 GMT",
-          "description": "Geel en ontstoken oog of niet: Michael van Gerwen heeft zich geplaatst voor de derde ronde van het WK darts. De ijzersterk spelende Ierse nummer 54 van de wereld Keane Barry werd met 3-1 verslagen. Al ..."
-        },
-        {
-          "title": "Topdarter Michael van Gerwen neemt besluit over ontstoken oog na WK-zege: 'Dat ga ik niet doen'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/darts/nieuws/topdarter-michael-van-gerwen-neemt-besluit-over-ontstoken-oog-na-wk-zege-dat-ga-ik-niet-doen-2026122321480428309/",
-          "publishedDate": "Wed, 23 Dec 2026 15:08:00 GMT",
-          "description": "Michael van Gerwen is door naar de derde ronde op het WK darts. De 37-jarige rekende af met Keane Barry uit Ierland. Van Gerwen kampt sinds de start van het toernooi met oogproblemen. Na afloop van de ..."
-        },
-        {
-          "title": "Michael van Gerwen knokt zich (zelfs met oogontsteking) voorbij 2e horde en stopt rijtje exits van reekshoofden op WK darts",
-          "source": "sporza",
-          "url": "https://sporza.be/nl/2026/12/07/michael-van-gerwen-knokt-zich-zelfs-met-oogontsteking-voorbij-2e-horde-en-stopt-rijtje-exits-van-reekshoofden-op-wk-darts~1796639974972/",
-          "publishedDate": "Wed, 23 Dec 2026 14:42:00 GMT",
-          "description": "Met een oogontsteking en zonder grote constante wilde Michael van Gerwen de kerstbreak overleven op het WK darts. In zijn tweede ronde kreeg het 6e reekshoofd de nummer 54 Keane Barry voorgeschoteld."
-        },
-        {
-          "title": "Michael van Gerwen keert terug na kerst na overwinning op sterke Keane Barry",
-          "source": "dartsactueel",
-          "url": "https://www.dartsactueel.nl/michael-van-gerwen-keert-terug-na-kerst-na-overwinning-op-sterke-keane-barry/",
-          "publishedDate": "Wed, 23 Dec 2026 13:42:00 GMT",
-          "description": "Michael van Gerwen zet het aantal Nederlanders in ronde drie op het WK op zes: de darter uit Vlijmen is met 3-1 te sterk voor een sterk spelende Keane Barry."
-        },
-        {
-          "title": "Hoe laat speelt Michael van Gerwen tegen Keane Barry vandaag op het WK Darts 2027?",
-          "source": "Squawka",
-          "url": "https://www.squawka.com/nl/nieuws/darts/hoe-laat-speelt-michael-van-gerwen-tegen-keane-barry-vandaag-op-het-wk-darts-2027/",
-          "publishedDate": "Wed, 23 Dec 2026 06:10:00 GMT",
-          "description": "Michael van Gerwen speelt op 23 december rond 22.00 uur tegen Keane Barry. Schakel iets eerder in als je zeker niks wil missen."
-        },
-        {
-          "title": "Michael van Gerwen heeft er lang op moeten wachten en het glinstert meer dan zijn eigen hoofd",
-          "source": "Mannenzaken",
-          "url": "https://mannenzaken.nl/nieuws/michael-van-gerwen-heeft-er-lang-op-moeten-wachten-en-het-glinstert-meer-dan-zijn-eigen-hoofd",
-          "publishedDate": "Wed, 23 Dec 2026 03:30:00 GMT",
-          "description": "Michael van Gerwen heeft in zijn carri&#232;re bijna alles gewonnen wat er in de dartsport te winnen valt, maar op &#233;&#233;n klein glimmend aandenken moest hij opvallend lang wachten. Na zijn spectaculaire negen ..."
-        },
-        {
-          "title": "Probleem van Michael van Gerwen (37) op WK darts blijft voortduren: 'Het is niet prettig'",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/darts/nieuws/probleem-van-michael-van-gerwen-37-op-wk-darts-blijft-voortduren-het-is-niet-prettig-2026122305391267995/",
-          "publishedDate": "Tue, 22 Dec 2026 22:54:00 GMT",
-          "description": "Michael van Gerwen speelt woensdagavond in de tweede ronde van het WK darts tegen Keane Barry. De Nederlander kreeg vlak voor het toernooi helaas te maken met een vervelend medisch probleem. Dat is vo ..."
-        }
-      ]
-    },
-    {
-      "keyword": "ferri somogyi",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Ferri Somogyi moet na 25 jaar GTST verlaten: ‘Ben het niet eens met de beslissing’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/ferri-somogyi-moet-na-25-jaar-gtst-verlaten-ben-het-niet-eens-met-de-beslissing~a641d6f3/",
-          "publishedDate": "Wed, 23 Dec 2026 12:30:00 GMT",
-          "description": "Ferri Somogyi moet na 25 jaar vertrekken bij Goede tijden, slechte tijden. De acteur zag zijn aftocht niet aankomen. „Die boodschap kwam echt vanuit het niets”, vertelt de 53-jarige acteur aan De Tele ..."
-        },
-        {
-          "title": "Jasmine Sendar deed GTST met 'heel veel plezier'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/tv/spraakmakend/artikelen/jasmine-sendar-deed-gtst-met-heel-veel-plezier",
-          "publishedDate": "Wed, 23 Dec 2026 13:28:00 GMT",
-          "description": "Jasmine Sendar blikt terug op haar tijd bij GTST met veel plezier. Na drie jaar als Elisa Rosalia te spelen, deelt ze haar emoties in een ontroerende Instagram-video."
-        },
-        {
-          "title": "Ferri Somogyi ontslagen bij GTST",
-          "source": "showbizznetwork",
-          "url": "https://showbizznetwork.nl/artikel/78098/ferri-somogyi-ontslagen-bij-gtst",
-          "publishedDate": "Wed, 23 Dec 2026 09:44:00 GMT",
-          "description": "Acteur Ferri Somogyi is ontslagen bij Goede Tijden, Slechte Tijden. Dat vertelt hij in gesprek met De Telegraaf. Somogyi speelt in de RTL-soap al sinds de jaren ..."
-        },
-        {
-          "title": "Ferri Somogyi zag vertrek uit GTST niet aankomen",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/ferri-somogyi-zag-vertrek-uit-gtst-niet-aankomen",
-          "publishedDate": "Wed, 23 Dec 2026 06:24:00 GMT",
-          "description": "Ferri Somogyi heeft zijn vertrek uit de RTL 4-soapserie Goede Tijden, Slechte Tijden niet zien aankomen. &quot;Die boodschap kwam echt vanuit het niets&quot;, vertelt de 53-jarige acteur aan De Telegraaf. Somog ..."
-        },
-        {
-          "title": "Dit is waarom Ferri Somogyi na bijna dertig jaar stopt bij GTST",
-          "source": "Vriendin",
-          "url": "https://www.vriendin.nl/nieuwtjes/waarom-ferri-somogyi-stopt-bij-gtst/",
-          "publishedDate": "Wed, 23 Dec 2026 04:32:00 GMT",
-          "description": "Na jarenlang in de huid van Rik de Jong te zijn gekropen, moet Ferri Somogyi zijn vertrouwde plek in Goede Tijden, Slechte Tijden opgeven."
-        },
-        {
-          "title": "Ferri Somogyi ontslagen bij GTST: 'Het zal toch niet'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/tv/spraakmakend/artikelen/ferri-somogyi-ontslagen-gtst",
-          "publishedDate": "Wed, 23 Dec 2026 04:29:00 GMT",
-          "description": "Het doek valt na dertig jaar voor Ferri Somogyi in Goede Tijden, Slechte Tijden. Zijn personage Rik de Jong heeft Meerdijk op emotionele wijze verlaten. In april kreeg de acteur van de makers te horen ..."
-        },
-        {
-          "title": "Ontslag uit ‘Goede Tijden, Slechte Tijden’, viel Ferri Somogyi zwaar: ‘Dan is het ineens definitief’",
-          "source": "LINDA.nl",
-          "url": "https://www.linda.nl/entertainment/ontslag-gtst-valt-ferri-somogyi-zwaar~7090ae3",
-          "publishedDate": "Wed, 23 Dec 2026 04:13:00 GMT",
-          "description": "Hoewel hij zelf al twee keer eerder afscheid nam van de soap, viel het Ferri Somogyi zwaar dat hij nu zelf aan de kant werd gezet."
-        },
-        {
-          "title": "Ferri Somogyi moet na dertig jaar vertrekken uit GTST: 'Was niet mijn keuze'",
+          "title": "Tweede bejaarde verdachte opgepakt voor doodschieten 23-jarige pakketbezorger",
           "source": "NU",
-          "url": "https://www.nu.nl/film/6420783/ferri-somogyi-moet-na-dertig-jaar-vertrekken-uit-gtst-was-niet-mijn-keuze.html",
-          "publishedDate": "Wed, 23 Dec 2026 03:20:00 GMT",
-          "description": "Ferri Somogyi moet na bijna dertig jaar afscheid nemen van zijn Goede Tijden, Slechte Tijden-personage Rik de Jong. Zijn vertrek was niet zijn eigen keuze, vertelt hij aan RTL Boulevard. &quot;Een gesprek ..."
+          "url": "https://www.nu.nl/amsterdam/6209093/tweede-bejaarde-verdachte-opgepakt-voor-doodschieten-23-jarige-pakketbezorger.html",
+          "publishedDate": "Tue, 28 Jun 2022 08:34:00 GMT",
+          "description": "De politie heeft opnieuw iemand opgepakt vanwege de dood van een 23-jarige pakketbezorger. Het lichaam van het slachtoffer werd op 12 april gevonden 2021 gevonden in een bestelauto. De tweede ..."
+        }
+      ]
+    },
+    {
+      "keyword": "bruce willis",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Dochter Bruce Willis en Demi Moore kan voogdijstrijd met ex niet meer betalen",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/achterklap/6420687/dochter-bruce-willis-en-demi-moore-kan-voogdijstrijd-met-ex-niet-meer-betalen.html",
+          "publishedDate": "Tue, 22 Dec 2026 06:41:00 GMT",
+          "description": "Rumer Willis, de dochter van Hollywoodsterren Bruce Willis en Demi Moore, heeft in rechtbankdocumenten aangegeven dat de voogdijstrijd met haar ex-partner haar financieel uitput. Ze zegt de oplopende ..."
         },
         {
-          "title": "GROOT NIEUWS: D&#233;ze iconische GTST-ster verlaat na 30 jaar de serie: ‘Was niet mijn keuze’",
-          "source": "100%NL Magazine",
-          "url": "https://www.100pmagazine.nl/nieuws/groot-nieuws-deze-iconische-gtst-ster-verlaat-na-30-jaar-de-serie-was-niet-mijn-keuze/",
-          "publishedDate": "Wed, 23 Dec 2026 02:54:00 GMT",
-          "description": "Het einde van een tijdperk: na jarenlang trouwe dienst moeten GTST-kijkers afscheid nemen van een wel h&#233;&#233;l bekend gezicht."
+          "title": "Bruce Willis kan beroemde oneliner uit Die Hard niet meer zeggen: ‘Bijzonder pijnlijk’",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/show/bruce-willis-kan-beroemde-oneliner-uit-die-hard-niet-meer-zeggen-bijzonder-pijnlijk~afe4c7cf/",
+          "publishedDate": "Thu, 24 Dec 2026 02:59:00 GMT",
+          "description": "Bruce Willis is zo ziek dat hij inmiddels niet meer de beroemdste oneliner uit zijn carri&#232;re kan uitspreken. Dat schrijft zijn vrouw Emma in een ingezonden brief aan de Amerikaanse krant USA Today. He ..."
         },
         {
-          "title": "Het is officieel: Ferry Somogyi verlaat GTST",
-          "source": "TVgids.nl",
-          "url": "https://www.tvgids.nl/nieuws/serie/het-is-officieel-ferry-somogyi-verlaat-gtst",
-          "publishedDate": "Wed, 23 Dec 2026 02:33:00 GMT",
-          "description": "De geruchten gingen al rond, maar nu is het officieel: acteur Ferri Somogyi neemt afscheid van Goede Tijden, Slechte Tijden. Videoland-kijkers kunnen nu al zien hoe Rik de Jong vertrekt uit Meerdijk."
+          "title": "Vrouw Bruce Willis deelt verdrietige update: ‘De grappenmaker die iedereen kende, is verdwenen’",
+          "source": "LINDA.nl",
+          "url": "https://www.linda.nl/media/bekend/vrouw-bruce-willis-emma-verdrietige-update~de1007f",
+          "publishedDate": "Thu, 24 Dec 2026 02:53:00 GMT",
+          "description": "In een open brief in USA Today deelt Bruce Willis’ vrouw Emma hoe het nu met de voormalig acteur gaat. Ze schrijft dat Bruce bijna niet meer kan praten."
+        },
+        {
+          "title": "Bruce Willis kan beroemde oneliner uit Die Hard niet meer zeggen",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/bruce-willis-kan-beroemde-oneliner-uit-die-hard-niet-meer-zeggen",
+          "publishedDate": "Thu, 24 Dec 2026 02:49:00 GMT",
+          "description": "Bruce Willis is zo ziek dat hij inmiddels niet meer de beroemdste oneliner uit zijn carri&#232;re kan uitspreken. Dat schrijft zijn vrouw Emma in een ingezonden brief aan de Amerikaanse krant USA Today. He ..."
+        },
+        {
+          "title": "Vrouw van Bruce Willis (71) deelt pijnlijke update: “Hij kan de zin die hem beroemd maakte niet meer uitspreken”",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/celebrities/vrouw-van-bruce-willis-71-deelt-pijnlijke-update-hij-kan-de-zin-die-hem-beroemd-maakte-niet-meer-uitspreken~a9d95bd4/",
+          "publishedDate": "Wed, 23 Dec 2026 23:07:00 GMT",
+          "description": "Bruce Willis (71) verliest stilaan het vermogen om te praten. Dat schrijft zijn vrouw Emma (50) in een open brief in de Amerikaanse krant ‘USA Today’. De Hollywoodacteur, die aan frontotemporale demen ..."
+        },
+        {
+          "title": "Dit is de zin die Bruce Willis wereldberoemd maakte",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/video/productie/dit-is-de-zin-die-bruce-willis-wereldberoemd-maakte-15497037",
+          "publishedDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+          "description": "Bruce Willis (71) verliest stilaan het vermogen om te praten. Dat schrijft zijn vrouw Emma (50) in een open brief in de Amerikaanse krant ‘USA Today’. De Hollywoodacteur, die aan frontotemporale demen ..."
+        },
+        {
+          "title": "Bruce Willis aanwezig bij bruiloft van dochter Tallulah, Vogue deelt foto’s: ‘Teder moment’",
+          "source": "AD",
+          "url": "https://www.ad.nl/show/bruce-willis-aanwezig-bij-bruiloft-van-dochter-tallulah-vogue-deelt-fotos-teder-moment~a4231d3f/",
+          "publishedDate": "Sat, 15 Aug 2026 09:19:00 GMT",
+          "description": "Bruce Willis, die aan dementie lijdt, was aanwezig bij de festiviteiten rond de bruiloft van zijn dochter Tallulah. Op nieuwe foto’s die Vogue vrijdag publiceerde, is de 71-jarige acteur samen met ..."
+        },
+        {
+          "title": "Unieke nieuwe beelden van Bruce Willis vrijgegeven",
+          "source": "shownieuws",
+          "url": "https://www.shownieuws.nl/algemeen/buitenland/artikelen/unieke-nieuwe-beelden-van-bruce-willis-vrijgegeven",
+          "publishedDate": "Sat, 15 Aug 2026 07:12:00 GMT",
+          "description": "Bruce Willis is na lange tijd weer op nieuwe foto’s te zien. De acteur was aanwezig bij de bruiloft van zijn dochter Tallulah Willis en muzikant Justin Acee. Vogue publiceerde vrijdag meerdere beelden ..."
+        },
+        {
+          "title": "Bruce Willis beseft niet dat hij dementie heeft, zegt zijn echtgenote: &quot;Zowel een vloek als een zegen&quot;",
+          "source": "vrt",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/01/28/bruce-willis-weet-niet-dat-hij-aan-dementie-lijdt/",
+          "publishedDate": "Wed, 28 Jan 2026 11:31:00 GMT",
+          "description": "&quot;Hij heeft nooit de link gelegd dat hij deze ziekte heeft&quot;, zei Emma Heming Willis in de Amerikaanse podcast 'Conversations with Cam'. &quot;Dat is zowel een vloek als een zegen, maar ik ben vooral erg ..."
+        },
+        {
+          "title": "Zo gaat het nu met Bruce Willis: ‘Hij wordt in de steek gelaten door zijn brein’",
+          "source": "weekend-online",
+          "url": "https://www.weekend-online.nl/wereldsterren/zo-gaat-het-nu-met-bruce-willis-hij-wordt-in-de-steek-gelaten-door-zijn-brein/",
+          "publishedDate": "Tue, 26 Aug 2025 08:09:00 GMT",
+          "description": "Emma Willis vertelt in een openhartig gesprek met journalist Diane Sawyer hoe het nu gaat met haar man Bruce, die lijdt aan frontotemporale dementie en afasie. Soms vangt ze nog een glimp op van wie ..."
         }
       ]
     },
@@ -280,421 +439,234 @@
           "url": "https://www.hbvl.be/buitenland/kandidaat-voor-directeur-amerikaanse-inlichtingendiensten-weigert-edward-snowden-als-verrader-te-bestempelen/36762831.html",
           "publishedDate": "Tue, 03 Jun 2025 17:00:00 GMT",
           "description": "Tulsi Gabbard, die door Amerikaans president Donald Trump naar voren wordt geschoven als directeur van de Amerikaanse nationale inlichtingendiensten, heeft donderdag in een hoorzitting in de ..."
-        },
-        {
-          "title": "Klokkenluider Edward Snowden krijgt Russisch staatsburgerschap van president Poetin",
-          "source": "vrt",
-          "url": "https://www.vrt.be/vrtnws/nl/2022/09/26/poetin-geeft-snowden-het-russische-staatsburgerschap/",
-          "publishedDate": "Mon, 26 Sep 2022 10:30:00 GMT",
-          "description": "De voormalige Amerikaanse CIA-medewerker en klokkenluider Edward Snowden krijgt het Russische staatsburgerschap na een nieuw decreet van de Russische president Vladimir Poetin. Hij ontvluchtte de ..."
-        },
-        {
-          "title": "Edward Snowden videogast bij TU/e",
-          "source": "ED",
-          "url": "https://www.ed.nl/eindhoven/edward-snowden-videogast-bij-tu-e~a0f7009a/",
-          "publishedDate": "Fri, 07 Jun 2019 04:36:00 GMT",
-          "description": "Het symposium op de TU/e staat in het teken van technische, juridische en politieke aspecten van beveiliging en bewaking. Snowden is een voormalig CIA-medewerker en systeembeheerder voor de NSA, een ..."
-        },
-        {
-          "title": "Venezuela biedt Snowden asiel aan",
-          "source": "ED",
-          "url": "https://www.ed.nl/buitenland/venezuela-biedt-snowden-asiel-aan~ab575655/",
-          "publishedDate": "Sun, 08 Jul 2018 18:58:00 GMT",
-          "description": "'Ik heb besloten de jonge Amerikaan, Edward Snowden, humanitair asiel te verlenen zodat hij in het vaderland van (Simon) Bolivar en (Hugo) Chavez kan leven. Ver weg van Noord-Amerika, dat hem vervolgt ..."
-        },
-        {
-          "title": "Vijand zonder gezicht",
-          "source": "Groene",
-          "url": "https://www.groene.nl/artikel/vijand-zonder-gezicht",
-          "publishedDate": "Tue, 16 Dec 2014 16:00:00 GMT",
-          "description": "Edward Snowden wordt gezien als verrader na zijn onthullingen over de Amerikaanse spionagepraktijken. De verantwoordelijken blijven evenwel in de schaduw. Pak je notitieblok, er is m&#233;&#233;r. Dat zegt Deep ..."
-        },
-        {
-          "title": "Wie is Edward Snowden?",
-          "source": "rtl",
-          "url": "https://www.rtl.nl/special/artikel/2240416/wie-edward-snowden",
-          "publishedDate": "Tue, 12 Nov 2013 08:09:00 GMT",
-          "description": "In 2006 komt hij terecht bij de CIA, waar hij al snel opvalt vanwege zijn vingervlugheid met de computer en kennis van internet. Toen al kreeg hij bedenkingen bij de manier waarop de CIA op geheime ..."
         }
       ]
     },
     {
-      "keyword": "jake paul vs doumbe",
+      "keyword": "anthony correia",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Jake Paul en C&#233;dric Doumb&#233; gaan elkaar te lijf tijdens weging, maar stoppen op tijd: ‘Er staat een vrouw tussen’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/vechtsport/jake-paul-en-cedric-doumbe-gaan-elkaar-te-lijf-tijdens-weging-maar-stoppen-op-tijd-er-staat-een-vrouw-tussen~a7682327/",
-          "publishedDate": "Wed, 23 Dec 2026 12:36:00 GMT",
-          "description": "Het &#233;chte gevecht is pas donderdagavond, maar Jake Paul en C&#233;dric Doumb&#233; gingen elkaar al tijdens de weging te lijf. De Amerikaan en de Fransman stonden neus aan neus, terwijl ze wat aan het praten wa ..."
-        },
-        {
-          "title": "Jake Paul betreedt op kerstavond weer de boksring: dit moet je weten over het gevecht in Dubai",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/vechtsport/jake-paul-betreedt-op-kerstavond-weer-de-boksring-dit-moet-je-weten-over-het-gevecht-in-dubai~aa670a64/",
-          "publishedDate": "Tue, 22 Dec 2026 09:53:00 GMT",
-          "description": "Kerstavond is voor de meeste mensen een moment waarbij vrede en bezinning centraal staat, maar niet voor Jake Paul. De vriend van Jutta Leerdam betreedt op donderdag 24 december weer de boksring tegen ..."
-        },
-        {
-          "title": "KIJK. “Er staat een vrouw tussen”: presentatrice krijgt het benauwd, nadat Jake Paul en C&#233;dric Doumb&#233; elkaar te lijf gaan tijdens weging",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/meer-sport/kijk-er-staat-een-vrouw-tussen-presentatrice-krijgt-het-benauwd-nadat-jake-paul-en-cedric-doumbe-elkaar-te-lijf-gaan-tijdens-weging~a300dbee/",
-          "publishedDate": "Wed, 23 Dec 2026 12:22:00 GMT",
-          "description": "Boksen op kerstavond. Influencer-bokser Jake Paul (29) neemt het op tegen tweevoudig wereldkampioen kickboksen C&#233;dric Doumb&#233; (34) in Dubai. Volg de opbouw naar hun kamp in deze liveblog."
-        },
-        {
-          "title": "Van Alistair Overeem tot Jake Paul: zo laat komen de vechters op kerstavond in actie",
-          "source": "vandaaginside",
-          "url": "https://www.vandaaginside.nl/sport/vechtsport/artikelen/van-alistair-overeem-tot-jake-paul-zo-laat-komen-de-vechters-op-kerstavond",
-          "publishedDate": "Wed, 23 Dec 2026 11:23:00 GMT",
-          "description": "Donderdagavond is het zover. KIJK zendt live het boksspektakel uit waar Jake Paul het opneemt tegen voormalig GLORY-kampioen C&#233;dric Doumb&#233;. Tegelijkertijd maakt vechtsportlegende Alistair Overeem zijn ..."
-        },
-        {
-          "title": "Jake Paul (verloofde Jutta Leerdam) en C&#233;dric Doumb&#233; verrassen met opmerkelijke staredown in Dubai na harde woorden",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/vechtsport/nieuws/jake-paul-verloofde-jutta-leerdam-en-cedric-doumbe-verrassen-met-opmerkelijke-staredown-in-dubai-na-harde-woorden-2026122218243886983/",
-          "publishedDate": "Tue, 22 Dec 2026 12:16:00 GMT",
-          "description": "Jake Paul en Cedric Doumb&#233; staan op kerstavond in de ring in Dubai. Dinsdag stonden de twee kemphanen tegenover elkaar op een persconferentie. De spanningen liepen in aanloop naar de staredown hoog op ..."
-        },
-        {
-          "title": "TV-gids Jake Paul vs C&#233;dric Doumb&#233;: zo kijk je live naar een avond vol vechtsport met ook Alistair Overeem",
-          "source": "Sportnieuws",
-          "url": "https://sportnieuws.nl/vechtsport/nieuws/tv-gids-jake-paul-vs-cedric-doumbe-zo-kijk-je-live-naar-een-avond-vol-vechtsport-met-ook-alistair-overeem-2026122108403003028/",
-          "publishedDate": "Mon, 21 Dec 2026 02:58:00 GMT",
-          "description": "Het belooft donderdag een avond vol spektakel te worden vanuit Dubai. Met Jake Paul tegen C&#233;dric Doumb&#233; als absolute blikvanger, maar ook Nederlandse vechtsportfans hebben iets om naar uit te kijken: ..."
-        },
-        {
-          "title": "Errol Zimmerman uit Breda gaat vechten in voorpro&#173;gram&#173;ma Jake Paul in Dubai en treft landgenoot",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/vechtsport/errol-zimmerman-uit-breda-gaat-vechten-in-voorprogramma-jake-paul-in-dubai-en-treft-landgenoot~a38a77a8/",
-          "publishedDate": "Thu, 17 Dec 2026 08:06:00 GMT",
-          "description": "Er komt een Nederlands onderonsje in het voorprogramma van het gevecht van Jake Paul en C&#233;dric Doumb&#233; op kerstavond. Alistair Overeem neemt het in de Coca-Cola Arena in Dubai op tegen Errol Zimmerman, ..."
-        },
-        {
-          "title": "Mark Schaaf, Remy Bonjasky en Nesim el Ahmadi presenteren boksduel Jake Paul op KIJK",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/mark-schaaf-remy-bonjasky-nesim-el-ahmadi-presenteren-boksduel-jake-paul",
-          "publishedDate": "Wed, 16 Dec 2026 10:58:00 GMT",
-          "description": "Bekijk het spannende boksduel uitzending op KIJK, gepresenteerd door Mark Schaaf, Remy Bonjasky en Nesim el Ahmadi."
-        },
-        {
-          "title": "Jake Paul vs. Cedric Doumbe full fight card official, 5 championship bouts added to Christmas Eve show",
-          "source": "Yahoo UK &amp; Ireland",
-          "url": "https://uk.sports.yahoo.com/news/jake-paul-vs-cedric-doumbe-full-fight-card-official-5-championship-bouts-added-to-christmas-eve-show-175138074.html",
-          "publishedDate": "Tue, 08 Dec 2026 09:51:00 GMT",
-          "description": "FREE &#163;3 William Hill Shop Bet inside your Daily Record on Boxing Day! In keeping with the festive spirit, we’ve teamed up with William Hill to bring you a FREE &#163;3 Shop bet inside your paper this ..."
-        },
-        {
-          "title": "Cedric Doumbe on Jake Paul fight: ‘Can’t lose against a YouTuber’",
-          "source": "Yahoo! Sports",
-          "url": "https://sports.yahoo.com/articles/cedric-doumbe-jake-paul-fight-122859582.html",
-          "publishedDate": "Fri, 20 Nov 2026 04:28:00 GMT",
-          "description": "Jake Paul returns from a yearlong broken jaw layoff to take on an elite kickboxer in Dubai. Watch their faceoff. The choice of venue made for an interesting fight-week press conference and faceoff ..."
-        }
-      ]
-    },
-    {
-      "keyword": "voortvluchtige",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Dochters van voortvluchtige Belgische gevangene van elkaar gescheiden",
-          "source": "RTL Nieuws &amp; Entertainment on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/dochters-van-voortvluchtige-belgische-gevangene-van-elkaar-gescheiden/ar-AA2kcVhQ",
-          "publishedDate": "Wed, 23 Dec 2026 05:51:06 GMT",
-          "description": "De twee tienerdochters van de voortvluchtige Jessica Lancini wonen allebei ergens anders. De Belgische autoriteiten hebben de meiden uit elkaar gehaald, melden Vlaamse media."
-        },
-        {
-          "title": "Duitse Fabian (33) bij Roda JC-stadion doodgereden om vastgoeddeal, politie deelt foto van verdachte",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/buitenland/duitse-fabian-33-bij-roda-jc-stadion-doodgereden-om-vastgoeddeal-politie-deelt-foto-van-verdachte~a6ab6d96/",
-          "publishedDate": "Tue, 22 Dec 2026 11:45:00 GMT",
-          "description": "De politie heeft deze week de naam en foto vrijgegeven van een voortvluchtige crimineel die betrokken zou zijn bij een vastgoeddeal met dodelijke afloop. De 33-jarige Daniel Petrov uit Luxemburg zou a ..."
-        },
-        {
-          "title": "Voortvluchtige Hugo Ruimwijk bevindt zich vermoedelijk in Guyana, mogelijk op de vlucht richting Brazili&#235;",
-          "source": "Het Parool",
-          "url": "https://www.parool.nl/amsterdam/voortvluchtige-hugo-ruimwijk-bevindt-zich-vermoedelijk-in-guyana-mogelijk-op-de-vlucht-richting-brazilie~b6b9291a/",
-          "publishedDate": "Fri, 18 Dec 2026 09:40:00 GMT",
-          "description": "De voortvluchtige Hugo Ruimwijk (48) is volgens de politie in het Zuid-Amerikaanse Guyana. Ruimwijk wordt wereldwijd gezocht in de zaak rond de gewelddadige dood van Sherwin Peterhof in de Bijlmer in ..."
-        },
-        {
-          "title": "Voortvluchtige Dominicaanse moordverdachte opgepakt in Rotterdam",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/rotterdam/voortvluchtige-dominicaanse-moordverdachte-opgepakt-in-rotterdam~a24e847e/",
-          "publishedDate": "Tue, 15 Dec 2026 09:53:00 GMT",
-          "description": "De politie heeft maandag in Rotterdam een 60-jarige man uit de Dominicaanse Republiek aangehouden. De man zou twintig jaar geleden in zijn eigen land iemand hebben doodgeschoten. Hij kon al die jaren ..."
-        },
-        {
-          "title": "Voortvluchtige moordenares Jessica Lancini laat familie in chaos achter",
-          "source": "Startpagina on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/voortvluchtige-moordenares-jessica-lancini-laat-familie-in-chaos-achter/ar-AA2kbrlT",
-          "publishedDate": "Wed, 23 Dec 2026 02:56:49 GMT",
-          "description": "Ruim 2 weken nadat Jessica Lancini (44) uit de Belgische gevangenis van Haren ontsnapte, ontbreekt nog altijd ieder sp ..."
-        },
-        {
-          "title": "Vader achter de tralies, zoon spoorloos: politie maakt jacht op Daniel (33)",
-          "source": "Panorama",
-          "url": "https://panorama.nl/artikel/713502/politie-zoekt-daniel-petrov-voortvluchtig",
-          "publishedDate": "Tue, 22 Dec 2026 03:02:00 GMT",
-          "description": "De politie jaagt op Daniel Petrov (33), die tot negentien jaar cel is veroordeeld na een fatale ripdeal in Kerkrade. Hij zou onder valse namen door Europa reizen."
-        },
-        {
-          "title": "Politie verspreidt beeld voortvluchtige verdachte dodelijke ripdeal in Kerkrade",
-          "source": "Crimesite",
-          "url": "https://www.crimesite.nl/politie-verspreidt-beeld-voortvluchtige-verdachte-dodelijke-ripdeal-in-kerkrade/",
-          "publishedDate": "Tue, 22 Dec 2026 02:57:00 GMT",
-          "description": "De politie heeft maandag in Opsporing Verzocht opnieuw aandacht gevraagd voor de voortvluchtige Daniel Petrov (33). Hij werd in juli dit jaar samen met zijn vader veroordeeld voor een reeks gewelddadi ..."
-        },
-        {
-          "title": "Politie zoekt voortvluchtige Daniel (33) na oplichting met dodelijke afloop",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/112/crime/artikelen/limburg-kerkrade-politie-zoekt-voortvluchtige-daniel-petrov",
-          "publishedDate": "Mon, 21 Dec 2026 23:54:00 GMT",
-          "description": "De politie is dringend op zoek naar de voortvluchtige Daniel Petrov (33). Hij is veroordeeld tot 19 jaar cel voor zijn betrokkenheid bij de dood van Fabian Esser in Kerkrade en zou onder valse identit ..."
-        },
-        {
-          "title": "Politie zoekt voortvluchtige bij verstek veroordeelde man",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/artikel/politie-zoekt-voortvluchtige-bij-verstek-veroordeelde-man",
-          "publishedDate": "Mon, 21 Dec 2026 15:19:00 GMT",
-          "description": "De politie is op zoek naar de voortvluchtige Daniel Petrov, die in 2026 bij verstek is veroordeeld voor betrokkenheid bij de dood van een 33-jarige Duitser in 2022. Petrov kreeg 19 jaar cel, maar is n ..."
-        },
-        {
-          "title": "Tot 20 jaar celstraf voor liquidatiepoging op Iraanse activist in Haarlem",
-          "source": "Crimesite",
-          "url": "https://www.crimesite.nl/tot-20-jaar-celstraf-voor-liquidatiepoging-op-iraanse-activist-in-haarlem/",
-          "publishedDate": "Mon, 21 Dec 2026 05:52:00 GMT",
-          "description": "De rechtbank in Haarlem heeft maandag vijf verdachten veroordeeld voor hun betrokkenheid bij de poging tot moord op de Iraanse journalist en activist Siamak Tadayon Tahmasbi in Haarlem in juni 2024. D ..."
-        }
-      ]
-    },
-    {
-      "keyword": "frans duijts",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Frans Duijts opnieuw behandeld aan vernauwing na hartinfarct: ‘Alles goed gegaan’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/show/frans-duijts-opnieuw-behandeld-aan-vernauwing-na-hartinfarct-alles-goed-gegaan~a3976f36/",
-          "publishedDate": "Wed, 23 Dec 2026 06:26:00 GMT",
-          "description": "Frans Duijts (47) is opnieuw behandeld aan zijn hart. Dat laat hij weten op Instagram. Er werd nog een vernauwing ontdekt bij de volkszanger, die in oktober werd getroffen door &lt;a href=&quot;https://www.ad ..."
-        },
-        {
-          "title": "Frans Duijts na hartinfarct opnieuw behandeld aan vernauwing: 'Langzaam opbouwen'",
-          "source": "RTL Nieuws &amp; Entertainment on MSN",
-          "url": "https://www.msn.com/nl-nl/entertainment/algemeen/frans-duijts-na-hartinfarct-opnieuw-behandeld-aan-vernauwing-langzaam-opbouwen/ar-AA2kcKeX",
-          "publishedDate": "Wed, 23 Dec 2026 04:26:12 GMT",
-          "description": "Frans Duijts (47) heeft opnieuw een ingreep aan zijn hart achter de rug. Bij de volkszanger, die in oktober werd getroffen door een acuut hartinfarct, ontdekten artsen nog een vernauwing. Op Instagram ..."
-        },
-        {
-          "title": "Conditie Frans Duijts na hartinfarct achteruitgegaan, nieuwe operatie nodig",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/muziek/6420263/conditie-frans-duijts-na-hartinfarct-achteruitgegaan-nieuwe-operatie-nodig.html",
-          "publishedDate": "Thu, 17 Dec 2026 11:26:00 GMT",
-          "description": "Frans Duijts moet na zijn hartinfarct van afgelopen oktober binnenkort opnieuw onder het mes, zegt hij tegen RTL Boulevard. De 47-jarige zanger moet een ingreep ondergaan omdat er nog steeds vernauwin ..."
-        },
-        {
-          "title": "'Alles goed gegaan' bij ingreep Frans Duijts na hartinfarct",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/entertainment/alles-goed-gegaan-bij-ingreep-frans-duijts-na-hartinfarct",
-          "publishedDate": "Wed, 23 Dec 2026 06:15:00 GMT",
-          "description": "Frans Duijts heeft gedeeld dat &quot;alles goed gegaan&quot; is bij een nieuwe ingreep aan zijn hart. Op Instagram schrijft de zanger dat hij behandeld is nadat hij in oktober werd getroffen door een hartinfarc ..."
-        },
-        {
-          "title": "Frans Duijts deelt update na zware ingreep: ‘Toch nog stukje vernauwing ontdekt’",
-          "source": "Story",
-          "url": "https://www.story.nl/showbizz/frans-duijts-update-ingreep~6dd524e",
-          "publishedDate": "Wed, 23 Dec 2026 06:00:00 GMT",
-          "description": "Nadat Frans Duijts (47) twee maanden geleden werd getroffen door een hartinfarct, moest hij woensdag opnieuw onder het mes."
-        },
-        {
-          "title": "Frans Duijts opnieuw behandeld na hartinfarct: ‘Alles ziet er nu gelukkig weer heel goed uit!’",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/frans-duijts-opnieuw-behandeld-na-hartinfarct-alles-ziet-er-nu-gelukkig-weer-heel-goed-uit/",
-          "publishedDate": "Wed, 23 Dec 2026 04:25:00 GMT",
-          "description": "Frans Duijts heeft opnieuw een behandeling ondergaan. Bij een foto deelt de zanger vandaag gelukkig goed nieuws over zijn gezondheid."
-        },
-        {
-          "title": "Frans Duijts deelt herstelupdate na nieuwe ingreep: 'Gelukkig is alles goed gegaan'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/frans-duijts-deelt-goed-nieuws-na-nieuwe-ingreep-gelukkig-alles-goed-gegaan",
-          "publishedDate": "Wed, 23 Dec 2026 03:36:00 GMT",
-          "description": "Frans Duijts deelt optimistisch nieuws na zijn medische ingreep. De volkszanger herstelt van een hartinfarct en meldt dat alles goed is gegaan."
-        },
-        {
-          "title": "BETERSCHAP! Frans Duijts deelt foto vanuit ziekenhuisbed: ‘Even een update van mijn kant’",
-          "source": "100%NL Magazine",
-          "url": "https://www.100pmagazine.nl/nieuws/frans-duijts-deelt-foto-vanuit-ziekenhuisbed/",
-          "publishedDate": "Wed, 23 Dec 2026 03:25:00 GMT",
-          "description": "Iedereen vraagt zich dagelijks af hoe het nu met Frans Duijts gaat en vandaag was het weer zover: hij heeft een gezondheidsupdate."
-        },
-        {
-          "title": "Herstel van Frans Duijts na hartinfarct verloopt moeizaam: ‘Opnieuw onder het mes’",
-          "source": "Story",
-          "url": "https://www.story.nl/showbizz/herstel-frans-duijts-hartinfarct~ce00f38",
-          "publishedDate": "Fri, 18 Dec 2026 02:59:00 GMT",
-          "description": "Frans Duijts (47) is nog altijd niet de oude na zijn hartinfarct in oktober. De zanger moet binnenkort weer onder het mes."
-        },
-        {
-          "title": "Vrouw Frans Duijts emotioneel over angst na hartinfarct",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/nieuws/artikelen/vrouw-frans-duijts-emotioneel-over-angst-na-hartinfarct",
-          "publishedDate": "Thu, 17 Dec 2026 15:13:00 GMT",
-          "description": "Frans Duijts en zijn vrouw Marloes blikken bij Shownieuws terug op zijn hartinfarct. Marloes vertelt emotioneel over de angst die ze destijds voelde."
-        }
-      ]
-    },
-    {
-      "keyword": "quincy promes",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Advocaten Quincy Promes gaan in cassatie na uitspraak hof",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/24/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof-a4944579",
-          "publishedDate": "Wed, 23 Dec 2026 18:15:00 GMT",
-          "description": "Strafzaak: Volgens de advocaten van de oud-voetballer ging het hof „op eigen gevoel af” nadat Promes verklaringen had afgelegd, zonder „concreet bewijs” te hebben."
-        },
-        {
-          "title": "Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2645187-advocaten-van-oud-voetballer-quincy-promes-gaan-in-cassatie-na-uitspraak-hof",
-          "publishedDate": "Wed, 23 Dec 2026 16:13:00 GMT",
-          "description": "Promes werd in hoger beroep veroordeeld tot acht jaar cel voor zware mishandeling en zijn rol bij drugssmokkel."
-        },
-        {
-          "title": "Voetballer Quincy Promes veroordeeld tot acht jaar gevangenis om steekpartij en drugssmokkel",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/23/voetballer-quincy-promes-veroordeeld-tot-acht-jaar-gevangenis-om-steekpartij-en-drugssmokkel-a4944533",
-          "publishedDate": "Wed, 23 Dec 2026 07:18:00 GMT",
-          "description": "Strafzaak: Het hof achtte onder meer bewezen dat Promes een grote rol speelde bij het transport van ruim 1.350 kilo coca&#239;ne naar de haven van Antwerpen in 2020. Het is de hoogste straf ooit voor een o ..."
-        },
-        {
-          "title": "Quincy Promes krijgt in hoger beroep n&#243;g zwaardere straf: ‘Verweer volstrekt ongeloofwaardig’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/quincy-promes-krijgt-in-hoger-beroep-nog-zwaardere-straf-verweer-volstrekt-ongeloofwaardig~a46c5df0/",
-          "publishedDate": "Wed, 23 Dec 2026 07:16:00 GMT",
-          "description": "Ex-topvoetballer Quincy Promes (34) krijgt in hoger beroep acht jaar cel voor het neersteken van een verre neef tijdens een familieruzie en betrokkenheid bij drugshandel. Dat heeft het gerechtshof in ..."
-        },
-        {
-          "title": "Voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar celstraf voor drugshandel en zware mishandeling",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/binnenland/voetballer-quincy-promes-in-hoger-beroep-veroordeeld-tot-8-jaar-celstraf-voor-drugshandel-en-zware-mishandeling~b1815859/",
-          "publishedDate": "Wed, 23 Dec 2026 03:40:00 GMT",
-          "description": "Quincy Promes is ook in hoger beroep veroordeeld voor zware mishandeling en het medeplegen van drugshandel. Hij krijgt 8 jaar celstraf opgelegd door het hof in Amsterdam. Dat is een half jaar langer d ..."
-        },
-        {
-          "title": "Hof veroordeelt Quincy Promes tot celstraf van 8 jaar voor drugssmokkel en steekpartij",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/laatste-nieuws/hof-veroordeelt-quincy-promes-tot-celstraf-van-8-jaar-voor-drugssmokkel-en-steekpartij~bbf1f44d/",
-          "publishedDate": "Wed, 23 Dec 2026 03:40:00 GMT",
-          "description": "Voormalig topvoetballer Quincy Promes is in hoger beroep veroordeeld tot een celstraf van in totaal acht jaar voor drugshandel en zware mishandeling. De zaak gaat over zijn betrokkenheid bij de ..."
-        },
-        {
-          "title": "Acht jaar cel voor oud-topvoetballer Quincy Promes, ‘zijn houding was een gemiste kans’",
-          "source": "Het Parool",
-          "url": "https://www.parool.nl/misdaad/acht-jaar-cel-voor-oud-topvoetballer-quincy-promes-zijn-houding-was-een-gemiste-kans~bb019810/",
-          "publishedDate": "Wed, 23 Dec 2026 03:36:00 GMT",
-          "description": "Het Amsterdamse gerechtshof veroordeelt oud-topvoetballer Quincy Promes (34) tot 8 jaar cel voor het mee in- en uitvoeren van ruim 1350 kilo coca&#239;ne en het zwaar mishandelen van een neef. Het hof verw ..."
-        },
-        {
-          "title": "Quincy Promes krijgt iets hogere straf voor drugshandel en neersteken familielid",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/binnenland/6420774/quincy-promes-krijgt-iets-hogere-straf-voor-drugshandel-en-neersteken-familielid.html",
-          "publishedDate": "Wed, 23 Dec 2026 03:35:00 GMT",
-          "description": "Quincy Promes is woensdag in hoger beroep veroordeeld tot een celstraf van 8 jaar voor coca&#239;nesmokkel en het neersteken van een familielid. De voetballer was eerder al door de rechtbank in Amsterdam v ..."
-        },
-        {
-          "title": "Quincy Promes reageert met &#233;&#233;n woord op toeroep na celstraf van acht jaar",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/quincy-promes-acht-jaar-cel-hoger-beroep-cocaine-smokkel",
-          "publishedDate": "Wed, 23 Dec 2026 06:15:00 GMT",
-          "description": "Toen Quincy Promes na zijn veroordeling de rechtszaal verliet, klonk er plots 'Kop op, h&#232;?' vanaf de tribune. Zijn reactie sprak boekdelen."
-        },
-        {
-          "title": "Quincy Promes krijgt acht jaar cel in hoger beroep",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/harde-klap-voor-quincy-promes-die-jarenlange-gevangenisstraf-wacht",
-          "publishedDate": "Wed, 23 Dec 2026 03:40:00 GMT",
-          "description": "Quincy Promes is in hoger beroep veroordeeld tot acht jaar gevangenisstraf. Het gerechtshof Amsterdam deed woensdag uitspraak in twee strafzaken."
-        }
-      ]
-    },
-    {
-      "keyword": "nieuwe trainer feyenoord",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Feyenoord kan Koeman van potenti&#235;le trainerslijst afstrepen",
-          "source": "Voetbal International on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/voetbal/feyenoord-kan-koeman-van-potenti%C3%ABle-trainerslijst-afstrepen/ar-AA2ke0Um",
-          "publishedDate": "Wed, 23 Dec 2026 11:33:41 GMT",
-          "description": "Clubicoon Willem van Hanegem schoof Ronald Koeman naar voren als nieuwe trainer van Feyenoord , maar de voormalig bondscoach van het Nederlands elftal gaat dat volgens zijn zaakwaarnemer niet doen."
-        },
-        {
-          "title": "Feyenoord zoekt trainer: 'Hij zou droomkandidaat zijn, wel vrij onrealistisch'",
-          "source": "Voetbalprimeur",
-          "url": "https://www.voetbalprimeur.nl/videos/2173340/donedeal-van-voetbalprimeur-over-trainerszoektocht-van-feyenoord.html",
-          "publishedDate": "Wed, 23 Dec 2026 01:05:00 GMT",
-          "description": "Ronald Koeman zou 'de droomkandidaat' zijn om de nieuwe (interim-)trainer van Feyenoord te worden. Dat wordt gesteld in #DoneDeal, de transferpodcast van VoetbalPrimeur. Dat wordt echter 'vrij onreali ..."
-        },
-        {
-          "title": "Feyenoord zet stap: D&#233;vy Rigaux spreekt woensdag met potenti&#235;le nieuwe trainer",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-directie-spreekt-woensdag-met-potentiele-nieuwe-trainer",
-          "publishedDate": "Wed, 23 Dec 2026 00:20:00 GMT",
-          "description": "Feyenoord voert woensdag een gesprek met een potenti&#235;le nieuwe trainer. Volgens Rutger Vinke spreekt technisch directeur D&#233;vy Rigaux met een bekende naam."
-        },
-        {
-          "title": "Kieft zet streep door nieuwe Feyenoord-trainer: 'Heeft hij helemaal geen zin in'",
-          "source": "Voetbalprimeur on MSN",
-          "url": "https://www.msn.com/nl-nl/sport/algemeen/kieft-zet-streep-door-nieuwe-feyenoord-trainer-heeft-hij-helemaal-geen-zin-in/ar-AA2k9bxv",
-          "publishedDate": "Tue, 22 Dec 2026 09:42:38 GMT",
-          "description": "Wim Kieft ziet in Ron Jans een tijdelijke oplossing voor het trainersprobleem bij Feyenoord, zo laat de oud-voetballer weten in de podcast KieftJansenEgmondGijp . Volgens Kieft heeft de pensionado daa ..."
-        },
-        {
-          "title": "Feyenoord is al redelijk ver met zoektocht naar nieuwe trainer",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/video/feyenoord-is-al-redelijk-ver-met-zoektocht-naar-nieuwe-trainer",
-          "publishedDate": "Tue, 22 Dec 2026 07:45:00 GMT",
-          "description": "Feyenoord lijkt al dicht bij de aanstelling van een nieuwe trainer. Martijn Krabbendam heeft vanuit een goed ingevoerde bron vernomen dat de club al ver is in de zoektocht. Een buitenlandse trainer li ..."
-        },
-        {
-          "title": "Steven Gerrard geopperd als nieuwe trainer van Feyenoord: 'Gelijk doen!'",
-          "source": "FCUpdate.nl",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/steven-gerrard-geopperd-als-nieuwe-trainer-van-feyenoord-gelijk-doen",
-          "publishedDate": "Tue, 22 Dec 2026 02:06:00 GMT",
-          "description": "Steven Gerrard wordt genoemd als mogelijke nieuwe trainer van Feyenoord. ESPN-commentator Vincent Schildkamp is enthousiast: 'Ik vind het de beste suggestie.' ..."
-        },
-        {
-          "title": "'Feyenoord is al redelijk ver met nieuwe trainer'",
-          "source": "Voetbalzone",
-          "url": "https://www.voetbalzone.nl/nieuws/krabbendam-heeft-informatie-over-zoektocht-feyenoord-naar-trainer/blt84feb4ebbafa65f5",
-          "publishedDate": "Mon, 21 Dec 2026 15:10:00 GMT",
-          "description": "Martijn Krabbendam schoof maandag aan in Voetbalpraat om over de trainerspositie bij Feyenoord te praten. Volgens de clubwatcher van Voetbal International lijkt de aanstelling van een nieuwe coach in ..."
-        },
-        {
-          "title": "Krabbendam: Feyenoord al redelijk ver met nieuwe trainer",
+          "title": "Anthony Correia de voornaamste kandidaat om Dick Schreuder te vervangen bij NEC",
           "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/feyenoord-watcher-krabbendam-feyenoord-al-redelijk-ver-90938874",
-          "publishedDate": "Mon, 21 Dec 2026 13:59:00 GMT",
-          "description": "Feyenoord is al 'ver' met een opvolger van Giovanni van Bronckhorst. Dat onthult Feyenoord-watcher van Voetbal International Martijn Krabbendam in Voetbalpraat op ESPN ."
+          "url": "https://nl.headtopics.com/news/anthony-correia-de-voornaamste-kandidaat-om-dick-schreuder-90998521",
+          "publishedDate": "Wed, 23 Dec 2026 14:21:00 GMT",
+          "description": "Anthony Correia wordt gezien als de belangrijkste kandidaat om Dick Schreuder te vervangen bij NEC nadat Schreuder vertrekt naar Sporting Kansas City."
         },
         {
-          "title": "LIVE • Wie wordt de nieuwe trainer van Feyenoord? Volg hier het laatste nieuws…",
-          "source": "1908.nl",
-          "url": "https://1908.nl/artikelen/live-wie-wordt-de-nieuwe-trainer-van-feyenoord-volg-hier-het-laatste-nieuws",
-          "publishedDate": "Mon, 21 Dec 2026 10:45:00 GMT",
-          "description": "Giovanni van Bronckhorst heeft zijn taken als hoofdtrainer van Feyenoord neergelegd. Het nieuws rondom zijn vertrek hoopt zich in rap tempo op."
+          "title": "‘Correia verrast met nieuwe Eredivisie-job’",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/correia-verrast-met-nieuwe-eredivisie-job/",
+          "publishedDate": "Wed, 23 Dec 2026 13:56:00 GMT",
+          "description": "Anthony Correia is de belangrijkste kandidaat om Dick Schreuder op te volgen bij NEC. Dat meldt Voetbal International woensdagavond. Schreuder staat op ..."
         },
         {
-          "title": "Wie moet de nieuwe trainer van Feyenoord worden? 'Dat is een heel leuke optie'",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2298459/wie-moet-de-nieuwe-trainer-van-feyenoord-worden-dat-is-een-heel-leuke-optie",
-          "publishedDate": "Tue, 15 Dec 2026 12:28:00 GMT",
-          "description": "Nu Giovanni van Bronckhorst is opgestapt als trainer van Feyenoord rijst de vraag wie hem op moet volgen. De aankomende twee wedstrijden is dat in ieder geval Sipke Hulshoff, maar wie neemt het roer n ..."
+          "title": "Leonne Stentler wijst naar FC Utrecht: &quot;Alsof het soort FIFA is&quot;",
+          "source": "UtrechtFans",
+          "url": "https://www.utrechtfans.nl/leonne-stentler-wijst-naar-fc-utrecht-alsof-het-soort-fifa-is/",
+          "publishedDate": "Wed, 23 Dec 2026 06:58:00 GMT",
+          "description": "Lees nu | FC Utrecht kende een teleurstellende eerste seizoenshelft. Trainer Anthony Correia moest na veertien offici&#235;le wedstrijden het veld al ..."
+        },
+        {
+          "title": "Agougil raakt basisplek kwijt: &quot;Hij kiest voor iemand anders&quot;",
+          "source": "UtrechtFans",
+          "url": "https://www.utrechtfans.nl/agougil-raakt-basisplek-kwijt-hij-kiest-voor-iemand-anders/",
+          "publishedDate": "Wed, 23 Dec 2026 05:51:00 GMT",
+          "description": "Lees nu | Oualid Agougil was onder Anthony Correia een vaste waarde in het eerste elftal van FC Utrecht, maar de 21-jarige middenvelder is ..."
+        },
+        {
+          "title": "Oualid Agougil is basisplaats in het eerste van FC Utrecht kwijt: 'knop omzetten'",
+          "source": "RTV Utrecht",
+          "url": "https://www.rtvutrecht.nl/sport/4135069/oualid-agougil-is-basisplaats-in-het-eerste-van-fc-utrecht-kwijt-knop-omzetten",
+          "publishedDate": "Tue, 22 Dec 2026 05:48:00 GMT",
+          "description": "Onder trainer Anthony Correia speelde hij alles, maar nu Mark Otten de scepter zwaait bij FC Utrecht is Oualid Agougil zijn basisplaats in het eerste kwijt. Hoe komt het dat hij zijn plek kwijt is?."
+        },
+        {
+          "title": "FC Utrecht hakt knoop door over hoofdtrainer voor restant van seizoen",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/fc-utrecht-mark-otten-hoofdtrainer-restant-seizoen-winterstop",
+          "publishedDate": "Tue, 22 Dec 2026 01:18:00 GMT",
+          "description": "Duidelijkheid in de Domstad: interim-trainer Mark Otten krijgt het vertrouwen van de clubleiding en maakt het seizoen af als hoofdtrainer van FC Utrecht."
+        },
+        {
+          "title": "Lastig om Correia weg te zien gaan, dat was wel gewoon even een tik voor mij",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/algemeen/lastig-om-correia-weg-te-zien-gaan-dat-was-wel-gewoon-even-een-tik-voor-mij/ar-AA2jYrWQ",
+          "publishedDate": "Sun, 20 Dec 2026 01:30:00 GMT",
+          "description": "Het ontslag van Anthony Correia kwam hard binnen bij Sem van Duijn. De trainer werd vorige maand ontslagen bij FC Utrecht, waarna Mark Otten zijn taken overnam. Na de laatste wedstrijd van Otten als i ..."
+        },
+        {
+          "title": "Barkas blikt terug op tijd met Correia: 'De cijfers zeggen genoeg, lijkt me'",
+          "source": "Voetbal International on MSN",
+          "url": "https://www.msn.com/nl-nl/sport/voetbal/barkas-blikt-terug-op-tijd-met-correia-de-cijfers-zeggen-genoeg-lijkt-me/ar-AA2iG9Fx",
+          "publishedDate": "Wed, 02 Dec 2026 00:42:00 GMT",
+          "description": "FC Utrecht en keeper Vasilios Barkas pakten zondag in de eerste wedstrijd sinds het ontslag van Anthony Correia drie punten tegen ADO Den Haag . Barkas ontkent dat Correia 'het probleem' was bij FC Ut ..."
+        },
+        {
+          "title": "Voetbaltrainer Anthony Correia (44) laat van zich horen na 'pijnlijke breuk': 'Daar hoop ik op'",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/voetbaltrainer-anthony-correia-44-laat-van-zich-horen-na-pijnlijke-breuk-daar-hoop-ik-op-2026112716561179292/",
+          "publishedDate": "Fri, 27 Nov 2026 10:23:00 GMT",
+          "description": "Het trainerschap van Anthony Correia (44) bij FC Utrecht kwam dit seizoen maar niet op gang. De club verloor deze week het geduld en verbrak het contract van Correia. Een paar dagen later reageert de ..."
+        },
+        {
+          "title": "Ontslag Anthony Correia roept vragen op bij FC Utrecht-icoon: 'Daar hadden ze beter over na moeten denken'",
+          "source": "Sportnieuws",
+          "url": "https://sportnieuws.nl/nederlands-voetbal/nieuws/ontslag-anthony-correia-roept-vragen-op-bij-fc-utrecht-icoon-daar-hadden-ze-beter-over-na-moeten-denken-2026112316193985229/",
+          "publishedDate": "Mon, 23 Nov 2026 10:11:00 GMT",
+          "description": "Het ontslag van Anthony Correia kwam zondag voor veel mensen onverwacht. Ook FC Utrecht-icoon John van Loen zag de beslissing niet aankomen, vertelt hij tegen Sportnieuws.nl. Toch vindt hij tegelijker ..."
+        }
+      ]
+    },
+    {
+      "keyword": "mark rutte",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Alles over de val van het kabinet",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/val-kabinet",
+          "publishedDate": "Sat, 19 Dec 2026 16:00:00 GMT",
+          "description": "Nieuws en video's uit de rubriek Val kabinet en vertrek Rutte. Betrouwbaar, gratis en snel op NU.nl, de grootste nieuwssite van Nederland."
+        },
+        {
+          "title": "Rutte richt zich in toespraak rechtstreeks tot Rusland: ‘De Navo is geen bedreiging voor jullie’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/buitenland/rutte-richt-zich-in-toespraak-rechtstreeks-tot-rusland-de-navo-is-geen-bedreiging-voor-jullie~a038d059/",
+          "publishedDate": "Tue, 01 Dec 2026 07:07:00 GMT",
+          "description": "De Navo gaat niet over tot het neerhalen van Russische projectielen boven Oekra&#239;ne die op weg zijn naar Navo-grondgebied, zegt Navo-topman Mark Rutte. Polen dringt daarop aan sinds vorige week opnieuw ..."
+        },
+        {
+          "title": "Wekdienst 25/11: NAVO-chef Rutte praat met Trump • Strafeis mishandeling Plein Den Haag",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2640913-wekdienst-25-11-navo-chef-rutte-praat-met-trump-strafeis-mishandeling-plein-den-haag",
+          "publishedDate": "Tue, 24 Nov 2026 22:48:00 GMT",
+          "description": "Goedemorgen! Goedemorgen! In Florida spreekt NAVO-topman Mark Rutte met de Amerikaanse president Donald Trump over onder meer de oorlog in Oekra&#239;ne en het Openbaar Ministerie komt met de strafeisen in ..."
+        },
+        {
+          "title": "NAVO-secretaris-generaal Rutte roept Europa op Russische provocaties te beantwoorden met meer steun aan Oekra&#239;ne",
+          "source": "Business AM on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/navo-secretaris-generaal-rutte-roept-europa-op-russische-provocaties-te-beantwoorden-met-meer-steun-aan-oekra%C3%AFne/ar-AA2kg9rJ",
+          "publishedDate": "Thu, 24 Dec 2026 01:15:00 GMT",
+          "description": "Key takeaways Mark Rutte, secretaris-generaal van de NAVO, heeft Europese landen opgeroepen standvastig te blijven. Zij mogen niet bezwijken voor de provocaties van Vladimir Poetin. In een toespraak i ..."
+        },
+        {
+          "title": "NAVO-chef Mark Rutte schat kans op rechtstreeks conflict tussen NAVO en Rusland klein in: “Ze weten dat we sterker zijn”",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/buitenland/navo-chef-mark-rutte-schat-kans-op-rechtstreeks-conflict-tussen-navo-en-rusland-klein-in-ze-weten-dat-we-sterker-zijn~a4f8d4bb/",
+          "publishedDate": "Wed, 23 Dec 2026 04:53:00 GMT",
+          "description": "NAVO-secretaris-generaal Mark Rutte (59) heeft een duidelijke waarschuwing gestuurd richting Moskou en Poetin. In een interview met het Duitse persbureau ‘DPA’ benadrukt de Nederlander dat Rusland zic ..."
+        },
+        {
+          "title": "NAVO-chef Rutte waarschuwt voor 'Poetins val'",
+          "source": "TCE on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/other/navo-chef-rutte-waarschuwt-voor-poetins-val/ar-AA2kbG1G",
+          "publishedDate": "Wed, 23 Dec 2026 01:31:04 GMT",
+          "description": "NAVO-chef Rutte waarschuwt voor sabotage en moordpogingen. Ook Duitse bedrijven lopen gevaar. Wat de veiligheidsdiensten adviseren."
+        },
+        {
+          "title": "Mark Rutte op bezoek bij Muziekschool Rijswijk: ‘Dat voelt alsof de cirkel rond is’",
+          "source": "nieuws.feelgoodradio",
+          "url": "https://nieuws.feelgoodradio.nl/mark-rutte-op-bezoek-bij-muziekschool-rijswijk-dat-voelt-alsof-de-cirkel-rond-is/",
+          "publishedDate": "Mon, 21 Dec 2026 05:14:00 GMT",
+          "description": "Muziekschool Rijswijk viert deze maand haar zevende verjaardag. Wat begon met &#233;&#233;n tijdelijke lesruimte is inmiddels uitgegroeid tot een muziekschool met twee eigen locaties, meer dan 600 leerlingen en ..."
+        },
+        {
+          "title": "Wat schuilt er achter de 'daddydiplomatie' van Mark Rutte richting Donald Trump?",
+          "source": "WNL",
+          "url": "https://wnl.tv/2026/11/26/wat-schuilt-er-achter-de-daddydiplomatie-van-mark-rutte-richting-donald-trump",
+          "publishedDate": "Thu, 26 Nov 2026 03:04:00 GMT",
+          "description": "WNL plaatst Functionele cookies, om deze website naar behoren te laten functioneren en Analytische cookies waarmee wij het gebruik van de website kunnen meten. Deze cookies gebruiken geen persoonsgege ..."
+        },
+        {
+          "title": "Navo-chef Rutte en Trump doen oproep aan Poetin: ‘Maak oorlog in Oekra&#239;ne niet groter’",
+          "source": "Brabants Dagblad",
+          "url": "https://www.bd.nl/buitenland/navo-chef-rutte-en-trump-doen-oproep-aan-poetin-maak-oorlog-in-oekraine-niet-groter~a5ed04b6/",
+          "publishedDate": "Thu, 26 Nov 2026 01:15:00 GMT",
+          "description": "Navo-leider Mark Rutte en de Amerikaanse president Donald Trump roepen Rusland op om de oorlog in Oekra&#239;ne ‘niet groter te maken’. Dat brachten ze woensdagavond lokale tijd in een gezamenlijke verklar ..."
+        },
+        {
+          "title": "NAVO-baas Mark Rutte geeft Trump opnieuw complimenten: “Hij stelt Poetin op de proef”",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/buitenland/navo-baas-mark-rutte-geeft-trump-opnieuw-complimenten-hij-stelt-poetin-op-de-proef~a0737fbf/",
+          "publishedDate": "Wed, 25 Nov 2026 12:37:00 GMT",
+          "description": "De secretaris-generaal van de NAVO Mark Rutte heeft opnieuw lovende woorden gesproken over de Amerikaanse president Donald Trump. Volgens Rutte slaagt Trump erin de Russische president Vladimir Poetin ..."
+        }
+      ]
+    },
+    {
+      "keyword": "noa vahle",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Noa Vahle zakt door de grond na foto met fans: bovenste knoopje van blouse blijkt losgeschoten",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/show/noa-vahle-zakt-door-de-grond-na-foto-met-fans-bovenste-knoopje-van-blouse-blijkt-losgeschoten~ad74338e/",
+          "publishedDate": "Fri, 18 Dec 2026 09:53:00 GMT",
+          "description": "Sportverslaggever Noa Vahle (26) heeft onlangs een ongemakkelijk incident beleefd toen zij na een tv-opname met fans op de foto ging. Een man pakte haar vrij stevig beet, waardoor een knoopje aan haar ..."
+        },
+        {
+          "title": "Wim Kieft verklapt nieuws over Noa Vahle, presentatrice reageert direct",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/noa-vahle-sporttalkshow-ziggo-sport-veronica-proefuitzending",
+          "publishedDate": "Wed, 23 Dec 2026 06:02:00 GMT",
+          "description": "'Als het aan mij ligt, beginnen we lekker morgen.' Noa Vahle bevestigt bij De Oranjewinter de komst van een mogelijke eigen sporttalkshow!"
+        },
+        {
+          "title": "Noa Vahle heeft groot nieuws over talkshow na verspreking Kieft",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/noa-vahle-heeft-groot-nieuws-over-talkshow-na-verspreking-kieft/",
+          "publishedDate": "Wed, 23 Dec 2026 04:48:00 GMT",
+          "description": "Noa Vahle komt mogelijk met een eigen talkshow op de televisie. Dat heeft ze onthult in het programma De Oranjewinter."
+        },
+        {
+          "title": "Noa Vahle krijgt mogelijk eigen talkshow: 'Dat is het leukste wat er is'",
+          "source": "Voetbalprimeur on MSN",
+          "url": "https://www.msn.com/nl-nl/entertainment/tv/noa-vahle-krijgt-mogelijk-eigen-talkshow-dat-is-het-leukste-wat-er-is/ar-AA2kbHA6",
+          "publishedDate": "Wed, 23 Dec 2026 01:12:00 GMT",
+          "description": "Noa Vahle heeft bevestigd dat ze een pilot heeft opgenomen voor een eigen sporttalkshow. De 26-jarige presentatrice reageerde dinsdagavond in De Oranjewinter op de geruchten die een dag eerder naar bu ..."
+        },
+        {
+          "title": "Noa Vahle bevestigt eigen talkshow bij Talpa: ‘Het liefst morgen al’",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/12/noa-vahle-bevestigt-eigen-talkshow-bij-talpa-het-liefst-morgen-al/",
+          "publishedDate": "Wed, 23 Dec 2026 00:30:00 GMT",
+          "description": "De carri&#232;re van Noa Vahle zit dankzij oom John de Mol in een stroomversnelling. De bekendste nepobaby van het Nederlandse sportjournalistieke wereldje bevestigt dat ze een pilot voor een eigen talksho ..."
+        },
+        {
+          "title": "Noa Vahle gaat mogelijk nieuwe talkshow presenteren",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/entertainment/noa-vahle-gaat-mogelijk-nieuwe-talkshow-presenteren",
+          "publishedDate": "Tue, 22 Dec 2026 12:02:00 GMT",
+          "description": "Noa Vahle gaat mogelijk een nieuwe talkshow presenteren. Zender Veronica werkt op dit moment samen met Ziggo Sport aan een nieuw praatprogramma, &quot;waarin sport in de breedste zin van het woord centraal ..."
+        },
+        {
+          "title": "Noa Vahle krijgt volgende cadeautje van oom John: ‘Eigen talkshow’",
+          "source": "Mediacourant",
+          "url": "https://www.mediacourant.nl/2026/12/noa-vahle-krijgt-volgende-cadeautje-van-oom-john-eigen-talkshow/",
+          "publishedDate": "Tue, 22 Dec 2026 07:45:00 GMT",
+          "description": "Bij de familie De Mol hoef je niet over een spetterende tv-persoonlijkheid te beschikken om in aanmerking te komen voor een eigen talkshow. Noa Vahle, het nichtje van de baas, heeft er een pilot voor ..."
+        },
+        {
+          "title": "Noa Vahle komt met bijzonder eerbetoon voor voetbalpersoon van het jaar",
+          "source": "FCUpdate.nl",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ronald-koeman-persoon-van-2026-gekozen-door-noa-vahle",
+          "publishedDate": "Tue, 22 Dec 2026 05:36:00 GMT",
+          "description": "Noa Vahle en H&#233;l&#232;ne Hendriks zijn het roerend eens: Ronald Koeman verdient alle lof voor hoe hij doorging tijdens het zware ziekbed van zijn vrouw Bartina."
+        },
+        {
+          "title": "Hendriks en Vahle wijzen Johan Derksen en Ronald Koeman aan als persoon van 2026",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/hendriks-en-vahle-wijzen-johan-derksen-en-ronald-koeman-aan-90941981",
+          "publishedDate": "Mon, 21 Dec 2026 15:10:00 GMT",
+          "description": "In HNM De Podcast nomineren H&#233;l&#232;ne Hendriks en Noa Vahle Johan Derksen en Ronald Koeman als persoon van 2026, om verschillende redenen."
+        },
+        {
+          "title": "Borsten Noa Vahle ‘hangen er helemaal uit’: “Bh volledig zichtbaar”",
+          "source": "Soccernews.nl",
+          "url": "https://www.soccernews.nl/news/borsten-noa-vahle-hangen-er-helemaal-uit-bh-volledig-zichtbaar/",
+          "publishedDate": "Fri, 18 Dec 2026 06:51:00 GMT",
+          "description": "Noa Vahle heeft recent een nogal ongemakkelijk moment gehad tijdens het maken van een foto met wat fans. Ze vertelt er in geuren en kleuren over aan ..."
         }
       ]
     }
