@@ -1,272 +1,65 @@
 {
-  "fetchedAt": "2026-12-29T10:19:11.350Z",
+  "fetchedAt": "2026-12-29T18:11:43.289Z",
   "trends": [
     {
-      "keyword": "rob de nijs",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Rob de Nijs wordt gemist, als persoon en als artiest",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2560112-rob-de-nijs-wordt-gemist-als-persoon-en-als-artiest",
-          "publishedDate": "Mon, 17 Mar 2025 11:41:00 GMT",
-          "description": "Het overlijden van Rob de Nijs maakt zoals te verwachten valt bij zo'n geliefde artiest veel los. In 2000 zei de zanger en acteur in een interview(opent in nieuw ..."
-        },
-        {
-          "title": "Ambitieuze Rob de Nijs-musical ‘Malle Babbe’ leeft vooral op in de tijdloze liedjes",
-          "source": "Volkskrant",
-          "url": "https://www.volkskrant.nl/theater/ambitieuze-rob-de-nijs-musical-malle-babbe-leeft-vooral-op-in-de-tijdloze-liedjes~b4237a11/",
-          "publishedDate": "Mon, 10 Feb 2025 04:06:00 GMT",
-          "description": "In het ‘Circus Rob de Nijs’ wandelen clowns rond, acrobaten maken flikflaks en een gehaaide spreekstalmeester heeft de leiding stevig in handen. In de circuspiste doemen sleutelfiguren uit het leven ..."
-        },
-        {
-          "title": "Rob de Nijs zong ‘Leonardo’, een pleidooi voor vrijheid",
-          "source": "Volkskrant",
-          "url": "https://www.volkskrant.nl/cultuur-media/rob-de-nijs-zong-leonardo-een-pleidooi-voor-vrijheid~b3e5abcb/",
-          "publishedDate": "Tue, 10 May 2022 05:55:00 GMT",
-          "description": "In november 1973 kregen Rob de Nijs en zijn vrouw Elly in hun nieuwbouwwoning in Hoogland (gemeente Amersfoort) bezoek van een brutale reporter van dagblad De Tijd, Jan Tromp. Er was een goede ..."
-        },
-        {
-          "title": "Rob de Nijs: ‘Er heeft altijd iets vreemds rond mij gehangen’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2020/11/04/rob-de-nijs-er-heeft-altijd-iets-vreemds-rond-mij-gehangen-a4018750",
-          "publishedDate": "Wed, 04 Nov 2020 08:23:00 GMT",
-          "description": "Vroeger, het was nog bij hun oude huis, kwamen er vaak fans aan het hek. Uren konden ze er staan, in de hoop op een glimp van de zanger. Of beter, een handtekening, een praatje. „Das war einmal”, zegt ..."
-        },
-        {
-          "title": "Gerard Stellaard, componist van grote hits Rob de Nijs, overleden",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/show/gerard-stellaard-componist-van-grote-hits-rob-de-nijs-overleden~ae30ffec/",
-          "publishedDate": "Mon, 28 Dec 2026 14:03:00 GMT",
-          "description": "Componist, producent en arrangeur Gerard Stellaard is zondag op 80-jarige leeftijd overleden. Dat heeft Belinda Meuldijk, met wie Stellaard tientallen jaren samenwerkte, maandag aan het ANP gemeld. De ..."
-        },
-        {
-          "title": "Joke Krommenhoek en Jet de Nijs vinden steun bij elkaar",
-          "source": "Weekblad Party",
-          "url": "https://weekbladparty.nl/joke-krommenhoek-en-jet-de-nijs-vinden-steun-bij-elkaar/",
-          "publishedDate": "Wed, 23 Dec 2026 10:00:00 GMT",
-          "description": "Joke Krommenhoek en Jet de Nijs weten als geen ander hoe het voelt om jarenlang voor hun grote liefde te zorgen en vervolgens afscheid van hem te moeten nemen. Sinds kort worden de weduwen van Koos Al ..."
-        },
-        {
-          "title": "Jet de Nijs over Het Waren 2 Fantastische Dagen-deelname: 'Wil dat Rob blijft leven'",
-          "source": "Shownieuws",
-          "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/jet-de-nijs-het-waren-2-fantastische-dagen-rob",
-          "publishedDate": "Tue, 22 Dec 2026 02:56:00 GMT",
-          "description": "Jet de Nijs vertelt bij Shownieuws waarom ze Robs nalatenschap levend wil houden en spreekt over haar verdriet en rouwproces na zijn overlijden."
-        },
-        {
-          "title": "Overlijden Rob de Nijs klap voor de Nederlandse muziek: ‘Ik zou geen zanger weten die zo goed was als hij’",
-          "source": "AD",
-          "url": "https://www.ad.nl/show/overlijden-rob-de-nijs-klap-voor-de-nederlandse-muziek-ik-zou-geen-zanger-weten-die-zo-goed-was-als-hij~a7796e79/",
-          "publishedDate": "Mon, 17 Mar 2025 11:25:00 GMT",
-          "description": "Met het overlijden van Rob de Nijs, thuis in Bennekom op 82-jarige leeftijd tussen zijn geliefden, is Nederland een groot zanger verloren. Iemand met een loopbaan van zestig jaar, die weliswaar niet ..."
-        },
-        {
-          "title": "Zanger Rob de Nijs overleden op 82-jarige leeftijd",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/show/zanger-rob-de-nijs-overleden-op-82-jarige-leeftijd~a4aa19a8/",
-          "publishedDate": "Mon, 17 Mar 2025 10:14:00 GMT",
-          "description": "De familie van De Nijs deelt: ‘In liefdevolle herinnering en met diepe bedroefdheid delen wij het overlijden van Rob de Nijs. Rob is op 82-jarige leeftijd thuis in Bennekom overleden in het bijzijn ..."
-        },
-        {
-          "title": "Rob de Nijs: Julius is de enige waar ik mij zorgen om maak, dat joch van acht jaar",
-          "source": "AD",
-          "url": "https://www.ad.nl/show/rob-de-nijs-julius-is-de-enige-waar-ik-mij-zorgen-om-maak-dat-joch-van-acht-jaar~ac5e788a/",
-          "publishedDate": "Wed, 04 Nov 2020 05:00:00 GMT",
-          "description": "Aan de receptie van Theater Cultura in Ede staat een man met een mondkapje tot ver over zijn grijze baard. ,,Moeten we dat hier ophouden?” vraagt Rob de Nijs aan de baliemedewerkster. Er is sprake van ..."
-        }
-      ]
-    },
-    {
-      "keyword": "bng bank",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Inlogproblemen bij meerdere banken, BNG meldt ‘security-incident’",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/29/inlogproblemen-bij-meerdere-banken-bng-meldt-security-incident-a4944795",
-          "publishedDate": "Tue, 29 Dec 2026 01:16:00 GMT",
-          "description": "Meerdere Nederlandse banken kampen sinds maandagavond met storingen in hun digitale omgeving. Bij BNG, de huisbank van onder meer gemeenten, provincies, woningcorporaties en zorginstellingen, is de di ..."
-        },
-        {
-          "title": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2645685-uitbetalen-uitkeringen-niet-mogelijk-door-beveiligingsincident-bij-bng-bank",
-          "publishedDate": "Mon, 28 Dec 2026 13:13:00 GMT",
-          "description": "Gemeenten die klant zijn bij BNG Bank kunnen geen uitkeringen of leefgeld uitbetalen. Oorzaak is een beveiligingsincident."
-        },
-        {
-          "title": "LIVE Cyberproblemen banken | Nederlanders krijgen geen leefgeld of uitkering door chaos bij banken: ‘We begrijpen dat u op uw geld rekent’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-nederlanders-krijgen-geen-leefgeld-of-uitkering-door-chaos-bij-banken-we-begrijpen-dat-u-op-uw-geld-rekent~ad49bec9/",
-          "publishedDate": "Mon, 28 Dec 2026 13:06:00 GMT",
-          "description": "Meerdere gemeenten melden problemen met het uitbetalen van uitkeringen aan inwoners door het beveiligingsincident bij BNG Bank. Deze bank verzorgt onder meer betalingen van Nederlandse gemeenten. Alme ..."
-        },
-        {
-          "title": "Drie banken getroffen door cyberincidenten",
-          "source": "ictmagazine.nl",
-          "url": "https://www.ictmagazine.nl/nieuws/drie-banken-getroffen-door-cyberincidenten/",
-          "publishedDate": "Tue, 29 Dec 2026 01:48:00 GMT",
-          "description": "Ayvens Bank en NIBC schakelen inloggen uit na verhoogde cyberactiviteit. Bij BNG Bank liggen gemeentelijke uitkeringen stil."
-        },
-        {
-          "title": "Beveiligingsincident bij bank gemeente Zwolle: komen uitkeringen en andere betalingen in gevaar?",
-          "source": "RTV Focus Zwolle",
-          "url": "https://www.rtvfocuszwolle.nl/bng-bank-beveiligingsincident-uitkeringen-zwolle/",
-          "publishedDate": "Tue, 29 Dec 2026 01:32:00 GMT",
-          "description": "BNG Bank kampt met een beveiligingsincident. Komen de Zwolse bijstandsuitkeringen op oudejaarsdag, het Oekra&#239;ense leefgeld en andere betalingen in gevaar?"
-        },
-        {
-          "title": "Drie banken kampen met storing: BNG Bank kan uitkeringen en leefgeld niet uitbetalen",
-          "source": "Metro",
-          "url": "https://www.metronieuws.nl/in-het-nieuws/binnenland/2026/12/drie-banken-kampen-met-storing-bng-bank-kan-uitkeringen-en-leefgeld-niet-uitbetalen/",
-          "publishedDate": "Tue, 29 Dec 2026 00:52:00 GMT",
-          "description": "Overigens is BNG Bank niet de enige bank in het land die kampt met problemen. Ook inloggen bij de banken Ayvens en NIBC is op het moment niet mogelijk. “Op dit moment is het door een storing helaas ..."
-        },
-        {
-          "title": "Inlogproblemen bij meerdere banken, uitkeringen van gemeenten vertraagd",
-          "source": "Hart van Nederland",
-          "url": "https://www.hartvannederland.nl/tech/storing/artikelen/inlogproblemen-meerdere-banken-uitkeringen-gemeenten-vertraagd",
-          "publishedDate": "Tue, 29 Dec 2026 00:08:00 GMT",
-          "description": "Bij verschillende banken in Nederland is het dinsdagochtend nog altijd niet mogelijk om in te loggen. Bij Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt en BNG Bank spreekt van een security-i ..."
-        },
-        {
-          "title": "Uitkeringen worden niet betaald door storing bij bank",
-          "source": "Rijnmond",
-          "url": "https://www.rijnmond.nl/nieuws/2307066/uitkeringen-worden-niet-betaald-door-storing-bij-bank",
-          "publishedDate": "Tue, 29 Dec 2026 00:04:00 GMT",
-          "description": "Inwoners van de Drechtsteden en Goeree-Overflakkee die op een uitkering wachten, krijgen hun geld later. De gemeente kan door een storing bij BNG Bank geen uitkeringen overmaken. Volgens de bank is he ..."
-        },
-        {
-          "title": "Storingen bij diverse Nederlandse banken, BNG meldt ‘beveiligingsincident’",
-          "source": "Het Financieele Dagblad",
-          "url": "https://fd.nl/bedrijfsleven/1623834/bng-bank-getroffen-door-beveiligingsincident-betalingen-deels-stilgelegd",
-          "publishedDate": "Mon, 28 Dec 2026 14:13:00 GMT",
-          "description": "Ook NIBC en Ayvens hebben digitale diensten moeten stilleggen. Volgens een ingewijde is er geen sprake van een hack."
-        },
-        {
-          "title": "Uitkeringen in Raalte komen later door problemen bij bank: ‘Begrijpen dat dit vervelend is’",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/raalte/uitkeringen-in-raalte-komen-later-door-problemen-bij-bank-begrijpen-dat-dit-vervelend-is~af63fa9c/",
-          "publishedDate": "Mon, 28 Dec 2026 13:05:00 GMT",
-          "description": "Grote problemen bij BNG Bank. Klanten kunnen er momenteel geen gebruik maken van de diensten door een veiligheidsincident. Dat kan flinke gevolgen hebben. In Raalte is de uitbetaling van de uitkeringe ..."
-        }
-      ]
-    },
-    {
-      "keyword": "toet buddenbruck",
-      "trafficLabel": "20K+",
-      "articles": [
-        {
-          "title": "Dochter familie Buddenbruck uit Een huis vol zwaargewond na ongeval",
-          "source": "RTL Nieuws &amp; Entertainment",
-          "url": "https://www.rtl.nl/boulevard/artikel/5672858/dochter-familie-buddenbruck-zwaargewond-na-ongeval",
-          "publishedDate": "Mon, 28 Dec 2026 03:34:00 GMT",
-          "description": "Toet, de dochter van de familie Buddenbruck uit Een Huis Vol, is ernstig gewond geraakt bij een verkeersongeval."
-        },
-        {
-          "title": "Dochter Buddenbruckjes lag twee weken in coma na zwaar ongeval in Landgraaf",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/dochter-buddenbruckjes-lag-twee-weken-in-coma-na-zwaar-91095322",
-          "publishedDate": "Mon, 28 Dec 2026 08:42:00 GMT",
-          "description": "De familie Buddenbruck, bekend van het televisieprogramma Een Huis Vol, zat in de auto die op 18 november van de weg raakte in Landgraaf."
-        },
-        {
-          "title": "Familie Buddenbruck opnieuw getekend na autonoor ongeluk",
-          "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/familie-buddenbruck-opnieuw-getekend-na-autonoor-ongeluk-91094683",
-          "publishedDate": "Mon, 28 Dec 2026 08:18:00 GMT",
-          "description": "De familie Buddenbruck, bekend van tv-programma Een Huis Vol, had op 18 november een ernstig autonoor ongeluk op de Euregioweg in Landgraaf."
-        },
-        {
-          "title": "Thaila uit Een Huis Vol doorbreekt de stilte na ernstig ongeluk met vier van haar kinderen",
-          "source": "Mamaplaats on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/thaila-uit-een-huis-vol-doorbreekt-de-stilte-na-ernstig-ongeluk-met-vier-van-haar-kinderen/ar-AA2ku7Sv",
-          "publishedDate": "Mon, 28 Dec 2026 07:09:26 GMT",
-          "description": "Beeld: Instagram – buddenbruckjes Verdrietig nieuws van de familie Buddenbruck, bekend van Een Huis Vol. Moeder Thaila ..."
-        },
-        {
-          "title": "9-jarige dochter van familie Buddenbruck, bekend van Een huis vol, zwaargewond na ongeval",
-          "source": "BN DeStem",
-          "url": "https://www.bndestem.nl/show/9-jarige-dochter-van-familie-buddenbruck-bekend-van-een-huis-vol-zwaargewond-na-ongeval~a7e49547/",
-          "publishedDate": "Mon, 28 Dec 2026 06:46:00 GMT",
-          "description": "De familie Buddenbruck, bekend van Een huis vol, heeft heftige weken achter de rug. Dochter Sha&#235;lle, die de bijnaam Toet heeft, is bij een ongeval zwaargewond geraakt en is twee weken in een kunstmati ..."
-        },
-        {
-          "title": "Zware tijd voor familie Buddenbruck uit Een Huis Vol: dochter lag twee weken in coma",
-          "source": "tvgids",
-          "url": "https://www.tvgids.nl/nieuws/reality/zware-tijd-voor-familie-buddenbruck-uit-een-huis-vol-dochter-lag-twee-weken-in-coma",
-          "publishedDate": "Mon, 28 Dec 2026 06:03:00 GMT",
-          "description": "De familie Buddenbruck, bekend van Een Huis Vol, heeft heftige weken achter de rug. Dochter Sha&#235;lle, die de bijnaam Toet heeft, is bij een ongeval zwaargewond geraakt en is twee weken in een ..."
-        },
-        {
-          "title": "Thaila Buddenbruck over zwaar ongeluk met dochter Toet: ‘Mijzelf zwaar verweten’",
-          "source": "Kek Mama",
-          "url": "https://www.kekmama.nl/artikel/nieuws/ongeluk-familie-buddenbruck",
-          "publishedDate": "Mon, 28 Dec 2026 05:27:00 GMT",
-          "description": "Het nieuws over het ongeluk van de familie Buddenbruck deelt Thaila maandag op Instagram. In oktober werd ze nog voor de tweede keer oma, toen kleindochter Minah werd geboren. Een maand later lag haar ..."
-        },
-        {
-          "title": "Zware tijd voor familie Buddenbruck uit Een huis vol: dochter Toet (9) zwaargewond na ongeluk",
-          "source": "Weekend Online",
-          "url": "https://www.weekend-online.nl/tv-programma/buddenbruck-een-huis-vol-toet/",
-          "publishedDate": "Mon, 28 Dec 2026 04:48:00 GMT",
-          "description": "De familie Buddenbruck, bekend van Een huis vol, heeft een onzekere en zware periode achter de rug. Dochter Sha&#235;lle, die thuis Toet wordt genoemd, raakte zwaargewond bij een ongeluk."
-        },
-        {
-          "title": "Familie Buddenbruck uit Een huis vol deelt verrassend nieuws: 'We gaan misschien toch terug'",
-          "source": "MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/familie-buddenbruck-uit-een-huis-vol-deelt-verrassend-nieuws-we-gaan-misschien-toch-terug/ar-AA2dyYQp",
-          "publishedDate": "Sun, 04 Oct 2026 13:00:00 GMT",
-          "description": "Verhuizen met een groot gezin is al een onderneming op zich, maar de familie Buddenbruck pakt het gewoon aan alsof het niets is. Waar andere ouders al zweten bij het vooruitzicht van &#233;&#233;n verhuisdoos, ..."
-        },
-        {
-          "title": "Familie Buddenbruck uit Een Huis Vol getroffen door de waterpokken",
-          "source": "lovereality",
-          "url": "https://lovereality.nl/familie-buddenbruck-uit-een-huis-vol-getroffen-door-de-waterpokken/",
-          "publishedDate": "Mon, 27 Mar 2023 01:51:00 GMT",
-          "description": "Het zit de familie Buddenbruck even niet mee. Het gezin is getroffen door de waterpokken en met name dochter Sha&#235;lle, beter bekend als Toetie, heeft veel last ervan. Thaila deelt op haar Instagram ..."
-        }
-      ]
-    },
-    {
       "keyword": "bank",
-      "trafficLabel": "10K+",
+      "trafficLabel": "50K+",
       "articles": [
         {
-          "title": "Drie Nederlandse banken offline: ‘Weet zeker dat bij alle banken nu de rook uit de computers komt’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/economie/drie-nederlandse-banken-offline-weet-zeker-dat-bij-alle-banken-nu-de-rook-uit-de-computers-komt~a7a63885/",
-          "publishedDate": "Tue, 29 Dec 2026 02:11:00 GMT",
-          "description": "Na Portugal en Belgi&#235; is ook Nederland aan de beurt: drie banken zijn tijdelijk offline door een veiligheidsincident. Hoe groot is dit en hoe veilig is mijn geld? Economieverslaggever Saskia van Westh ..."
-        },
-        {
-          "title": "Onrust bij banken door cyberincident: ‘We kunnen geen betalingen uitvoeren, zoals uitkeringen’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/tech/onrust-bij-banken-door-cyberincident-we-kunnen-geen-betalingen-uitvoeren-zoals-uitkeringen~ab552c1b/",
-          "publishedDate": "Tue, 29 Dec 2026 00:47:00 GMT",
-          "description": "Het is dinsdagochtend nog steeds niet mogelijk om bij verschillende banken in te loggen. Bij Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt om veiligheidsredenen en BNG Bank spreekt van een s ..."
-        },
-        {
-          "title": "Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens en NIBC",
-          "source": "NOS",
-          "url": "https://nos.nl/artikel/2645693-drie-banken-kampen-met-problemen-verhoogde-cyberactiviteit-bij-ayvens-en-nibc",
-          "publishedDate": "Mon, 28 Dec 2026 15:37:00 GMT",
-          "description": "Bij drie Nederlandse banken zijn afgelopen dag problemen ontstaan rond de beveiliging. Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is er &quot;verhoogde cyberactiviteit ..."
-        },
-        {
-          "title": "De Rabobank wil woningnood bestrijden. Maar wat kan (en wil) een bank doen?",
+          "title": "Aan het eind van een jaar vol cyberincidenten zijn nu banken aan de beurt",
           "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/17/de-rabobank-wil-woningnood-bestrijden-maar-wat-kan-en-wil-een-bank-doen-a4943851",
-          "publishedDate": "Thu, 17 Dec 2026 03:00:00 GMT",
-          "description": "Woningmarkt: Rabobank wil best wat meer risico lopen om Nederlanders aan een betaalbaar huis te helpen. Maar de bank is er ook weer niet „om kerstman te spelen”, zegt bestuurder Carlo van Kemenade. In ..."
+          "url": "https://www.nrc.nl/nieuws/2026/12/29/aan-het-eind-van-eenjaar-vol-cyberincidentenzijn-nu-banken-aan-de-beurt-a4944824",
+          "publishedDate": "Tue, 29 Dec 2026 08:59:00 GMT",
+          "description": "Internetbankieren: Bij meerdere banken is het sinds maandag niet meer mogelijk via internet te bankieren, wegens problemen rond de veiligheid. Vooral gemeenten hebben er last van. Wat is er aan de han ..."
         },
         {
-          "title": "Veel Nederlanders blijven plakken bij hun bank: zo haal je meer uit je spaargeld",
-          "source": "BNNVARA",
-          "url": "https://www.bnnvara.nl/kassa/artikelen/veel-nederlanders-blijven-plakken-bij-hun-bank-zo-haal-je-meer-uit-je-spaargeld",
-          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "description": "Je spaarrekening: niet het meest sexy onderwerp om over te hebben, maar zeker niet onbelangrijk. Nederlanders laten jaarlijks miljarden euro's aan spaarrente liggen. Veel mensen hebben hun spaarrekeni ..."
+          "title": "Storing bij drie banken raakt spaarders en gemeenten: vier vragen en antwoorden",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2645777-storing-bij-drie-banken-raakt-spaarders-en-gemeenten-vier-vragen-en-antwoorden",
+          "publishedDate": "Tue, 29 Dec 2026 08:50:00 GMT",
+          "description": "Doordat BNG de systemen tijdelijk heeft uitgeschakeld, moeten gemeenten op zoek naar andere manieren om leefgeld uit te betalen."
+        },
+        {
+          "title": "LIVE Cyberproblemen banken | Vijfde Nederlandse bank neemt maatregelen, ‘maken allemaal gebruik van internationaal softwaresysteem JBoss’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/binnenland/live-cyberproblemen-banken-vijfde-nederlandse-bank-neemt-maatregelen-maken-allemaal-gebruik-van-internationaal-softwaresysteem-jboss~ad49bec9/",
+          "publishedDate": "Tue, 29 Dec 2026 08:10:00 GMT",
+          "description": "Na de cyberproblemen bij BNG, Ayvens en NIBC hebben ook de Waterschapsbank en InsingerGilissen maatregelen genomen en hun online betaalsystemen uit de lucht gehaald. Volg hier alle ontwikkelingen in o ..."
+        },
+        {
+          "title": "Storing bij BNG Bank raakt ook woningcorporaties en armoedehulp",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/tech/6421264/storing-bij-bng-bank-raakt-ook-woningcorporaties-en-armoedehulp.html",
+          "publishedDate": "Tue, 29 Dec 2026 06:58:00 GMT",
+          "description": "De gevolgen van de storing bij BNG Bank worden steeds duidelijker. Niet alleen gemeenten hebben problemen met betalingen, ook sommige woningcorporaties kunnen hun rekeningen niet voldoen. Daarnaast ma ..."
+        },
+        {
+          "title": "BNG-bank maakt melding van security-incident bij AP • Schuldhulpverleners vragen om coulance voor cli&#235;nten",
+          "source": "NOS",
+          "url": "https://nos.nl/liveblog/2645724-bng-bank-maakt-melding-van-security-incident-bij-ap-schuldhulpverleners-vragen-om-coulance-voor-clienten",
+          "publishedDate": "Tue, 29 Dec 2026 02:32:00 GMT",
+          "description": "Ook BNG Bank kampt met een &quot;beveiligingsincident&quot;. Deze bank heeft geen particuliere klanten, maar wordt door onder meer gemeenten gebruikt. Daardoor kunnen gemeenten die klant zijn geen uitkeringen ..."
+        },
+        {
+          "title": "Inloggen bij meerdere banken niet mogelijk door cyberincidenten",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/economie/6421216/inloggen-bij-meerdere-banken-niet-mogelijk-door-cyberincidenten.html",
+          "publishedDate": "Tue, 29 Dec 2026 01:08:00 GMT",
+          "description": "Klanten van verschillende banken kunnen nog altijd niet inloggen vanwege storingen. BNG Bank verwacht dat de problemen dinsdag nog niet kunnen worden opgelost. Ook NIBC en Ayvens Bank hebben uit voorz ..."
+        },
+        {
+          "title": "Meerdere gemeenten later met uitbetalen uitkering door beveiligingsprobleem bij banken",
+          "source": "RTL Nieuws (NL) on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/ayvens-bank-zet-inloggen-uit-door-verhoogde-cyberactiviteit/ar-AA2kw9vh",
+          "publishedDate": "Mon, 28 Dec 2026 22:03:58 GMT",
+          "description": "Zeker in zeven gemeenten worden uitkeringen later uitbetaald dan normaal. Dat komt door een 'security-incident' bij BNG Bank, de bank waarmee gemeenten uitkeringen overmaken. Ook twee andere banken he ..."
+        },
+        {
+          "title": "Cyberincident bij banken: dit gebeurt er met je saldo en spaargeld",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/economie/cyberincident-bij-banken-dit-gebeurt-er-met-je-saldo-en-spaargeld~a354e940/",
+          "publishedDate": "Mon, 28 Dec 2026 20:52:00 GMT",
+          "description": "Meerdere banken hebben dinsdag hun systemen geheel of deels uitgezet na signalen van een cyberdreiging. Daardoor kunnen klanten soms niet bij hun geld en krijgen sommige mensen hun uitkering of leefge ..."
         },
         {
           "title": "Nederlandse Bregje de Best wordt cfo van grootste bank ter wereld",
@@ -276,11 +69,80 @@
           "description": "Een flink aantal Nederlanders heeft de afgelopen decennia in New York en Londen bloeiende carri&#232;res gemaakt bij grote Amerikaanse banken. Maar tot de absolute toplaag doordringen is een zeldzaamheid."
         },
         {
-          "title": "Eric Pulinx volgt Dirk Wouters op als CEO van Bank Van Breda",
-          "source": "Trends",
-          "url": "https://trends.knack.be/ondernemen/eric-pulinx-volgt-dirk-wouters-op-als-ceo-van-bank-van-breda/",
-          "publishedDate": "Mon, 16 Nov 2026 10:34:00 GMT",
-          "description": "Onder voorbehoud van goedkeuring door de Nationale Bank van Belgi&#235; zal Eric Pulinx op 1 februari 2027 zijn mandaat bij Bank van Breda opnemen. De ..."
+          "title": "Klanten Ayvens kunnen niet bij spaargeld door 'cyberactiviteit' - update 2",
+          "source": "Tweakers",
+          "url": "https://tweakers.net/nieuws/255984/klanten-ayvens-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html",
+          "publishedDate": "Tue, 29 Dec 2026 01:56:00 GMT",
+          "description": "Ayvens Bank, NIBC en BNG Bank hebben last van technische problemen. Daardoor kunnen klanten van de eerste twee banken onder meer niet bij hun spaarrekening. Ook is het niet mogelijk een nieuwe spaarre ..."
+        }
+      ]
+    },
+    {
+      "keyword": "banken gehackt",
+      "trafficLabel": "50K+",
+      "articles": [
+        {
+          "title": "Drie Nederlandse banken offline: ‘Weet zeker dat bij alle banken nu de rook uit de computers komt’",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/economie/drie-nederlandse-banken-offline-weet-zeker-dat-bij-alle-banken-nu-de-rook-uit-de-computers-komt~a7a63885/",
+          "publishedDate": "Tue, 29 Dec 2026 06:35:00 GMT",
+          "description": "Na Portugal en Belgi&#235; is ook Nederland aan de beurt: drie banken zijn tijdelijk offline door een veiligheidsincident. Hoe groot is dit en hoe veilig is mijn geld? Economieverslaggever Saskia van Westh ..."
+        },
+        {
+          "title": "Banken op slot vanwege cyberincident: 'Je kan maar beter ingrijpen'",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673047/banken-cyberincident-veiligheid-geld",
+          "publishedDate": "Tue, 29 Dec 2026 04:33:00 GMT",
+          "description": "Klanten van drie Nederlandse banken kunnen tijdelijk niet bij alle diensten terecht vanwege een beveiligingsincident. Uit voorzorg is een deel van hun systemen buiten gebruik gesteld. Volgens cybersec ..."
+        },
+        {
+          "title": "Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens en NIBC",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2645693-drie-banken-kampen-met-problemen-verhoogde-cyberactiviteit-bij-ayvens-en-nibc",
+          "publishedDate": "Mon, 28 Dec 2026 15:37:00 GMT",
+          "description": "Bij drie Nederlandse banken zijn afgelopen dag problemen ontstaan rond de beveiliging. Ayvens Bank en NIBC hebben allebei te maken met &quot;verhoogde cyberactiviteit&quot;. Als gevolg daarvan is besloten om ..."
+        },
+        {
+          "title": "Live: BNG Bank blijft ook dinsdag onbereikbaar door beveiligingsincident",
+          "source": "Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/live-bng-bank-blijft-ook-dinsdag-onbereikbaar-door-beveiligingsincident~bf4d80f7/",
+          "publishedDate": "Mon, 14 Dec 2026 01:16:00 GMT",
+          "description": "De systemen van BNG Bank, de bank die onder meer de betalingen van gemeenten verzorgt, zijn ook vandaag nog onbereikbaar. Dat schrijft de bank op de website. BNG haalde de klantsystemen gisteren uit ..."
+        },
+        {
+          "title": "Enkele banken op slot door 'cyberincident': zo veilig is ons geld (bij andere banken)",
+          "source": "EenVandaag",
+          "url": "https://eenvandaag.avrotros.nl/artikelen/enkele-banken-op-slot-door-cyberincident-zo-veilig-is-ons-geld-bij-andere-banken-165768",
+          "publishedDate": "Tue, 29 Dec 2026 09:26:00 GMT",
+          "description": "Drie verschillende banken zijn tegelijkertijd onbereikbaar voor klanten, met alle gevolgen van dien. Het roept de vraag op: is het geld bij banken nog wel ..."
+        },
+        {
+          "title": "Verschillende Belgische banken uit voorzorg offline, ook inlogproblemen bij twee Nederlandse banken",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/binnenland/verschillende-belgische-banken-uit-voorzorg-offline-ook-inlogproblemen-bij-twee-nederlandse-banken~a2c440ea/",
+          "publishedDate": "Tue, 29 Dec 2026 06:38:00 GMT",
+          "description": "Van Bpost en de supermarkten tot onze universiteiten en de banken: het lijstje van cyberaanvallen in ons land - en ver daarbuiten - dikt steeds verder aan. Volg alle updates in onze liveblog."
+        },
+        {
+          "title": "Banken halen systemen offline na cyberdreiging: wat betekent dit voor jou?",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/banken-halen-systemen-offline-na-cyberdreiging-wat-betekent-dit-voor-jou",
+          "publishedDate": "Tue, 29 Dec 2026 06:18:00 GMT",
+          "description": "Ayvens, BNG en NIBC hebben hun systemen uit voorzorg offline gehaald, en inloggen lukt niet. Wat is er aan de hand en wat kun je doen?"
+        },
+        {
+          "title": "Nederlandse banken getroffen door cyberincidenten: wat kunnen we leren van Bitcoin?",
+          "source": "BLOX",
+          "url": "https://nieuws.btcdirect.eu/nederlandse-banken-getroffen-door-cyberincidenten-wat-kunnen-we-leren-van-bitcoin/",
+          "publishedDate": "Tue, 29 Dec 2026 03:50:00 GMT",
+          "description": "Een beveiligingsincident bij BNG Bank legt uitkeringen van gemeenten stil. Wat laat dit zien over onze afhankelijkheid van centrale systemen, en wat is het Bitcoin-perspectief, inclusief de risico's v ..."
+        },
+        {
+          "title": "Ook banken blijven niet gespaard van cyberdreiging: &quot;Spreid je geld over verschillende banken en haal wat cash in huis&quot;",
+          "source": "VRT on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/ook-banken-blijven-niet-gespaard-van-cyberdreiging-spreid-je-geld-over-verschillende-banken-en-haal-wat-cash-in-huis/ar-AA2kptdW",
+          "publishedDate": "Sun, 27 Dec 2026 01:10:58 GMT",
+          "description": "De banken Van Breda en Delen schakelden de afgelopen dagen tijdelijk hun website en app uit. Ook Bank Nagelmackers is momenteel offline. Nu cyberaanvallen overal toenemen, blijven ook banken niet buit ..."
         },
         {
           "title": "Hackers vallen Franse bank aan, mogelijk miljoenen gestolen",
@@ -288,392 +150,468 @@
           "url": "https://www.rtl.nl/nieuws/economie/artikel/5662945/franse-bank-getroffen-door-cyberaanval",
           "publishedDate": "Wed, 04 Nov 2026 07:32:00 GMT",
           "description": "Hackers zouden het gestolen bedrag hebben doorgesluisd naar verschillende rekeningen op cryptobeurzen, staat in het X-bericht van journalist Gr&#233;gory Raymond van Le T&#233;l&#233;gramme. Een anonieme bron ..."
-        },
-        {
-          "title": "Bankfraude: de bank moet het slachtoffer eerst terugbetalen",
-          "source": "Testaankoop",
-          "url": "https://www.test-aankoop.be/hightech/phishing/nieuws/bankfraude-terugbetaling-grove-nalatigheid",
-          "publishedDate": "Thu, 15 Oct 2026 07:38:00 GMT",
-          "description": "Dit is een belangrijke verduidelijking voor slachtoffers van bankfraude. In een arrest van 15 oktober 2026 bevestigt het Hof van Justitie van de Europese Unie dat banken niet-toegestane ..."
         }
       ]
     },
     {
-      "keyword": "sparen",
-      "trafficLabel": "10K+",
+      "keyword": "pensioenfonds",
+      "trafficLabel": "20K+",
       "articles": [
         {
-          "title": "Veel Nederlanders blijven plakken bij hun bank: zo haal je meer uit je spaargeld",
-          "source": "BNNVARA",
-          "url": "https://www.bnnvara.nl/kassa/artikelen/veel-nederlanders-blijven-plakken-bij-hun-bank-zo-haal-je-meer-uit-je-spaargeld",
-          "publishedDate": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "description": "Je spaarrekening: niet het meest sexy onderwerp om over te hebben, maar zeker niet onbelangrijk. Nederlanders laten jaarlijks miljarden euro's aan spaarrente liggen. Veel mensen hebben hun spaarrekeni ..."
-        },
-        {
-          "title": "ABN AMRO verhoogt spaarrente, vooral wie spaargeld vastzet krijgt meer",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/economie/6419508/abn-amro-verhoogt-spaarrente-vooral-wie-spaargeld-vastzet-krijgt-meer.html",
-          "publishedDate": "Fri, 11 Dec 2026 01:05:00 GMT",
-          "description": "ABN AMRO verhoogt vrijdag de rente op een groot deel van de spaarproducten, meldt de bank vrijdag. De grootste stijging is er voor spaardeposito's met een looptijd van zes maanden tot een jaar."
-        },
-        {
-          "title": "Sparen in de supermarkt: hoeveel levert dat op?",
-          "source": "Consumentenbond",
-          "url": "https://www.consumentenbond.nl/acties-claims/nieuws/2026/spaarzegels-supermarkten",
-          "publishedDate": "Mon, 21 Dec 2026 18:01:00 GMT",
-          "description": "Nederlanders zijn dol op sparen. Niet alleen op een spaarrekening, maar ook zegels bij supermarkten. Hoeveel levert dat eigenlijk op?"
-        },
-        {
-          "title": "Waarom sparen sommige mensen moeiteloos en anderen helemaal niet?",
-          "source": "Welingelichte Kringen",
-          "url": "https://www.welingelichtekringen.nl/partnerposting/waarom-sparen-sommige-mensen-moeiteloos-en-anderen-helemaal-niet",
-          "publishedDate": "Mon, 21 Dec 2026 04:13:00 GMT",
-          "description": "Stel dat je besluit elke maand €100 te sparen. Je vergelijkt de actuele spaarrentes, opent een rekening en wilt de eerste €100 overmaken. In de bankapp staat bij ‘frequentie’ al ‘eenmalig’ ingevuld. L ..."
-        },
-        {
-          "title": "Hoeveel geld sparen ouders gemiddeld per maand voor hun kind?",
-          "source": "BabyBytes on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/hoeveel-geld-sparen-ouders-gemiddeld-per-maand-voor-hun-kind/ar-AA2jPPup",
-          "publishedDate": "Fri, 18 Dec 2026 00:10:00 GMT",
-          "description": "Een tientje per maand of de volledige kinderbijslag? Zoveel geld sparen andere ouders voor hun kind en zo loopt dat bedrag op in 18 jaar."
-        },
-        {
-          "title": "Groen sparen wordt fiscaal minder aantrekkelijk: dit verandert er in 2027",
-          "source": "duurzaam-beleggen",
-          "url": "https://www.duurzaam-beleggen.nl/2026/09/15/groen-sparen-wordt-fiscaal-minder-aantrekkelijk-dit-verandert-er-in-2027/",
-          "publishedDate": "Tue, 15 Sep 2026 06:09:00 GMT",
-          "description": "Als je groen of duurzaam spaart, gebruikt de bank je spaargeld om duurzame projecten te financieren. Daarmee levert je spaargeld een positieve bijdrage aan de maatschappij. Maar het belastingvoordeel ..."
-        },
-        {
-          "title": "Groen sparen en beleggen met fiscaal voordeel vrijwel voorbij",
-          "source": "financialfocus.abnamro.nl",
-          "url": "https://financialfocus.abnamro.nl/duurzaam-en-maatschappij/groen-sparen-en-beleggen-met-fiscaal-voordeel-vrijwel-voorbij/",
-          "publishedDate": "Mon, 02 Feb 2026 06:25:00 GMT",
-          "description": "Wanneer u groen belegt of spaart; investeert u in fondsen of bij banken die zich richten op duurzame projecten. Dit kunnen zowel internationale als nationale initiatieven zijn die bijdragen aan ..."
-        },
-        {
-          "title": "Sparen vs beleggen - wat is het verschil?",
-          "source": "home",
-          "url": "https://www.home.saxo/nl-be/learn/guides/autoinvest/sparen-vs-beleggen",
-          "publishedDate": "Thu, 02 Oct 2025 00:40:00 GMT",
-          "description": "Samenvatting: Sparen biedt zekerheid, terwijl beleggen de kans biedt op hogere rendementen. Dit artikel verkent het verschil tussen sparen en beleggen, de voor- en nadelen van beide strategie&#235;n en ..."
-        },
-        {
-          "title": "Groen sparen en beleggen met fiscaal voordeel in 2026",
-          "source": "financialfocus.abnamro.nl",
-          "url": "https://financialfocus.abnamro.nl/beleggen/forse-versobering-van-fiscale-voordelen-voor-groen-sparen-in-2025/",
-          "publishedDate": "Tue, 30 Sep 2025 05:08:00 GMT",
-          "description": "Wanneer u groen belegt of spaart; investeert u in fondsen of bij banken die zich richten op duurzame projecten. Dit kunnen zowel internationale als nationale initiatieven zijn die bijdragen aan ..."
-        },
-        {
-          "title": "Honderd weken verlof sparen: hoe regel je dat?",
-          "source": "pwnet",
-          "url": "https://www.pwnet.nl/38774/honderd-weken-verlof-sparen-hoe-regel-je-dat",
-          "publishedDate": "Wed, 28 Jul 2021 03:43:00 GMT",
-          "description": "Sinds 1 januari van dit jaar kunnen werknemers geen 50 weken, maar 100 weken fiscaal vriendelijk verlof sparen. Dit is een gevolg van de 'Wet bedrag ineens, RVU en verlofsparen' die op 14 januari door ..."
-        }
-      ]
-    },
-    {
-      "keyword": "a59",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Vrouw die overleed na aanrijding op A59 was slachtoffer van noodlottig ongeval",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/brabant/vrouw-die-overleed-na-aanrijding-op-a59-was-slachtoffer-van-noodlottig-ongeval~a284498c/",
-          "publishedDate": "Mon, 28 Dec 2026 09:09:00 GMT",
-          "description": "Het dodelijke ongeval op de A59 bij Vlijmen, waarbij zondagavond een vrouw om het leven kwam, was volgens de politie een noodlottig ongeval. Dit laat een woordvoerder van de politie maandagmiddag wete ..."
-        },
-        {
-          "title": "Dodelijke aanrijding op de A59 was noodlottig ongeluk",
-          "source": "heusden.nieuws",
-          "url": "https://heusden.nieuws.nl/112/dodelijke-aanrijding-op-de-a59-was-noodlottig-ongeluk",
-          "publishedDate": "Mon, 28 Dec 2026 08:30:00 GMT",
-          "description": "Het dodelijke ongeval waarbij zondagavond op de A59 bij Vlijmen een vrouw om het leven kwam, was volgens de politie een noodlottig ongeval.&#160; De politie onderzoekt nog steeds hoe de vrouw op de snelweg ..."
-        },
-        {
-          "title": "Voetgangster overleden na aanrijding op A59 bij Vlijmen",
-          "source": "actueel365.nl",
-          "url": "https://actueel365.nl/voetgangster-overleden-aanrijding-a59-vlijmen",
-          "publishedDate": "Sun, 27 Dec 2026 20:17:00 GMT",
-          "description": "Een vrouw die zondagavond op de A59 bij het Brabantse Vlijmen liep, is om het leven gekomen nadat ze door een auto werd aangereden. Waarom de vrouw zich op ..."
-        },
-        {
-          "title": "Voetganger omgekomen door aanrijding op A59 bij Vlijmen",
-          "source": "Reformatorisch Dagblad",
-          "url": "https://www.rd.nl/a/voetganger-omgekomen-door-aanrijding-op-a59-bij-vlijmen",
-          "publishedDate": "Sun, 27 Dec 2026 17:04:00 GMT",
-          "description": "Een persoon die zondagavond over de A59 liep bij het Brabantse Vlijmen, is door een auto aangereden, met fatale gevolgen. „De voetganger is nog gereanimeerd, maar heeft het ongeval niet overleefd”, la ..."
-        },
-        {
-          "title": "Voetgangster overleden bij botsing met auto op snelweg A59 bij Vlijmen",
-          "source": "De Stentor",
-          "url": "https://www.destentor.nl/binnenland/voetgangster-overleden-bij-botsing-met-auto-op-snelweg-a59-bij-vlijmen~ad186be3/",
-          "publishedDate": "Sun, 27 Dec 2026 12:14:00 GMT",
-          "description": "Een vrouw is zondagavond om het leven gekomen bij een ongeval op de A59 bij Vlijmen. Het slachtoffer liep om onduidelijke reden op de weg en werd aangereden door een auto."
-        },
-        {
-          "title": "Voetgangster overleden op de A59 bij Vlijmen",
-          "source": "heusden.nieuws",
-          "url": "https://heusden.nieuws.nl/112/voetgangster-overleden-op-de-a59-bij-vlijmen",
-          "publishedDate": "Sun, 27 Dec 2026 11:33:00 GMT",
-          "description": "Bij een ongeval op de A59 bij Vlijmen is zondagavond een vrouw om het leven gekomen. Het slachtoffer liep nog om onduidelijke reden op de weg en werd op de A59 aangereden door een auto. Twee ambulance ..."
-        },
-        {
-          "title": "Voetgangster overleden bij botsing met auto op de A59 bij Vlijmen",
-          "source": "De Gelderlander",
-          "url": "https://www.gelderlander.nl/brabant/voetgangster-overleden-bij-botsing-met-auto-op-de-a59-bij-vlijmen~ad186be3/",
-          "publishedDate": "Sun, 27 Dec 2026 00:50:00 GMT",
-          "description": "Een vrouw is zondagavond om het leven gekomen bij een ongeval op de A59 bij Vlijmen. Het slachtoffer liep om onduidelijke reden op de weg en werd aangereden door een auto."
-        },
-        {
-          "title": "Veel schade na ongeluk met drie auto's op A59 bij Raamsdonksveer",
+          "title": "Pensioenverhogingen per 2027: grote verschillen tussen fondsen en valkuilen",
           "source": "nl.headtopics.com",
-          "url": "https://nl.headtopics.com/news/veel-schade-na-ongeluk-met-drie-auto-s-op-a59-bij-90910663",
-          "publishedDate": "Sun, 20 Dec 2026 14:13:00 GMT",
-          "description": "Op de A59 bij knooppunt Hooipolder is zondagavond een ongeluk met drie auto's gebeurd. De schade is groot, maar alle betrokkenen zijn aanspreekbaar, meldt de politie."
+          "url": "https://nl.headtopics.com/news/pensioenverhogingen-per-2027-grote-verschillen-tussen-fondsen-en-valkuilen-91116697",
+          "publishedDate": "Tue, 29 Dec 2026 05:37:00 GMT",
+          "description": "Vanaf 2027 verhogen verschillende pensioenfondsen de uitkeringen van gepensioneerden, maar de stijgingen verschillen sterk."
         },
         {
-          "title": "Slachtafval valt van vrachtwagen en laat spoor achter op A59 bij Oss, weg weer open na verwijderen vet uit asfalt",
-          "source": "Brabants Dagblad",
-          "url": "https://www.bd.nl/112-nieuws-oss/slachtafval-valt-van-vrachtwagen-en-laat-spoor-achter-op-a59-bij-oss-weg-weer-open-na-verwijderen-vet-uit-asfalt~adcffbcb/",
-          "publishedDate": "Tue, 15 Dec 2026 13:27:00 GMT",
-          "description": "Een vrachtwagen heeft dinsdagmiddag een flinke hoeveelheid slachtafval verloren op de A59 bij Oss. Vlak voor de afrit kwam een deel van de lading op het wegdek en op de cabine van de truck terecht."
+          "title": "Deze gepensioneerden bij elf fondsen krijgen vanaf januari definitief meer pensioen",
+          "source": "HomeFinance",
+          "url": "https://www.homefinance.nl/nieuws-blog/2026/deze-gepensioneerden-bij-elf-fondsen-krijgen-vanaf-januari-definitief-meer-pensioen-301972/",
+          "publishedDate": "Tue, 29 Dec 2026 03:57:00 GMT",
+          "description": "Eind november hadden elf van 33 gevolgde pensioenfondsen hun verhoging per 1 januari 2027 bevestigd. Gepensioneerden bij die fondsen krijgen er dus geld bij, al verschilt de stijging flink."
         },
         {
-          "title": "Bestuurder bestelbus zwaargewond bij ernstig ongeval op A59",
-          "source": "Oosterhout Nieuws",
-          "url": "https://oosterhout.nieuws.nl/112/bestuurder-bestelbus-zwaargewond-bij-ernstig-ongeval-op-a59",
-          "publishedDate": "Thu, 19 Nov 2026 06:17:00 GMT",
-          "description": "Op de A59 bij knooppunt Hooipolder is donderdagmiddag een ernstig ongeval gebeurd tussen een bestelbus en een vrachtwagen."
-        }
-      ]
-    },
-    {
-      "keyword": "hackers iphone",
-      "trafficLabel": "10K+",
-      "articles": [
-        {
-          "title": "Hackers maken al misbruik van Apple-lek, update je iPhone en iPad zo snel mogelijk",
-          "source": "nl24",
-          "url": "https://nl24.nu/artikel/hackers-maken-al-misbruik-van-apple-lek-update-je-iphone-en-ipad-zo-snel-mogelijk",
-          "publishedDate": "Sun, 27 Dec 2026 16:00:00 GMT",
-          "description": "NEDERLAND - Wie het installeren van de nieuwste update voor zijn iPhone of iPad steeds uitstelt, doet er verstandig aan daar vandaag nog even voor te gaan zitten. In de software van Apple zijn drie be ..."
+          "title": "Voor deze gepensioneerden was half december de indexatie voor januari nog onbekend",
+          "source": "HomeFinance",
+          "url": "https://www.homefinance.nl/nieuws-blog/2026/voor-deze-gepensioneerden-was-half-december-de-indexatie-voor-januari-nog-onbekend-301972/",
+          "publishedDate": "Wed, 23 Dec 2026 02:04:00 GMT",
+          "description": "Eind november hadden 11 van de 33 gevolgde pensioenfondsen hun verhogingspercentage voor 1 januari 2027 bekendgemaakt. Voor ABP-gepensioneerden bleef het ook half december wachten: hun fonds maakt pas ..."
         },
         {
-          "title": "Heb je een iPhone? Installeer deze update dan zo snel mogelijk",
+          "title": "ABP investeert 618 miljoen van je pensioengeld in huurwoningen",
           "source": "Newsbit",
-          "url": "https://newsbit.nl/amerikaanse-overheid-slaat-alarm-om-ernstig-iphone-lek-update-voor-kerst-verplicht/",
-          "publishedDate": "Wed, 23 Dec 2026 09:02:00 GMT",
-          "description": "Apple dicht ernstig iPhone-lek dat mogelijk bij gerichte aanvallen is misbruikt. Amerikaanse overheidsdiensten moeten voor kerst updaten."
+          "url": "https://newsbit.nl/abp-steekt-618-miljoen-euro-in-huurwoningen-bijna-4-000-in-portefeuille/",
+          "publishedDate": "Mon, 21 Dec 2026 03:55:00 GMT",
+          "description": "ABP investeert 618 miljoen euro in Nederlandse huurwoningen. De gezamenlijke portefeuille met Greystar groeit naar 3.981 woningen."
         },
         {
-          "title": "Telegram founder issues major security warning to iPhone users, says just visiting a website can get you hacked",
-          "source": "MSN",
-          "url": "https://www.msn.com/en-au/technology/software/telegram-founder-issues-major-security-warning-to-iphone-users-says-just-visiting-a-website-can-get-you-hacked/ar-AA2ioHhZ",
-          "publishedDate": "Fri, 27 Nov 2026 21:21:00 GMT",
-          "description": "Telegram founder Pavel Durov has issued a fresh security warning for iPhone users. He claimed that hackers are targeting devices running outdated versions of Apple's iOS. He warned that hackers could ..."
+          "title": "11.000 mensen sluiten zich aan bij claim tegen ABP: wat gebeurt er met je pensioen?",
+          "source": "Newsbit",
+          "url": "https://newsbit.nl/11-000-mensen-sluiten-zich-aan-bij-claim-tegen-abp-wat-gebeurt-er-met-je-pensioen/",
+          "publishedDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "description": "Zo’n 11.000 mensen sluiten zich aan bij een claim tegen ABP. Lees wat het fonds in 2027 zelf aan pensioenachterstand inhaalt."
         },
         {
-          "title": "Hackers tonen op iPhone 18 eerste persistente untethered jailbreak sinds iOS 9",
-          "source": "Tweakers",
-          "url": "https://tweakers.net/nieuws/253698/hackers-tonen-op-iphone-18-eerste-persistente-untethered-jailbreak-sinds-ios-9.html",
-          "publishedDate": "Fri, 23 Oct 2026 12:20:00 GMT",
-          "description": "Hackers van Calif hebben de vouwbare iPhone Duo weten te jailbreaken. Die telefoon is op vrijdag uitgekomen. Vorige week wisten de krakers ook al een persistente jailbreak uit te voeren op de iPhone ..."
+          "title": "Pensioenfonds Campina zoekt in Marokko naar onvindbare gepensioneerden",
+          "source": "nieuwrechts",
+          "url": "https://nieuwrechts.nl/115094-pensioenfonds-campina-zoekt-in-marokko-naar-onvindbare-gepensioneerden",
+          "publishedDate": "Fri, 18 Dec 2026 01:15:00 GMT",
+          "description": "Het geld lag klaar, maar de mensen die er recht op hadden waren nergens te vinden. Pensioenfonds Campina had begin 2025 maar liefst 735 gepensioneerden uit het oog verloren. Voor hen stond in totaal 2 ..."
         },
         {
-          "title": "Hackers can bypass your iPhone's iCloud lock: Here's how",
-          "source": "Yahoo Finance",
-          "url": "https://sg.finance.yahoo.com/news/hackers-bypass-iphones-icloud-lock-190503819.html",
-          "publishedDate": "Thu, 07 Feb 2019 11:05:00 GMT",
-          "description": "If you use an iPhone, you would already know about 'Find My iPhone', the security feature that ties to your iCloud account and is used to lock your device. The capability enables iPhone tracking and ..."
+          "title": "Dasai wil Algemeen Pensioenfonds onder toezicht van Centrale Bank brengen",
+          "source": "Suriname Herald",
+          "url": "https://www.srherald.com/suriname/2026/12/16/dasai-wil-algemeen-pensioenfonds-onder-toezicht-van-centrale-bank-brengen/",
+          "publishedDate": "Wed, 16 Dec 2026 08:09:00 GMT",
+          "description": "Door het APF onder toezicht van de Centrale Bank te brengen, kan volgens de parlementari&#235;r onder meer controle worden uitgeoefend op de dekkingsgraad, het beleggingsbeleid, het risicobeheer en de ..."
         },
         {
-          "title": "iPhone X bug lets hackers access 'deleted' photos: Details here",
-          "source": "Yahoo Finance",
-          "url": "https://sg.finance.yahoo.com/news/iphone-x-bug-lets-hackers-073359329.html",
-          "publishedDate": "Thu, 15 Nov 2018 23:33:00 GMT",
-          "description": "Two ethical hackers have uncovered a major security issue on the iPhone X, a bug that lets hackers access 'recently deleted' photos from the device. The hackers demoed the vulnerability and its ..."
+          "title": "Pensioenfonds PFZW steekt 60 miljoen in drinkwaterbedrijf Vitens",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/a/pensioenfonds-pfzw-steekt-60-miljoen-in-drinkwaterbedrijf-vitens",
+          "publishedDate": "Tue, 15 Dec 2026 03:10:00 GMT",
+          "description": "Pensioenfonds Zorg en Welzijn (PFZW) investeert 60 miljoen euro in drinkwaterbedrijf Vitens om bij te dragen aan de vernieuwing en uitbreiding van de Nederlandse drinkwatervoorziening. Volgens PFZW on ..."
         },
         {
-          "title": "Hacker iPhone krijgt toegang tot logingegevens iTunes",
-          "source": "Tweakers",
-          "url": "https://tweakers.net/nieuws/63501/hacker-iphone-krijgt-toegang-tot-logingegevens-itunes.html?page=1",
-          "publishedDate": "Thu, 30 Sep 2010 17:00:00 GMT",
-          "description": "Een hacker die zich via ssh toegang verschaft tot een gejailbreakte iPhone, kan de gebruikersnaam en het wachtwoord van het iTunes-account van de gebruiker achterhalen. Daarmee kan worden betaald in ..."
+          "title": "Pensioenfonds PZFW steekt 60 miljoen in drinkwaterbedrijf Vitens",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/pensioenfonds-pzfw-steekt-60-miljoen-in-drinkwaterbedrijf-vitens",
+          "publishedDate": "Tue, 15 Dec 2026 02:45:00 GMT",
+          "description": "Pensioenfonds Zorg en Welzijn (PFZW) investeert 60 miljoen euro in drinkwaterbedrijf Vitens om bij te dragen aan de vernieuwing en uitbreiding van de Nederlandse drinkwatervoorziening. Volgens PFZW on ..."
         },
         {
-          "title": "‘Populariteit iPhone &amp; Mac trekt hackers aan’",
-          "source": "techzine.nl",
-          "url": "https://www.techzine.nl/nieuws/applications/48176/populariteit-iphone-en-mac-trekt-hackers-aan/",
-          "publishedDate": "Tue, 12 Aug 2008 11:09:00 GMT",
-          "description": "Volgens verschillende beveiligingsexperts verleggen tegenwoordig vele hackers hun grenzen naar het platform van de iPhone en Macintosh computer naarmate deze wereldwijd steeds populairder worden."
-        },
-        {
-          "title": "Australische hackers voorbij beveiliging iPhone",
-          "source": "techzine.nl",
-          "url": "https://www.techzine.nl/nieuws/security/43945/australische-hackers-voorbij-beveiliging-iphone/",
-          "publishedDate": "Mon, 30 Jul 2007 03:15:00 GMT",
-          "description": "Australische hackers zijn in beperkte mate voorbij de beveiliging van Apple’s iPhone geraakt, waardoor ze nu kunnen verbinden met het Australische Telstra netwerk. Dankzij de hack kunnen de hackers nu ..."
+          "title": "Pensioenfonds PGB stelt overgang naar nieuw stelsel uit",
+          "source": "Nieuws.nl",
+          "url": "https://nieuws.nl/economie/pensioenfonds-pgb-stelt-overgang-naar-nieuw-stelsel-uit",
+          "publishedDate": "Fri, 04 Dec 2026 00:25:00 GMT",
+          "description": "De overstap van Pensioenfonds PGB naar het nieuwe pensioenstelsel is uitgesteld. Lees waarom meer voorbereidingstijd nodig is en wat dat betekent voor de pensioeninschatting."
         }
       ]
     },
     {
-      "keyword": "donald trump",
+      "keyword": "denosh bennett",
+      "trafficLabel": "20K+",
+      "articles": [
+        {
+          "title": "Zangeres (50) die grote rol had bij Robbie Williams-concerten overleden, zong ook op Pinkpop",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/show/zangeres-50-die-grote-rol-had-bij-robbie-williams-concerten-overleden-zong-ook-op-pinkpop~a7b6c1d1/",
+          "publishedDate": "Tue, 29 Dec 2026 06:22:00 GMT",
+          "description": "Robbie Williams heeft op Instagram stilgestaan bij het overlijden van zijn achtergrondzangeres Denosh Bennett, die op 50-jarige leeftijd overleed aan de gevolgen van kanker. ‘Eerste kerstdag bracht on ..."
+        },
+        {
+          "title": "Robbie Williams Mourns Denosh Bennett: 'Lioness' Singer Who Toured With Rihanna Dies on Christmas Day at 50",
+          "source": "International Business Times AU",
+          "url": "https://www.ibtimes.com.au/robbie-williams-denosh-bennett-tribute-1882267",
+          "publishedDate": "Tue, 29 Dec 2026 02:46:00 GMT",
+          "description": "Robbie Williams has honoured Denosh Bennett, the singer and dancer who performed with him for 12 years and died aged 50 after a six-year battle with neuroendocrine cancer."
+        },
+        {
+          "title": "Robbie Williams pays tribute to his backing singer Denosh Bennett after she died on Christmas Day following battle with a rare cancer",
+          "source": "Daily Mail",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16399025/Robbie-Williams-tribute-singer-Denosh-Bennett.html",
+          "publishedDate": "Tue, 29 Dec 2026 02:09:00 GMT",
+          "description": "Robbie Williams has paid tribute to his backing singer Denosh Bennett after she died on Christmas Day following battle with a rare cancer."
+        },
+        {
+          "title": "Family: Robbie Williams mourns death of close friend and bandmate Denosh Bennett",
+          "source": "nine.com.au on MSN",
+          "url": "https://www.msn.com/en-au/news/other/family-robbie-williams-mourns-death-of-close-friend-and-bandmate-denosh-bennett/ar-AA2kvcCn",
+          "publishedDate": "Mon, 28 Dec 2026 18:47:12 GMT",
+          "description": "“Christmas Day brought with it some incredibly sad news.” ..."
+        },
+        {
+          "title": "'Making The Band' Alum Denosh Bennett Dead At 50",
+          "source": "Black America Web",
+          "url": "https://blackamericaweb.com/2026/12/28/making-the-band-denosh-bennett-dead-mariah-carey-rihanna-jay-z/",
+          "publishedDate": "Mon, 28 Dec 2026 16:47:00 GMT",
+          "description": "Denosh Bennett, a singer and dancer best known for her appearance on “Making The Band”, passed away according to her husband, Greg Sieradzan."
+        },
+        {
+          "title": "Robbie Williams pays tribute to Denosh Bennett after death aged 50",
+          "source": "The Independent on MSN",
+          "url": "https://www.msn.com/en-us/news/other/robbie-williams-pays-tribute-to-denosh-bennett-after-death-aged-50/ar-AA2kueG6",
+          "publishedDate": "Mon, 28 Dec 2026 11:29:25 GMT",
+          "description": "Robbie Williams shares poignant tribute to ‘vibrant’ singer Denosh Bennett after death aged 50 - Bennett, a backing vocalist who toured with Williams for years, rose to prominence on the third series ..."
+        },
+        {
+          "title": "'Making the Band' Denosh Bennett to Be Cremated, Husband Plans to Take Ashes Around World",
+          "source": "TMZ on MSN",
+          "url": "https://www.msn.com/en-us/news/other/making-the-band-denosh-bennett-to-be-cremated-husband-plans-to-take-ashes-around-world/ar-AA2kuF8S",
+          "publishedDate": "Mon, 28 Dec 2026 09:39:06 GMT",
+          "description": "'Making the Band' Denosh Bennett to Be Cremated, Husband Plans to Take Ashes Around World ..."
+        },
+        {
+          "title": "'Making the Band' Star Denosh Bennett Dead at 50 After Cancer Battle",
+          "source": "US Magazine on MSN",
+          "url": "https://www.msn.com/en-us/entertainment/general/making-the-band-star-denosh-bennett-dead-at-50-after-cancer-battle/ar-AA2kupnZ",
+          "publishedDate": "Mon, 28 Dec 2026 06:31:00 GMT",
+          "description": "Making the Band‘s Denosh Bennett died on Friday, December 25, following a six-year cancer battle. She was 50. “With sorrow that will undoubtedly last ten lifetimes, yet with peace and gratitude in my ..."
+        },
+        {
+          "title": "Making the Band's Denosh Bennett missed Danity Kane but worked with Rihanna, Drake and Justin Timberlake; what happened?",
+          "source": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/entertainment/hollywood/making-the-bands-denosh-bennett-missed-danity-kane-but-worked-with-rihanna-drake-and-justin-timberlake-what-happened/articleshow/137106784.cms",
+          "publishedDate": "Mon, 28 Dec 2026 03:01:00 GMT",
+          "description": "Canadian singer and dancer Denosh Bennett died on Christmas Day at 50, following a six-year battle with cancer, her husband Greg Sieradzan said. She gained attention auditioning for MTV’s Making the ..."
+        },
+        {
+          "title": "Denosh Bennett, star on ‘Making the Band,’ dies at 50",
+          "source": "FOX 26 Houston",
+          "url": "https://www.fox26houston.com/news/denosh-bennett-star-making-band-dies-50",
+          "publishedDate": "Sun, 27 Dec 2026 16:44:00 GMT",
+          "description": "Denosh Bennett died on the morning of Dec. 25 at age 50, her husband posted on Instagram. Denosh Bennett competed in the second season of &quot;Making the Band 3.&quot; She also performed with Rihanna, Justin ..."
+        }
+      ]
+    },
+    {
+      "keyword": "datalek",
       "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Trump hint op nieuwe aanvallen als Cuba niet meewerkt: 'Klaar om in te grijpen'",
-          "source": "NU.nl",
-          "url": "https://www.nu.nl/verkiezingen-vs/6421184/trump-hint-op-nieuwe-aanvallen-als-cuba-niet-meewerkt-klaar-om-in-te-grijpen.html",
-          "publishedDate": "Mon, 28 Dec 2026 10:24:00 GMT",
-          "description": "De Amerikaanse president Donald Trump probeerde de aanval op Cuba van maandag te rechtvaardigen op een persconferentie. Naast zijn onbewezen bewering dat Cuba een directe dreiging vormde voor de Veren ..."
-        },
-        {
-          "title": "Trump spreekt over ‘directe dreiging’ vanuit Cuba, maar laat vraag over machtswissel open",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/28/trump-spreekt-over-directe-dreiging-vanuit-cuba-maar-laat-vraag-over-machtswissel-open-a4944756",
-          "publishedDate": "Mon, 28 Dec 2026 09:00:00 GMT",
-          "description": "Een „directe dreiging” voor de Verenigde Staten rechtvaardigde in de ogen van het Witte Huis de aanvallen die het Amerikaanse leger uitvoerde op Cuba. Dat verklaarde president Donald Trump maandagmidd ..."
-        },
-        {
-          "title": "Trump zegt ‘anti-ASML-wet’ niet te ondertekenen, maar gaat de wet ook niet tegenhouden",
+          "title": "W&#233;&#233;r een datalek: tijd om dit klusje toch maar eens te klaren",
           "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/buitenland/trump-zegt-anti-asml-wet-niet-te-ondertekenen-maar-gaat-de-wet-ook-niet-tegenhouden~abf9a75b/",
-          "publishedDate": "Mon, 28 Dec 2026 07:50:00 GMT",
-          "description": "De Amerikaanse president Donald Trump heeft zondag gezegd dat hij een door het Congres al aangenomen wet die de export op Amerikaanse chips beperkt, niet zal ondertekenen. Hij voegde eraan toe dat hij ..."
+          "url": "https://www.ad.nl/commentaar/weer-een-datalek-tijd-om-dit-klusje-toch-maar-eens-te-klaren~a02214ed/",
+          "publishedDate": "Sun, 27 Dec 2026 11:00:00 GMT",
+          "description": "&lt;a href=&quot;https://www.ad.nl/binnenland/het-gaat-maar-door-veel-nederlanders-de-dupe-na-cyberincident-zilveren-kruis-menzis-centraal-beheer-en-dela~afa46731/&quot; target=&quot;_blank&quot;&gt;Het g&#225;&#225;t maar door. Opnieuw ..."
         },
         {
-          "title": "Zijn het echt de drones? Deze andere zaken verklaren waarom Trump juist nu Cuba aanvalt",
+          "title": "Groot datalek bij betaalverwerker treft honderdduizenden klanten van Menzis, Achmea en Dela",
           "source": "Het Parool",
-          "url": "https://www.parool.nl/wereld/zijn-het-echt-de-drones-deze-andere-zaken-verklaren-waarom-trump-juist-nu-cuba-aanvalt~bce6cd82/",
-          "publishedDate": "Mon, 28 Dec 2026 07:05:00 GMT",
-          "description": "Waarom valt Trump Cuba aan? Zelf noemt hij het ‘gevaarlijke’ Cubaanse droneprogramma als het belangrijkste argument. Experts zien vier andere verklaringen die mogelijk een stuk dichter bij de waarheid ..."
+          "url": "https://www.parool.nl/nederland/groot-datalek-bij-betaalverwerker-treft-honderdduizenden-klanten-van-menzis-achmea-en-dela~bfa46731/",
+          "publishedDate": "Fri, 25 Dec 2026 04:39:00 GMT",
+          "description": "Een datalek vlak voor kerst treft honderdduizenden klanten van Achmea, Menzis en uitvaartverzekeraar Dela. Criminelen kregen op 23 december toegang tot de systemen van softwarebedrijf Serrala, dat de ..."
         },
         {
-          "title": "Satire van De Speld: Trump: ‘Straatarm en compleet mislukt land gigantische bedreiging voor Amerika’",
-          "source": "De Volkskrant",
-          "url": "https://www.volkskrant.nl/cultuur-algemeen/satire-van-de-speld-trump-straatarm-en-compleet-mislukt-land-gigantische-bedreiging-voor-amerika~bd6549de/",
-          "publishedDate": "Mon, 28 Dec 2026 05:38:00 GMT",
-          "description": "Donald Trump heeft een verklaring gegeven voor zijn aanval op Cuba. Vanuit zijn verblijf in Mar-a-Lago zei de president dat het straatarme en compleet mislukte land Cuba een gigantische, niet te neger ..."
+          "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
+          "source": "Security.NL",
+          "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders",
+          "publishedDate": "Tue, 29 Dec 2026 09:32:00 GMT",
+          "description": "Door een datalek bij Visma Cash hebben aanvallers toegang gekregen tot de salarisgegevens van een onbekend aantal Nederlanders, wat ernstige gevolgen kan hebben. &quot;Onbevoegden hebben volledige controle ..."
         },
         {
-          "title": "Volgens Trump blijft aanval op Cuba beperkt, onduidelijkheid over doelstelling",
-          "source": "NRC",
-          "url": "https://www.nrc.nl/nieuws/2026/12/28/volgens-trump-blijft-aanval-op-cuba-beperkt-onduidelijkheid-over-doelstelling-a4944711",
-          "publishedDate": "Mon, 28 Dec 2026 02:59:00 GMT",
-          "description": "Bij de Amerikaanse aanval zijn geen grondtroepen ingezet. Dat heeft de Amerikaanse president Donald Trump maandagochtend telefonisch gezegd tegen The New York Times. Het is niet duidelijk of de Vereni ..."
+          "title": "Mogelijk datalek bij Heerlense app waarmee inwoners klusjes ruilen voor digitale munten",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/mogelijk-datalek-bij-heerlense-app-waarmee-inwoners-klusjes-91122222",
+          "publishedDate": "Tue, 29 Dec 2026 09:24:00 GMT",
+          "description": "Gebruikers van de Heerlense app ’t Heerlens Heitje zijn mogelijk slachtoffer geworden van een datalek. Door een beveiligingsfout konden onbevoegden mogelijk toegang krijgen tot persoonsgegevens van ..."
         },
         {
-          "title": "LIVE VS | Trump ziet ‘kans om Cuba te bevrijden’ en waarschuwt voor Cubaanse raketten en drones",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/buitenland/live-vs-navo-baas-mark-rutte-geeft-trump-opnieuw-complimenten-hij-stelt-poetin-op-de-proef~ae67dd9c/",
-          "publishedDate": "Sun, 27 Dec 2026 18:41:00 GMT",
-          "description": "De Verenigde Staten hebben volgens president Donald Trump ‘een kans om Cuba te bevrijden’. Dat heeft hij zondag (lokale tijd) gezegd tegen de Amerikaanse nieuwszender Fox News. Trump waarschuwde ook d ..."
+          "title": "Datalek bij participatieplatform van gemeente Rijswijk",
+          "source": "Rodi.nl",
+          "url": "https://www.rodi.nl/rijswijk/nieuws/125418/datalek-bij-participatieplatform-van-gemeente-rijswijk",
+          "publishedDate": "Tue, 29 Dec 2026 05:34:00 GMT",
+          "description": "Een onbevoegde heeft gegevens gedownload van 121 gebruikers van samen.rijswijk.nl, het participatieplatform van de gemeente Rijswijk. Om deze reden werken oude wachtwoord vanaf woensdag 30 december.."
         },
         {
-          "title": "Premier Groenland Jens-Frederik Nielsen weigerde vier keer rechtstreeks met Donald Trump te spreken",
-          "source": "Business AM",
-          "url": "https://businessam.be/premier-groenland-jens-frederik-nielsen-weigerde-vier-keer-rechtstreeks-met-donald-trump-te-spreken/",
-          "publishedDate": "Mon, 28 Dec 2026 22:32:00 GMT",
-          "description": "Key takeaways De premier van Groenland negeerde vier directe contactpogingen van Donald Trump. Strikte diplomatieke protocollen en administratieve termijnen rechtvaardigden dit besluit. Beide partijen ..."
+          "title": "Datalek treft Zilveren Kruis, Menzis, FBTO, DELA en andere verzekeraars: pas op voor phishing",
+          "source": "Opgelicht?!",
+          "url": "https://opgelicht.avrotros.nl/nieuws/datalek-treft-zilveren-kruis-menzis-fbto-dela-en-andere-verzekeraars-pas-op-voor-phishing-20732",
+          "publishedDate": "Tue, 29 Dec 2026 00:28:00 GMT",
+          "description": "Honderdduizenden klanten van onder meer Zilveren Kruis, Menzis, FBTO en DELA zijn getroffen door een datalek bij softwareleverancier Serrala. Met de gelekte ..."
         },
         {
-          "title": "Trump oogst forse kritiek met aanval op ‘directe bedreiging’ vanuit Cuba",
-          "source": "De Tijd",
-          "url": "https://www.tijd.be/politiek-economie/internationaal/latijns-amerika/trump-oogst-forse-kritiek-met-aanval-op-directe-bedreiging-vanuit-cuba/10710773.html",
-          "publishedDate": "Mon, 28 Dec 2026 08:55:00 GMT",
-          "description": "De Amerikaanse aanval op Cuba was volgens president Donald Trump nodig omdat het land beschikte over ‘ongelooflijk geavanceerde’ wapens. Critici zijn er echter van overtuigd dat Cuba helemaal geen ‘di ..."
+          "title": "Bastion Hotels waarschuwt voor phishing na datalek",
+          "source": "dutchitleaders.nl",
+          "url": "https://www.dutchitleaders.nl/news/768387/bastion-hotels-waarschuwt-voor-phishing-na-datalek",
+          "publishedDate": "Mon, 28 Dec 2026 05:00:00 GMT",
+          "description": "Onbevoegden hebben toegang gekregen tot account- en reserveringsgegevens van gasten van Bastion Hotels, waarschuwt de hotelketen. Bij een klein deel van de gasten is ook het documentnummer van een ..."
         },
         {
-          "title": "Van Fidel Castro tot Donald Trump: het botst al bijna 70 jaar tussen Cuba en de VS",
-          "source": "Het Laatste Nieuws",
-          "url": "https://www.hln.be/buitenland/van-fidel-castro-tot-donald-trump-het-botst-al-bijna-70-jaar-tussen-cuba-en-de-vs~acdbf7dc/",
-          "publishedDate": "Mon, 28 Dec 2026 04:25:00 GMT",
-          "description": "Met een militaire aanval in de haven van Havana voert Trump de druk op Cuba verder op. Eerder dit jaar riep de Amerikaanse president al de nationale noodtoestand uit en dreigde hij met hogere importhe ..."
+          "title": "Volgend IT-incident: datalek treft honderdduizenden klanten Achmea-merken en Dela",
+          "source": "AMweb",
+          "url": "https://www.amweb.nl/161672/volgend-it-incident-datalek-treft-honderdduizenden-klanten-achmea-merken-en-dela",
+          "publishedDate": "Mon, 28 Dec 2026 02:15:00 GMT",
+          "description": "Verzekeraars Achmea, Dela en Menzis laten weten dat door een datalek bij een IT-leverancier klantgegevens zijn ingezien."
+        },
+        {
+          "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek",
+          "source": "Security.NL",
+          "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek",
+          "publishedDate": "Sat, 26 Dec 2026 06:50:00 GMT",
+          "description": "Verzekeringsmaatschappen Achmea, Menzis en DELA hebben 350.000 klanten gewaarschuwd voor een datalek, nadat er een hack bij it-toeleverancier Serrala had plaatsgevonden. Dat hebben de drie bedrijven v ..."
+        },
+        {
+          "title": "Nu ook datalek bij Spaans spoorwegbedrijf Renfe: welke rechten heb je als gedupeerde?",
+          "source": "INSpanje.nl",
+          "url": "https://inspanje.nl/datalek-renfe-rechten-als-gedupeerde/",
+          "publishedDate": "Sat, 19 Dec 2026 10:50:00 GMT",
+          "description": "Na Hacienda is ook Renfe getroffen door datadiefstal. Wie is verantwoordelijk voor jouw persoonsgegevens en heb je recht op schadevergoeding?"
         }
       ]
     },
     {
-      "keyword": "ayvens bank gehackt",
-      "trafficLabel": "5K+",
+      "keyword": "hacker",
+      "trafficLabel": "10K+",
       "articles": [
         {
-          "title": "Drie Nederlandse banken offline: ‘Weet zeker dat bij alle banken nu de rook uit de computers komt’",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/economie/drie-nederlandse-banken-offline-weet-zeker-dat-bij-alle-banken-nu-de-rook-uit-de-computers-komt~a7a63885/",
-          "publishedDate": "Tue, 29 Dec 2026 02:11:00 GMT",
-          "description": "Na Portugal en Belgi&#235; is ook Nederland aan de beurt: drie banken zijn tijdelijk offline door een veiligheidsincident. Hoe groot is dit en hoe veilig is mijn geld? Economieverslaggever Saskia van Westh ..."
+          "title": "Hacker breekt in bij Google en steelt codes van AI-modellen Gemini",
+          "source": "RTL Nieuws &amp; Entertainment",
+          "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5673117/hacker-steelt-codes-ai-model-google",
+          "publishedDate": "Tue, 29 Dec 2026 09:49:00 GMT",
+          "description": "Een hacker is binnengedrongen in een cloudtestomgeving waarin de Gemini-modellen van Google draaiden. De hacker heeft daar kopie&#235;n gestolen van twee AI-modellen, volgens het Amerikaanse technologiebed ..."
         },
         {
-          "title": "Meerdere banken zijn onbereikbaar voor klanten vanwege veiligheid",
-          "source": "Trouw",
-          "url": "https://www.trouw.nl/duurzaamheid-economie/meerdere-banken-zijn-onbereikbaar-voor-klanten-vanwege-veiligheid~b84c6ddf/",
-          "publishedDate": "Tue, 29 Dec 2026 01:53:00 GMT",
-          "description": "Het is dinsdagochtend nog steeds niet mogelijk om bij verschillende banken in te loggen. Behalve bij Ayvens Bank en BNG Bank is ook het inloggen bij NIBC uit voorzorg onmogelijk gemaakt om veiligheids ..."
+          "title": "Hacker steelt code van twee AI-modellen van Google",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/tweakers/6421285/hacker-steelt-code-van-twee-ai-modellen-van-google.html",
+          "publishedDate": "Tue, 29 Dec 2026 09:07:00 GMT",
+          "description": "Een hacker heeft op 24 en 25 december ingebroken in een testomgeving van Google en daar code van twee AI-modellen van het bedrijf buitgemaakt. Volgens Google zijn geen gebruikersgegevens of trainingsg ..."
         },
         {
-          "title": "Onrust bij banken door cyberincident: ‘We kunnen geen betalingen uitvoeren, zoals uitkeringen’",
-          "source": "ED.nl",
-          "url": "https://www.ed.nl/tech/onrust-bij-banken-door-cyberincident-we-kunnen-geen-betalingen-uitvoeren-zoals-uitkeringen~ab552c1b/",
-          "publishedDate": "Tue, 29 Dec 2026 00:47:00 GMT",
-          "description": "Het is dinsdagochtend nog steeds niet mogelijk om bij verschillende banken in te loggen. Bij Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt om veiligheidsredenen en BNG Bank spreekt van een s ..."
-        },
-        {
-          "title": "Problemen bij banken om 'verhoogde cyberactiviteit', NIBC haalt spaarplatform offline",
-          "source": "RTL Nieuws (NL) on MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/overig/ayvens-bank-zet-inloggen-uit-door-verhoogde-cyberactiviteit/ar-AA2kw9vh",
-          "publishedDate": "Mon, 28 Dec 2026 22:03:58 GMT",
-          "description": "Drie banken hebben problemen met de digitale beveiliging. Door een 'security-incident' bij BNG Bank kunnen onder meer gemeenten geen uitkeringen overmaken. Bij Ayvens Bank en NIBC kunnen klanten geen ..."
-        },
-        {
-          "title": "Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens en NIBC",
+          "title": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
           "source": "NOS",
-          "url": "https://nos.nl/artikel/2645693-drie-banken-kampen-met-problemen-verhoogde-cyberactiviteit-bij-ayvens-en-nibc",
-          "publishedDate": "Mon, 28 Dec 2026 15:37:00 GMT",
-          "description": "Bij drie Nederlandse banken zijn afgelopen dag problemen ontstaan rond de beveiliging. Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is er &quot;verhoogde cyberactiviteit ..."
+          "url": "https://nos.nl/artikel/2644903-moordopdracht-van-nederlandse-hacker-24-was-gericht-op-google-onderzoeker",
+          "publishedDate": "Mon, 21 Dec 2026 06:24:00 GMT",
+          "description": "De Nederlandse hacker Pepijn van der S. heeft volgens het Openbaar Ministerie een moordopdracht gericht tegen een onderzoeker die tot voor kort werkte bij Google."
         },
         {
-          "title": "Klanten Ayvens en NIBC kunnen niet bij spaargeld door 'cyberactiviteit' - update",
+          "title": "Google: hacker heeft code van AI-modellen Hydrogen en Carbon gestolen",
           "source": "Tweakers",
-          "url": "https://tweakers.net/nieuws/255984/klanten-ayvens-en-nibc-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html",
-          "publishedDate": "Tue, 29 Dec 2026 01:56:00 GMT",
-          "description": "Ayvens Bank, NIBC en BNG Bank hebben last van technische problemen. Daardoor kunnen klanten van de eerste twee banken onder meer niet bij hun spaarrekening. Ook is het niet mogelijk een nieuwe spaarre ..."
+          "url": "https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html",
+          "publishedDate": "Tue, 29 Dec 2026 08:29:00 GMT",
+          "description": "Een hacker heeft op 24 en 25 december toegang gekregen tot een testomgeving voor Google Gemini-modellen, meldt de zoekgigant. Daarbij heeft de aanvaller de code van de Gemini 4 Hydrogen- en Carbon-mod ..."
         },
         {
-          "title": "Drie banken getroffen door cyberincidenten",
-          "source": "ictmagazine.nl",
-          "url": "https://www.ictmagazine.nl/nieuws/drie-banken-getroffen-door-cyberincidenten/",
-          "publishedDate": "Tue, 29 Dec 2026 01:48:00 GMT",
-          "description": "Ayvens Bank en NIBC schakelen inloggen uit na verhoogde cyberactiviteit. Bij BNG Bank liggen gemeentelijke uitkeringen stil."
+          "title": "Hacker breekt in bij systeem Google en steelt code van AI-model",
+          "source": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/hacker-breekt-in-bij-systeem-google-en-steelt-code-van-ai-model",
+          "publishedDate": "Mon, 28 Dec 2026 20:19:00 GMT",
+          "description": "Een hacker is binnengedrongen in een cloudtestomgeving waarin de Gemini-modellen van Google draaiden. De hacker heeft daar kopie&#235;n gestolen van twee AI-modellen, volgens het Amerikaanse technologiebed ..."
         },
         {
-          "title": "Klanten kunnen niet inloggen bij Ayvens Bank, BNG Bank en NIBC",
-          "source": "dutchitleaders.nl",
-          "url": "https://www.dutchitleaders.nl/news/768431/klanten-kunnen-niet-inloggen-bij-ayvens-bank-bng-bank-en-nibc",
-          "publishedDate": "Tue, 29 Dec 2026 00:46:00 GMT",
-          "description": "Bij Ayvens Bank, het voormalige LeasePlan Bank dat in Nederland en Duitsland ruim 280.000 spaarders bedient, begonnen de toegangsproblemen maandag al. Aanvankelijk meldde de spaarbank dat de storing w ..."
+          "title": "Alweer een datalek: waar moet je je zorgen over maken en wat kun je zelf doen?",
+          "source": "Rijnmond",
+          "url": "https://www.rijnmond.nl/nieuws/2304640/alweer-een-datalek-waar-moet-je-je-zorgen-over-maken-en-wat-kun-je-zelf-doen",
+          "publishedDate": "Wed, 23 Dec 2026 07:47:00 GMT",
+          "description": "Er gaat bijna geen dag voorbij of je krijgt weer een e-mail: je gegevens zijn gehackt. Moeten we ons zorgen maken en wat kunnen we zelf doen? We vroegen het cybersecurity-expert en ethisch hacker Chri ..."
         },
         {
-          "title": "Meerdere banken hebben nog steeds inlogproblemen om veiligheid",
-          "source": "Nieuws.nl",
-          "url": "https://nieuws.nl/economie/meerdere-banken-hebben-nog-steeds-inlogproblemen-om-veiligheid",
-          "publishedDate": "Tue, 29 Dec 2026 00:06:00 GMT",
-          "description": "DEN HAAG (ANP) - Het is dinsdagochtend nog steeds niet mogelijk om bij verschillende banken in te loggen. Bij Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt om veiligheidsredenen en BNG Bank."
+          "title": "Pepijn (24) voor de rechter: moordopdrachten, cryptomiljoenen en gestolen Odido-data",
+          "source": "BLOX",
+          "url": "https://nieuws.btcdirect.eu/pepijn-24-voor-de-rechter-moordopdrachten-cryptomiljoenen-en-gestolen-odido-data/",
+          "publishedDate": "Tue, 22 Dec 2026 05:45:00 GMT",
+          "description": "De 24-jarige Nederlandse hacker Pepijn van der S. staat opnieuw voor de rechter. Hij wordt verdacht van twee moordopdrachten en zou gestolen Odido-data hebben bezeten. Bij hem is voor 2 miljoen euro a ..."
         },
         {
-          "title": "Ayvens Bank grijpt in vanwege cyberactiviteit, spaarders kunnen niet bij geld",
+          "title": "Hacker Pepijn (24) zou twee moordopdrachten hebben gegeven",
+          "source": "Panorama on MSN",
+          "url": "https://www.msn.com/nl-nl/nieuws/overig/hacker-pepijn-24-zou-twee-moordopdrachten-hebben-gegeven/ar-AA2k3pHx",
+          "publishedDate": "Mon, 21 Dec 2026 08:07:00 GMT",
+          "description": "Overdag stond hij te boek als ethisch hacker, maar achter de schermen zou Pepijn van der S. (24) een dubbelleven hebben geleid. Volgens het Openbaar Ministerie (OM) speelde hij een belangrijke rol bin ..."
+        },
+        {
+          "title": "Nederlandse hacker (24) verdacht van moordopdracht tegen oud-onderzoeker van Google",
           "source": "actueel365.nl",
-          "url": "https://actueel365.nl/ayvens-bank-spaarrekening-geblokkeerd-cyberactiviteit",
-          "publishedDate": "Mon, 28 Dec 2026 21:50:00 GMT",
-          "description": "Klanten van Ayvens Bank kunnen sinds maandag niet bij hun spaargeld. De bank heeft uit voorzorg de toegang tot spaarrekeningen geblokkeerd nadat er ..."
+          "url": "https://actueel365.nl/nederlandse-hacker-moordopdracht-google-onderzoeker-shinyhunters",
+          "publishedDate": "Mon, 21 Dec 2026 07:36:00 GMT",
+          "description": "De 24-jarige Nederlandse hacker Pepijn van der S. zou opdracht hebben gegeven om twee mensen in het buitenland te vermoorden. Een van de beoogde ..."
+        },
+        {
+          "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: &quot;Ongelofelijk dat alles op 1 server stond&quot;",
+          "source": "VRT on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/vrt-nws-spreekt-met-hacker-die-gegevens-van-1-miljoen-vlamingen-verkoopt-ongelofelijk-dat-alles-op-1-server-stond/ar-AA2isiSz",
+          "publishedDate": "Sat, 28 Nov 2026 21:00:00 GMT",
+          "description": "De gegevens van meer dan 1 miljoen Vlamingen, buitgemaakt via recyclageparken, worden op dit moment op de zwarte markt verkocht. Dat blijkt uit een gesprek tussen VRT NWS-journalist Tim Verheyden en e ..."
+        }
+      ]
+    },
+    {
+      "keyword": "schaduwvloot",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "EU-missie entert voor het eerst vermoedelijke tanker van Russische schaduwvloot op Arabische Zee",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/buitenland/eu-missie-entert-voor-het-eerst-vermoedelijke-tanker-van-russische-schaduwvloot-op-arabische-zee~a2aeda87/",
+          "publishedDate": "Wed, 02 Dec 2026 00:52:00 GMT",
+          "description": "De maritieme EU-missie Atalanta heeft een schip ge&#235;nterd dat vermoedelijk deel uitmaakt van de Russische schaduwvloot. Dat meldt EU-buitenlandchef Kaja Kallas op sociale media. ‘Uit de inspectie bleek ..."
+        },
+        {
+          "title": "EU-missie entert vermoedelijk schip van Russische schaduwvloot",
+          "source": "NU.nl",
+          "url": "https://www.nu.nl/buitenland/6418477/eu-missie-entert-vermoedelijk-schip-van-russische-schaduwvloot.html",
+          "publishedDate": "Tue, 01 Dec 2026 17:25:00 GMT",
+          "description": "De maritieme EU-missie Atalanta heeft voor het eerst een vermoedelijk schip van de Russische schaduwvloot ge&#235;nterd. Het schip voer volgens EU-buitenlandchef Kaja Kallas zonder vlag in de Arabische zee ..."
+        },
+        {
+          "title": "Licht op de Russische schaduwvloot: tegen welke schimmige tegenstander vecht het Westen?",
+          "source": "Volkskrant",
+          "url": "https://www.volkskrant.nl/buitenland/licht-op-de-russische-schaduwvloot-tegen-welke-schimmige-tegenstander-vecht-het-westen~b14f658b/",
+          "publishedDate": "Thu, 31 Jul 2025 22:01:00 GMT",
+          "description": "Eind juni vaart een 245 meter lange olietanker de haven van de West-Russische stad Oest-Loega uit. De Elephant, zoals het gevaarte heet, heeft zijn tanks gevuld met Russische ruwe olie, een van de ..."
+        },
+        {
+          "title": "Twee tankers van de Russische schaduwvloot cirkelden twee dagen lang rond een onderzeese communicatiekabel die het Verenigd Koninkrijk met de Faer&#246;er verbindt",
+          "source": "Business AM",
+          "url": "https://businessam.be/twee-tankers-van-de-russische-schaduwvloot-cirkelden-twee-dagen-lang-rond-een-onderzeese-communicatiekabel-die-het-verenigd-koninkrijk-met-de-faeroer-verbindt/",
+          "publishedDate": "Tue, 29 Dec 2026 01:33:00 GMT",
+          "description": "Key takeaways Russische tankers die onder internationale sancties vallen, cirkelden rond een cruciale onderzeese communicatiekabel nabij de Faer&#246;er. De manoeuvres dienden waarschijnlijk om de infrastr ..."
+        },
+        {
+          "title": "Hoe groot is de Russische schaduwvloot en hoe helpt die Moskou oliesancties te omzeilen?",
+          "source": "Business AM on MSN",
+          "url": "https://www.msn.com/nl-nl/geldzaken/algemeen/hoe-groot-is-de-russische-schaduwvloot-en-hoe-helpt-die-moskou-oliesancties-te-omzeilen/ar-AA2kodi5",
+          "publishedDate": "Sat, 26 Dec 2026 13:33:00 GMT",
+          "description": "Key takeaways Om de olie-export ondanks internationale sancties in stand te houden, maakt Moskou gebruik van een “schaduwvloot”. Dat is een gedecentraliseerd netwerk van verouderde tankers, gekenmerkt ..."
+        },
+        {
+          "title": "Finland voorkomt mogelijke schade aan onderzeese kabels door tanker uit Russische schaduwvloot",
+          "source": "Business AM",
+          "url": "https://businessam.be/finland-voorkomt-mogelijke-schade-aan-onderzeese-kabels-door-tanker-uit-russische-schaduwvloot/",
+          "publishedDate": "Fri, 25 Dec 2026 18:15:00 GMT",
+          "description": "Key takeaways Finse autoriteiten hebben voorkomen dat een tanker van de Russische schaduwvloot zijn anker over cruciale onderwaterinfrastructuur sleepte. NAVO-partners werkten samen om het verdachte s ..."
+        },
+        {
+          "title": "Aanvallen, sancties en intimidatie: deze zeelieden vertellen hoe het is op de Russische schaduwvloot",
+          "source": "Follow the Money",
+          "url": "https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot",
+          "publishedDate": "Sat, 19 Dec 2026 16:00:00 GMT",
+          "description": "De Russische schaduwvloot vaart, ondanks alle westerse sancties, gewoon door. Dankzij zeelieden uit landen als India, Myanmar en Bangladesh blijft het Kremlin miljarden verdienen aan de verkoop van ol ..."
+        },
+        {
+          "title": "Europese Unie (EU) neemt 22ste sanctiepakket aan tegen Rusland",
+          "source": "Rijksoverheid",
+          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/europese-unie-eu-neemt-22ste-sanctiepakket-aan-tegen-rusland",
+          "publishedDate": "Thu, 17 Dec 2026 08:12:00 GMT",
+          "description": "Op 17 december 2026 nam de Europese Unie (EU) een nieuw sanctiepakket aan tegen Rusland. Er komen onder andere extra maatregelen tegen de Russische schaduwvloot en crypto-aanbieders, en een visumverbo ..."
+        },
+        {
+          "title": "Westen wil Russische schaduwvloot harder aanpakken, Poetin waarschuwt voor piraterij",
+          "source": "WNL",
+          "url": "https://wnl.tv/2026/12/04/westen-wil-russische-schaduwvloot-harder-aanpakken-poetin-waarschuwt-voor-piraterij",
+          "publishedDate": "Fri, 04 Dec 2026 03:10:00 GMT",
+          "description": "WNL plaatst Functionele cookies, om deze website naar behoren te laten functioneren en Analytische cookies waarmee wij het gebruik van de website kunnen meten. Deze cookies gebruiken geen persoonsgege ..."
+        },
+        {
+          "title": "VK overweegt Russische schaduwvloot leeg te roven: ingenomen olie moet Oekra&#239;ense oorlogskas spekken en Poetin afstraffen",
+          "source": "telegraaf.nl",
+          "url": "https://www.telegraaf.nl/buitenland/vk-overweegt-russische-schaduwvloot-leeg-te-roven-ingenomen-olie-moet-oekraense-oorlogskas-spekken-en-poetin-afstraffen/123621191.html",
+          "publishedDate": "Wed, 14 Jan 2026 07:00:00 GMT",
+          "description": "De timing is geen toeval. De Russische schaduwvloot vormt al langer een groeiende dreiging voor Groot-Brittanni&#235; en zijn bondgenoten. Woensdagmiddag worden opnieuw twee gesanctioneerde olietankers ..."
+        }
+      ]
+    },
+    {
+      "keyword": "faillissement",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Dreigend faillissement zeehondenopvang WEC afgewend, deel schulden kwijtgescholden",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/binnenland/dreigend-faillissement-zeehondenopvang-wec-afgewend-deel-schulden-kwijtgescholden~bed0ac6d/",
+          "publishedDate": "Wed, 23 Dec 2026 08:46:00 GMT",
+          "description": "De toekomst van het Werelderfgoedcentrum Waddenzee (WEC) in Lauwersoog lijkt veiliggesteld. Dankzij een akkoord met schuldeisers ontkomt het centrum aan een faillissement, dat dreigde door hoge bouwko ..."
+        },
+        {
+          "title": "Deze modebedrijven gingen failliet (en werden gered) in 2026",
+          "source": "FashionUnited",
+          "url": "https://fashionunited.nl/nieuws/business/deze-modebedrijven-gingen-failliet-en-werden-gered-in-2026/2026122971992",
+          "publishedDate": "Tue, 29 Dec 2026 04:59:00 GMT",
+          "description": "2026 komt tot zijn einde, wat betekent dat voor sommige bedrijven en ondernemers een turbulent jaar voorbij is. Niet elk bedrijf heeft het in 2026 ..."
+        },
+        {
+          "title": "Faillissement voor eiwitfabriek Enough uit Sas van Gent",
+          "source": "Het Financieele Dagblad",
+          "url": "https://fd.nl/bedrijfsleven/1623884/faillissement-voor-eiwitfabriek-enough-uit-sas-van-gent",
+          "publishedDate": "Mon, 28 Dec 2026 07:44:00 GMT",
+          "description": "U heeft browser notificaties voor fd.nl eerder geweigerd. Ga naar browser instellingen en sta browser notificaties toe voor fd.nl. De precieze handelingen zijn afhankelijk van uw browser."
+        },
+        {
+          "title": "Hennie van der Most blikt terug op faillissement: idee&#235;n, AOW en een fonds",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/hennie-van-der-most-blikt-terug-op-faillissement-ideeen-91078027",
+          "publishedDate": "Sun, 27 Dec 2026 15:32:00 GMT",
+          "description": "Hennie van der Most blikt terug op zijn faillissement na het Rivoli-project in Rotterdam. Hij leeft nu van zijn AOW en zoekt partijen voor nieuwe idee&#235;n."
+        },
+        {
+          "title": "Wie betaalt bodemonderzoek na faillissement Vulcanus?",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/wie-betaalt-bodemonderzoek-na-faillissement-vulcanus-91063773",
+          "publishedDate": "Sat, 26 Dec 2026 23:31:00 GMT",
+          "description": "Na het faillissement van Vulcanus in Langerak is onduidelijk wie het verplichte bodemonderzoek betaalt. De curator, voormalig eigenaar en projectontwikkelaar wijzen elkaar de schuld aan; de ..."
+        },
+        {
+          "title": "CID HoldCo, Inc. vraagt faillissement aan",
+          "source": "MarketScreener",
+          "url": "https://nl.marketscreener.com/beursnieuws/cid-holdco-inc-vraagt-faillissement-aan-ce7959dbd089ff2c",
+          "publishedDate": "Sat, 26 Dec 2026 22:00:00 GMT",
+          "description": "CID HoldCo, Inc. heeft op 27 december 2026 bij de Amerikaanse faillissementsrechtbank voor het district Delaware een vrijwillig verzoek tot liquidatie ingediend op grond van hoofdstuk 7."
+        },
+        {
+          "title": "25 jaar na faillissement Sabena: hotel Memling in Kinshasa is verkocht",
+          "source": "Het Laatste Nieuws",
+          "url": "https://www.hln.be/buitenland/25-jaar-na-faillissement-sabena-hotel-memling-in-kinshasa-is-verkocht~a4724c3d/",
+          "publishedDate": "Sat, 26 Dec 2026 04:26:00 GMT",
+          "description": "Hotel Memling in de Congolese hoofdstad Kinshasa, een van de laatste grote bezittingen uit het faillissement van de voormalige luchtvaartmaatschappij Sabena, is verkocht aan Congolese investeerders. D ..."
+        },
+        {
+          "title": "&quot;Uithangbord van Belgische kolonialisme&quot;: hotel Memling 25 jaar na faillissement van Sabena verkocht",
+          "source": "VRT on MSN",
+          "url": "https://www.msn.com/nl-be/nieuws/other/uithangbord-van-belgische-kolonialisme-hotel-memling-25-jaar-na-faillissement-van-sabena-verkocht/ar-AA2kms3I",
+          "publishedDate": "Sat, 26 Dec 2026 00:38:44 GMT",
+          "description": "Hotel Memling in de Congolese hoofdstad Kinshasa, een van de laatste grote bezittingen van de voormalige luchtvaartmaatschappij Sabena, is verkocht aan Congolese investeerders. Dat heeft curator Chris ..."
+        },
+        {
+          "title": "Goed nieuws voor zeehondenopvang: faillissement van de baan",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/milieu-gezondheid/dieren/artikelen/zeehondenopvang-lauwersoog-gered-faillissement-afgewend",
+          "publishedDate": "Wed, 23 Dec 2026 05:05:00 GMT",
+          "description": "Het Werelderfgoedcentrum Waddenzee in Lauwersoog heeft een akkoord bereikt met schuldeisers. Daarmee is een faillissement afgewend en blijft de zeehondenopvang open."
+        },
+        {
+          "title": "Oud-bestuurders Cyberluck persoonlijk aansprakelijk voor faillissement",
+          "source": "CasinoNieuws.nl",
+          "url": "https://www.casinonieuws.nl/online/bestuurders-cyberluck-aansprakelijk/",
+          "publishedDate": "Mon, 14 Dec 2026 22:00:00 GMT",
+          "description": "Twee voormalige bestuurders van Cyberluck zijn door de rechter op Cura&#231;ao persoonlijk aansprakelijk gehouden voor het faillissement."
         }
       ]
     },
     {
       "keyword": "familie kooiman huis vol",
-      "trafficLabel": "5K+",
+      "trafficLabel": "10K+",
       "articles": [
         {
           "title": "Kijkers raken niet uitgepraat over familie Kooiman in Een huis vol: '12 kinderen, die mensen zijn niet goed?'",
@@ -683,11 +621,11 @@
           "description": "De familie Kooiman uit Streefkerk is sinds maandag te zien in 'Een huis vol'. Het christelijke gezin bestaat uit moeder Esther, vader Jasper en hun twaalf kinderen. Op social media maakt de nieuwe fam ..."
         },
         {
-          "title": "Een strakke planning en een nog te verbouwen boerderij: Een Huis Vol weer terug op de buis",
-          "source": "Algemeen Dagblad",
-          "url": "https://www.ad.nl/rotterdam/een-strakke-planning-en-een-nog-te-verbouwen-boerderij-een-huis-vol-weer-terug-op-de-buis~a5e2f170/",
-          "publishedDate": "Mon, 07 Dec 2026 11:41:00 GMT",
-          "description": "Een thuissituatie met twee ouders en zeven kinderen vraagt een strakke planning. En het verbouwen van een boerderij terwijl je voor elf inwonende kinderen moet zorgen al helemaal. Die situaties komen ..."
+          "title": "Familie Kooiman uit Een huis vol maakt veel los bij kijkers",
+          "source": "Shownieuws",
+          "url": "https://www.shownieuws.nl/tv/reality/artikelen/familie-kooiman-uit-een-huis-vol-maakt-veel-los-bij-kijkers",
+          "publishedDate": "Tue, 29 Dec 2026 05:54:00 GMT",
+          "description": "De familie Kooiman maakt indruk in Een huis vol. Esther en Jasper hebben twaalf kinderen en dat zorgt voor verbaasde reacties."
         },
         {
           "title": "Kijkers Een Huis Vol in totale shock door familie Kooiman",
@@ -718,13 +656,6 @@
           "description": "Twaalf kinderen, een boerderij in de steigers en nooit een saai moment. De familie Kooiman uit Streefkerk is een van de twee nieuwe gezinnen in Een huis vol. Jasper en Esther hebben twaalf kinderen, ..."
         },
         {
-          "title": "Negen man en maar vijf wasjes per week: z&#243; houdt het nieuwe gezin uit Een Huis Vol het overzicht",
-          "source": "MSN",
-          "url": "https://www.msn.com/nl-nl/nieuws/other/negen-man-en-maar-vijf-wasjes-per-week-z%C3%B3-houdt-het-nieuwe-gezin-uit-een-huis-vol-het-overzicht/ar-AA2j2Z7P",
-          "publishedDate": "Mon, 07 Dec 2026 11:47:00 GMT",
-          "description": "Zeven kinderen, twee banen en een wasmand die nooit leeg lijkt te raken. In het nieuwe seizoen van Een huis vol maakt Nederland kennis met de familie Vianen uit Rotterdam. Naast de Vianens is ook de ..."
-        },
-        {
           "title": "Nieuwe gezichten in Een huis vol: deze families maken hun debuut",
           "source": "RTL Boulevard (NL) on MSN",
           "url": "https://www.msn.com/nl-nl/nieuws/overig/nieuwe-gezichten-in-een-huis-vol-deze-families-maken-hun-debuut/ar-AA2j3Npj",
@@ -737,6 +668,82 @@
           "url": "https://www.shownieuws.nl/tv/reality/artikelen/een-huis-vol-terug-twee-nieuwe-families-vertrouwde-gezichten",
           "publishedDate": "Mon, 07 Dec 2026 03:23:00 GMT",
           "description": "In het nieuwe seizoen worden vier gezinnen gevolgd: twee bekende families en twee nieuwe gezichten. Familie Bal en familie De Lange keren terug en geven opnieuw een inkijkje in hun drukke gezinsleven."
+        }
+      ]
+    },
+    {
+      "keyword": "vuurwerk duitsland",
+      "trafficLabel": "10K+",
+      "articles": [
+        {
+          "title": "Vuurwerk uit Duitsland smokkelen blijkt best spannend: ‘Dit moet in &#233;&#233;n keer goed gaan!’",
+          "source": "De Volkskrant",
+          "url": "https://www.volkskrant.nl/binnenland/vuurwerk-uit-duitsland-smokkelen-blijkt-best-spannend-dit-moet-in-een-keer-goed-gaan~bc9928de/",
+          "publishedDate": "Tue, 29 Dec 2026 07:34:00 GMT",
+          "description": "Gaat er dan t&#243;ch een afschrikwekkende werking uit van de vuurwerkcontroles aan de grens? Die vraag dringt zich op tijdens de eerste dag dat in Duitsland vuurwerk mag worden verkocht aan consumenten. ‘ ..."
+        },
+        {
+          "title": "Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland",
+          "source": "NOS",
+          "url": "https://nos.nl/artikel/2645759-ondanks-controles-bij-de-grens-kopen-nederlanders-vuurwerk-in-duitsland",
+          "publishedDate": "Tue, 29 Dec 2026 06:55:00 GMT",
+          "description": "RTV Drenthe meldt dat de politie vannacht in totaal 580 kilo vuurwerk heeft afgepakt van Nederlanders die dat in Duitsland hadden gekocht."
+        },
+        {
+          "title": "Net gekocht vuurwerk meteen kwijt: politie onderschept duizenden kilo’s vuurwerk bij Duitse grens",
+          "source": "Algemeen Dagblad",
+          "url": "https://www.ad.nl/binnenland/net-gekocht-vuurwerk-meteen-kwijt-politie-onderschept-duizenden-kilos-vuurwerk-bij-duitse-grens~a64f1597/",
+          "publishedDate": "Tue, 29 Dec 2026 04:56:00 GMT",
+          "description": "Wie dinsdag dacht in Duitsland nog snel een flinke voorraad vuurwerk te kunnen inslaan en daarmee ongemerkt de grens over te steken, kwam bedrogen uit. De politie stond op verschillende plekken langs ..."
+        },
+        {
+          "title": "Groninger vuurwerkboer verkoopt in Duitsland zwaar vuurwerk aan Nederlanders",
+          "source": "RTV Noord",
+          "url": "https://www.rtvnoord.nl/economie/1463154/groninger-vuurwerkboer-verkoopt-in-duitsland-zwaar-vuurwerk-aan-nederlanders",
+          "publishedDate": "Tue, 29 Dec 2026 10:00:00 GMT",
+          "description": "Twintig jaar lang verkocht Martin West vuurwerk in Stad, maar sinds het verbod gaat daar alleen nog kindervuurwerk over de toonbank. Via zijn website verwijst hij klanten door naar zijn verkooppunt in ..."
+        },
+        {
+          "title": "Nederlanders kopen vuurwerk in Duitsland nu het verbod in Nederland ingaat",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/nederlanders-kopen-vuurwerk-in-duitsland-nu-het-verbod-in-91122188",
+          "publishedDate": "Tue, 29 Dec 2026 09:23:00 GMT",
+          "description": "Sinds het vuurwerkverbod in Nederland kopen Limburgers graag vuurwerk in Duitsland bij de grens, zoals in T&#252;ddern en Herzogenrath."
+        },
+        {
+          "title": "Vrouw moet vuurwerk inleveren bij controle: 'Ik dacht ik draai om'",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/112/crime/artikelen/duitsland-vuurwerk-inleveren-politiecontrole-vuurwerkverbod",
+          "publishedDate": "Tue, 29 Dec 2026 07:42:00 GMT",
+          "description": "Veel Nederlanders steken dinsdag de grens over om in Duitsland vuurwerk te kopen. Maar in deze tijd van het jaar controleert de politie ook volop op verboden vuurwerk."
+        },
+        {
+          "title": "Burgemeester Bruls kijkt bij grote vuurwerkcontrole aan de grens: ‘Je kan prachtig oud en nieuw vieren zonder vuurwerk’",
+          "source": "De Gelderlander",
+          "url": "https://www.gelderlander.nl/nijmegen/burgemeester-bruls-kijkt-bij-grote-vuurwerkcontrole-aan-de-grens-je-kan-prachtig-oud-en-nieuw-vieren-zonder-vuurwerk~a2824c0f/",
+          "publishedDate": "Tue, 29 Dec 2026 07:33:00 GMT",
+          "description": "De politie heeft dinsdag een grote vuurwerkcontrole aan de Duitse grens bij Beek-Wyler gehouden. Onder het toeziend oog van de Nijmeegse burgemeester Bruls werden tientallen kilo’s vuurwerk in beslag ..."
+        },
+        {
+          "title": "Vuurwerk afsteken: dit zijn de straffen als je vuurwerkverbod negeert",
+          "source": "Salland1",
+          "url": "https://www.salland1.nl/vuurwerk-afsteken-dit-zijn-de-straffen-als-je-vuurwerkverbod-negeert/",
+          "publishedDate": "Tue, 29 Dec 2026 06:24:00 GMT",
+          "description": "Leestijd: 3 minutenHaal je een sierpot uit Duitsland? Dan kan het je vierhonderd euro kosten. Aansteken tijdens de jaarwisseling? Dan riskeer je een boete van 225 euro per stuk. Welke straffen kun je ..."
+        },
+        {
+          "title": "Politie neemt 600 kilo vuurwerk in beslag bij grenscontroles na start Duitse verkoop",
+          "source": "nl.headtopics.com",
+          "url": "https://nl.headtopics.com/news/vuurwerkverkoop-in-duitsland-start-om-middernacht-politie-91114320",
+          "publishedDate": "Tue, 29 Dec 2026 04:05:00 GMT",
+          "description": "Bij grenscontroles in Bunde, Ter Apel, Bad Nieuweschans en Emlichheim is in totaal 580 tot 600 kilo vuurwerk in beslag genomen."
+        },
+        {
+          "title": "Politie onderschept honderden kilo's vuurwerk bij controles in grensregio",
+          "source": "Hart van Nederland",
+          "url": "https://www.hartvannederland.nl/112/crime/artikelen/vuurwerk-kopen-duitsland-nederlanders-vuurwerkverbod",
+          "publishedDate": "Tue, 29 Dec 2026 02:34:00 GMT",
+          "description": "De vuurwerkverkoop in Duitsland is begonnen. Ondanks het Nederlandse vuurwerkverbod trekken veel Nederlanders de grens over om vuurwerk in te slaan."
         }
       ]
     }
